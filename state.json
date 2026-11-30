@@ -1479,6 +1479,125 @@
           "publishedAt": "2026-11-29T00:21:55Z",
           "name": "Release v7.0.4"
         }
+      ],
+      "2026-11-30": [
+        {
+          "id": "RE_kwDOGN5wJc4bpoeZ",
+          "owner": "dlvhdr",
+          "repo": "gh-dash",
+          "tag": "v4.27.0",
+          "url": "https://github.com/dlvhdr/gh-dash/releases/tag/v4.27.0",
+          "publishedAt": "2026-11-30T20:25:07Z",
+          "name": "v4.27.0"
+        },
+        {
+          "id": "RE_kwDOJF8sTc4bpYth",
+          "owner": "di-sukharev",
+          "repo": "opencommit",
+          "tag": "v4.0.0",
+          "url": "https://github.com/di-sukharev/opencommit/releases/tag/v4.0.0",
+          "publishedAt": "2026-11-30T19:21:59Z",
+          "name": "v4.0.0"
+        },
+        {
+          "id": "RE_kwDOAWJAkM4bpG9P",
+          "owner": "git-for-windows",
+          "repo": "git",
+          "tag": "v2.56.1.windows.2",
+          "url": "https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2",
+          "publishedAt": "2026-11-30T18:16:21Z",
+          "name": "Git for Windows v2.56.1.windows.2"
+        },
+        {
+          "id": "RE_kwDORdcLgM4boV3z",
+          "owner": "docker",
+          "repo": "sbx-releases",
+          "tag": "v0.55.0",
+          "url": "https://github.com/docker/sbx-releases/releases/tag/v0.55.0",
+          "publishedAt": "2026-11-30T15:26:06Z",
+          "name": "v0.55.0"
+        },
+        {
+          "id": "RE_kwDOGNEXps4boNas",
+          "owner": "vrtmrz",
+          "repo": "obsidian-livesync",
+          "tag": "1.0.53",
+          "url": "https://github.com/vrtmrz/obsidian-livesync/releases/tag/1.0.53",
+          "publishedAt": "2026-11-30T15:10:33Z",
+          "name": "1.0.53"
+        },
+        {
+          "id": "RE_kwDOOeTgGM4bnyWw",
+          "owner": "modelcontextprotocol",
+          "repo": "go-sdk",
+          "tag": "v1.9.0",
+          "url": "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.0",
+          "publishedAt": "2026-11-30T13:31:37Z",
+          "name": "v1.9.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4bnQGA",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.11.16",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.11.16",
+          "publishedAt": "2026-11-30T11:32:50Z",
+          "name": "v2026.11.16: Bootstrap fleet management: pull mode, rolling applies, macOS host settings, and hardware-backed age keys"
+        },
+        {
+          "id": "RE_kwDOBOOjGs4bnL3l",
+          "owner": "j0k3r",
+          "repo": "banditore",
+          "tag": "6.2.0",
+          "url": "https://github.com/j0k3r/banditore/releases/tag/6.2.0",
+          "publishedAt": "2026-11-30T11:10:11Z",
+          "name": "6.2.0"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4bm-4J",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.223",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.223",
+          "publishedAt": "2026-11-30T10:21:49Z",
+          "name": "v8.4.223 - `ultralytics 8.4.223` Upload a private copy of the periodic Platform checkpoint (#27444)"
+        },
+        {
+          "id": "RE_kwDOPyZEpc4bmwm6",
+          "owner": "microsoft",
+          "repo": "apm",
+          "tag": "v0.39.2",
+          "url": "https://github.com/microsoft/apm/releases/tag/v0.39.2",
+          "publishedAt": "2026-11-30T09:28:14Z",
+          "name": "v0.39.2"
+        },
+        {
+          "id": "RE_kwDOPLZPSM4bmpbv",
+          "owner": "windymelt",
+          "repo": "allyas",
+          "tag": "v0.0.2",
+          "url": "https://github.com/windymelt/allyas/releases/tag/v0.0.2",
+          "publishedAt": "2026-11-30T08:59:17Z",
+          "name": "v0.0.2"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4bmidD",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.818.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.818.0",
+          "publishedAt": "2026-11-30T08:29:46Z",
+          "name": "v0.818.0"
+        },
+        {
+          "id": "RE_kwDOQ_KVhM4bmcZ9",
+          "owner": "rtk-ai",
+          "repo": "rtk",
+          "tag": "v1.3.0",
+          "url": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
+          "publishedAt": "2026-11-30T08:01:25Z",
+          "name": "v1.3.0"
+        }
       ]
     }
   },
@@ -1655,8 +1774,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/apm": {
-        "lastReleaseId": "RE_kwDOPyZEpc4bZgv2",
-        "lastPublishedAt": "2026-11-26T16:41:14Z",
+        "lastReleaseId": "RE_kwDOPyZEpc4bmwm6",
+        "lastPublishedAt": "2026-11-30T09:28:14Z",
         "releaseHistoryCursor": null
       },
       "leochiu-a/slidev-workspace": {
@@ -1714,8 +1833,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4bkH3r",
-        "lastPublishedAt": "2026-11-29T15:34:13Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4bmidD",
+        "lastPublishedAt": "2026-11-30T08:29:46Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2119,8 +2238,9 @@
       },
       "zsh-users/zsh-syntax-highlighting": {},
       "windymelt/allyas": {
-        "lastReleaseId": "RE_kwDOPLZPSM4N0_zH",
-        "lastPublishedAt": "2025-07-12T20:23:04Z"
+        "lastReleaseId": "RE_kwDOPLZPSM4bmpbv",
+        "lastPublishedAt": "2026-11-30T08:59:17Z",
+        "releaseHistoryCursor": null
       },
       "satorijs/satori": {},
       "Kashiwade-music/vscode-note-taking-extension": {},
@@ -2162,8 +2282,8 @@
         "lastPublishedAt": "2025-12-04T04:49:44Z"
       },
       "modelcontextprotocol/go-sdk": {
-        "lastReleaseId": "RE_kwDOOeTgGM4XI-2e",
-        "lastPublishedAt": "2026-09-14T08:05:46Z",
+        "lastReleaseId": "RE_kwDOOeTgGM4bnyWw",
+        "lastPublishedAt": "2026-11-30T13:31:37Z",
         "releaseHistoryCursor": null
       },
       "charmbracelet/glow": {
@@ -2530,8 +2650,8 @@
         "lastPublishedAt": "2026-06-21T21:53:03Z"
       },
       "git-for-windows/git": {
-        "lastReleaseId": "RE_kwDOAWJAkM4aRsK5",
-        "lastPublishedAt": "2026-11-10T22:13:20Z",
+        "lastReleaseId": "RE_kwDOAWJAkM4bpG9P",
+        "lastPublishedAt": "2026-11-30T18:16:21Z",
         "releaseHistoryCursor": null
       },
       "VitalAudio/visage": {
@@ -2581,8 +2701,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4bkHRD",
-        "lastPublishedAt": "2026-11-29T15:38:23Z",
+        "lastReleaseId": "RE_kwDOIvux3s4bnQGA",
+        "lastPublishedAt": "2026-11-30T11:32:50Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -2786,8 +2906,8 @@
         "lastPublishedAt": "2025-04-05T13:50:09Z"
       },
       "dlvhdr/gh-dash": {
-        "lastReleaseId": "RE_kwDOGN5wJc4afjGp",
-        "lastPublishedAt": "2026-11-13T16:45:21Z",
+        "lastReleaseId": "RE_kwDOGN5wJc4bpoeZ",
+        "lastPublishedAt": "2026-11-30T20:25:07Z",
         "releaseHistoryCursor": null
       },
       "zama-ai/concrete": {
@@ -2944,8 +3064,8 @@
         "releaseHistoryCursor": null
       },
       "j0k3r/banditore": {
-        "lastReleaseId": "RE_kwDOBOOjGs4aZtNb",
-        "lastPublishedAt": "2026-11-12T12:54:18Z",
+        "lastReleaseId": "RE_kwDOBOOjGs4bnL3l",
+        "lastPublishedAt": "2026-11-30T11:10:11Z",
         "releaseHistoryCursor": null
       },
       "youta-t/its": {},
@@ -3024,8 +3144,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4blGa3",
-        "lastPublishedAt": "2026-11-29T22:19:47Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4bm-4J",
+        "lastPublishedAt": "2026-11-30T10:21:49Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -3155,8 +3275,8 @@
         "lastPublishedAt": "2024-03-07T07:09:53Z"
       },
       "vrtmrz/obsidian-livesync": {
-        "lastReleaseId": "RE_kwDOGNEXps4bF682",
-        "lastPublishedAt": "2026-11-22T15:21:21Z",
+        "lastReleaseId": "RE_kwDOGNEXps4boNas",
+        "lastPublishedAt": "2026-11-30T15:10:33Z",
         "releaseHistoryCursor": null
       },
       "gtjamesa/obsidian-livesync": {},
@@ -3227,8 +3347,9 @@
       },
       "NapoliN/py-master-application-generator": {},
       "di-sukharev/opencommit": {
-        "lastReleaseId": "RE_kwDOJF8sTc4GLqU4",
-        "lastPublishedAt": "2023-05-21T09:13:16Z"
+        "lastReleaseId": "RE_kwDOJF8sTc4bpYth",
+        "lastPublishedAt": "2026-11-30T19:21:59Z",
+        "releaseHistoryCursor": null
       },
       "goldbergyoni/nodebestpractices": {},
       "18alantom/strawberry": {
@@ -3871,8 +3992,8 @@
       },
       "daliusd/ghlite.nvim": {},
       "rtk-ai/rtk": {
-        "lastReleaseId": "RE_kwDOQ_KVhM4a7Iik",
-        "lastPublishedAt": "2026-11-19T17:49:33Z",
+        "lastReleaseId": "RE_kwDOQ_KVhM4bmcZ9",
+        "lastPublishedAt": "2026-11-30T08:01:25Z",
         "releaseHistoryCursor": null
       },
       "sngazm/sate": {
@@ -3896,8 +4017,8 @@
         "releaseHistoryCursor": null
       },
       "docker/sbx-releases": {
-        "lastReleaseId": "RE_kwDORdcLgM4bOu5s",
-        "lastPublishedAt": "2026-11-24T14:04:12Z",
+        "lastReleaseId": "RE_kwDORdcLgM4boV3z",
+        "lastPublishedAt": "2026-11-30T15:26:06Z",
         "releaseHistoryCursor": null
       },
       "petamoriken/yuzuko": {
