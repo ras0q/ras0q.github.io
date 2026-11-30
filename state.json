@@ -2,305 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-11-22",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
     "days": {
-      "2026-11-22": [
-        {
-          "id": "RE_kwDOQvjuaM4bHFlL",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.790.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.790.0",
-          "publishedAt": "2026-11-22T23:57:13Z",
-          "name": "v0.790.0"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4bHC3v",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v0.38.0",
-          "url": "https://github.com/microsoft/apm/releases/tag/v0.38.0",
-          "publishedAt": "2026-11-22T23:33:53Z",
-          "name": "v0.38.0"
-        },
-        {
-          "id": "RE_kwDOK-QCA84bGo83",
-          "owner": "olimorris",
-          "repo": "codecompanion.nvim",
-          "tag": "v20.3.0",
-          "url": "https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.3.0",
-          "publishedAt": "2026-11-22T20:23:02Z",
-          "name": "v20.3.0"
-        },
-        {
-          "id": "RE_kwDOIIPL1M4bGkcq",
-          "owner": "webpro-nl",
-          "repo": "knip",
-          "tag": "knip@6.48.0",
-          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.48.0",
-          "publishedAt": "2026-11-22T19:51:34Z",
-          "name": "Release 6.48.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjeA",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-test@0.2.13",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-test%400.2.13",
-          "publishedAt": "2026-11-22T19:45:01Z",
-          "name": "@emdash-cms/plugin-test@0.2.13"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjdm",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/sandbox-workerd@0.9.8",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/sandbox-workerd%400.9.8",
-          "publishedAt": "2026-11-22T19:44:58Z",
-          "name": "@emdash-cms/sandbox-workerd@0.9.8"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjdW",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-webhook-notifier@0.2.4",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-webhook-notifier%400.2.4",
-          "publishedAt": "2026-11-22T19:44:55Z",
-          "name": "@emdash-cms/plugin-webhook-notifier@0.2.4"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjcz",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-forms@0.2.14",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-forms%400.2.14",
-          "publishedAt": "2026-11-22T19:44:52Z",
-          "name": "@emdash-cms/plugin-forms@0.2.14"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjcV",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-field-kit@0.1.4",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-field-kit%400.1.4",
-          "publishedAt": "2026-11-22T19:44:49Z",
-          "name": "@emdash-cms/plugin-field-kit@0.1.4"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjby",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-embeds@0.1.60",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-embeds%400.1.60",
-          "publishedAt": "2026-11-22T19:44:46Z",
-          "name": "@emdash-cms/plugin-embeds@0.1.60"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjbO",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-ai-search@0.1.2",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-ai-search%400.1.2",
-          "publishedAt": "2026-11-22T19:44:43Z",
-          "name": "@emdash-cms/plugin-ai-search@0.1.2"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjak",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-ai-moderation@0.2.4",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-ai-moderation%400.2.4",
-          "publishedAt": "2026-11-22T19:44:40Z",
-          "name": "@emdash-cms/plugin-ai-moderation@0.2.4"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjaJ",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/cloudflare@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/cloudflare%401.6.0",
-          "publishedAt": "2026-11-22T19:44:37Z",
-          "name": "@emdash-cms/cloudflare@1.6.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjZu",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "emdash@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/emdash%401.6.0",
-          "publishedAt": "2026-11-22T19:44:34Z",
-          "name": "emdash@1.6.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjZT",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/auth-atproto@0.2.52",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/auth-atproto%400.2.52",
-          "publishedAt": "2026-11-22T19:44:31Z",
-          "name": "@emdash-cms/auth-atproto@0.2.52"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjYw",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/registry-loader@0.1.5",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/registry-loader%400.1.5",
-          "publishedAt": "2026-11-22T19:44:28Z",
-          "name": "@emdash-cms/registry-loader@0.1.5"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjYY",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-cli@0.13.7",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-cli%400.13.7",
-          "publishedAt": "2026-11-22T19:44:25Z",
-          "name": "@emdash-cms/plugin-cli@0.13.7"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjYE",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/admin@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/admin%401.6.0",
-          "publishedAt": "2026-11-22T19:44:22Z",
-          "name": "@emdash-cms/admin@1.6.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjXp",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/registry-client@0.7.3",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/registry-client%400.7.3",
-          "publishedAt": "2026-11-22T19:44:19Z",
-          "name": "@emdash-cms/registry-client@0.7.3"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjXC",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/x402@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/x402%401.6.0",
-          "publishedAt": "2026-11-22T19:44:16Z",
-          "name": "@emdash-cms/x402@1.6.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjWm",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/registry-verification@0.4.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/registry-verification%400.4.0",
-          "publishedAt": "2026-11-22T19:44:13Z",
-          "name": "@emdash-cms/registry-verification@0.4.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjWJ",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/registry-moderation@0.3.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/registry-moderation%400.3.0",
-          "publishedAt": "2026-11-22T19:44:10Z",
-          "name": "@emdash-cms/registry-moderation@0.3.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjVd",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/gutenberg-to-portable-text@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/gutenberg-to-portable-text%401.6.0",
-          "publishedAt": "2026-11-22T19:44:07Z",
-          "name": "@emdash-cms/gutenberg-to-portable-text@1.6.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjVC",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "create-emdash@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/create-emdash%401.6.0",
-          "publishedAt": "2026-11-22T19:44:04Z",
-          "name": "create-emdash@1.6.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjUf",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/blocks@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/blocks%401.6.0",
-          "publishedAt": "2026-11-22T19:44:01Z",
-          "name": "@emdash-cms/blocks@1.6.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bGjT5",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/auth@1.6.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/auth%401.6.0",
-          "publishedAt": "2026-11-22T19:43:58Z",
-          "name": "@emdash-cms/auth@1.6.0"
-        },
-        {
-          "id": "RE_kwDOLFvGAc4bGc7-",
-          "owner": "sweetpad-dev",
-          "repo": "sweetpad",
-          "tag": "cli-v0.1.29",
-          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.29",
-          "publishedAt": "2026-11-22T19:00:28Z",
-          "name": "cli-v0.1.29"
-        },
-        {
-          "id": "RE_kwDORWiFDM4bGW0r",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.2",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.2",
-          "publishedAt": "2026-11-22T18:19:09Z",
-          "name": "v2.2.2"
-        },
-        {
-          "id": "RE_kwDOCnR4Zc4bGJpn",
-          "owner": "JanDeDobbeleer",
-          "repo": "oh-my-posh",
-          "tag": "v33.3.0",
-          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.3.0",
-          "publishedAt": "2026-11-22T16:52:11Z",
-          "name": "v33.3.0"
-        },
-        {
-          "id": "RE_kwDOGNEXps4bF682",
-          "owner": "vrtmrz",
-          "repo": "obsidian-livesync",
-          "tag": "1.0.52",
-          "url": "https://github.com/vrtmrz/obsidian-livesync/releases/tag/1.0.52",
-          "publishedAt": "2026-11-22T15:21:21Z",
-          "name": "1.0.52"
-        },
-        {
-          "id": "RE_kwDOGgFgVM4bFIsf",
-          "owner": "usememos",
-          "repo": "memos",
-          "tag": "26.11.2",
-          "url": "https://github.com/usememos/memos/releases/tag/26.11.2",
-          "publishedAt": "2026-11-22T09:22:22Z",
-          "name": "26.11.2"
-        },
-        {
-          "id": "RE_kwDOOfp6ts4bERM5",
-          "owner": "nickjvandyke",
-          "repo": "eslint-plugin-react-you-might-not-need-an-effect",
-          "tag": "v1.3.1",
-          "url": "https://github.com/nickjvandyke/eslint-plugin-react-you-might-not-need-an-effect/releases/tag/v1.3.1",
-          "publishedAt": "2026-11-22T01:09:03Z",
-          "name": "v1.3.1"
-        }
-      ],
       "2026-11-23": [
         {
           "id": "RE_kwDONOlzK84bMBKA",
@@ -1545,6 +1255,33 @@
       ],
       "2026-11-29": [
         {
+          "id": "RE_kwDOEDZuds4blNOe",
+          "owner": "honkit",
+          "repo": "honkit",
+          "tag": "v8.1.0",
+          "url": "https://github.com/honkit/honkit/releases/tag/v8.1.0",
+          "publishedAt": "2026-11-29T23:10:21Z",
+          "name": "Release v8.1.0"
+        },
+        {
+          "id": "RE_kwDOBqNIoM4blHSU",
+          "owner": "miniflux",
+          "repo": "v2",
+          "tag": "2.3.6",
+          "url": "https://github.com/miniflux/v2/releases/tag/2.3.6",
+          "publishedAt": "2026-11-29T22:31:52Z",
+          "name": "Miniflux 2.3.6"
+        },
+        {
+          "id": "RE_kwDOBMN_y84blHzW",
+          "owner": "chromedp",
+          "repo": "chromedp",
+          "tag": "v0.24.1",
+          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.1",
+          "publishedAt": "2026-11-29T22:30:10Z",
+          "name": "v0.24.1"
+        },
+        {
           "id": "RE_kwDOH-jzvc4blGa3",
           "owner": "ultralytics",
           "repo": "ultralytics",
@@ -1752,8 +1489,8 @@
     "repos": {
       "karb94/neoscroll.nvim": {},
       "miniflux/v2": {
-        "lastReleaseId": "RE_kwDOBqNIoM4ZsUji",
-        "lastPublishedAt": "2026-11-02T04:29:21Z",
+        "lastReleaseId": "RE_kwDOBqNIoM4blHSU",
+        "lastPublishedAt": "2026-11-29T22:31:52Z",
         "releaseHistoryCursor": null
       },
       "nvim-lua/kickstart.nvim": {},
@@ -3765,8 +3502,8 @@
         "releaseHistoryCursor": null
       },
       "chromedp/chromedp": {
-        "lastReleaseId": "RE_kwDOBMN_y84ay4nT",
-        "lastPublishedAt": "2026-11-18T05:04:28Z",
+        "lastReleaseId": "RE_kwDOBMN_y84blHzW",
+        "lastPublishedAt": "2026-11-29T22:30:10Z",
         "releaseHistoryCursor": null
       },
       "tkuchiki/slp": {
@@ -3908,8 +3645,8 @@
       },
       "alyssaxuu/omni": {},
       "honkit/honkit": {
-        "lastReleaseId": "RE_kwDOEDZuds4bjzWH",
-        "lastPublishedAt": "2026-11-29T13:27:44Z",
+        "lastReleaseId": "RE_kwDOEDZuds4blNOe",
+        "lastPublishedAt": "2026-11-29T23:10:21Z",
         "releaseHistoryCursor": null
       },
       "olahol/melody": {},
