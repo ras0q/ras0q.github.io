@@ -2078,6 +2078,159 @@
       ],
       "2026-12-04": [
         {
+          "id": "RE_kwDOJnl4i84b_g1H",
+          "owner": "bufbuild",
+          "repo": "protovalidate",
+          "tag": "v1.3.0",
+          "url": "https://github.com/bufbuild/protovalidate/releases/tag/v1.3.0",
+          "publishedAt": "2026-12-04T19:46:35Z",
+          "name": "v1.3.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4b_Sla",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.840.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.840.0",
+          "publishedAt": "2026-12-04T18:48:20Z",
+          "name": "v0.840.0"
+        },
+        {
+          "id": "RE_kwDOC4NVf84b_Ilz",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "arkregex@0.0.19",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.19",
+          "publishedAt": "2026-12-04T18:09:14Z",
+          "name": "arkregex@0.0.19"
+        },
+        {
+          "id": "RE_kwDOC4NVf84b_Ild",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fast-check@0.0.25",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.25",
+          "publishedAt": "2026-12-04T18:09:13Z",
+          "name": "@ark/fast-check@0.0.25"
+        },
+        {
+          "id": "RE_kwDOC4NVf84b_IlM",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/attest@0.59.4",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.4",
+          "publishedAt": "2026-12-04T18:09:12Z",
+          "name": "@ark/attest@0.59.4"
+        },
+        {
+          "id": "RE_kwDOC4NVf84b_Iky",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fs@0.57.3",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.3",
+          "publishedAt": "2026-12-04T18:09:11Z",
+          "name": "@ark/fs@0.57.3"
+        },
+        {
+          "id": "RE_kwDOC4NVf84b_Ikb",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/aot@3.0.3",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.3",
+          "publishedAt": "2026-12-04T18:09:09Z",
+          "name": "@ark/aot@3.0.3"
+        },
+        {
+          "id": "RE_kwDOQ5Wxys4b_Dsa",
+          "owner": "microsoft",
+          "repo": "copilot-sdk",
+          "tag": "v2.0.8",
+          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.8",
+          "publishedAt": "2026-12-04T17:50:38Z",
+          "name": "v2.0.8"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4b--aY",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.227",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.227",
+          "publishedAt": "2026-12-04T17:31:11Z",
+          "name": "v8.4.227 - `ultralytics 8.4.227` More accurate QNN W8A16 exports with per-channel weight scales (#27540)"
+        },
+        {
+          "id": "RE_kwDOKbIFZc4b-azE",
+          "owner": "astral-sh",
+          "repo": "uv",
+          "tag": "0.13.13",
+          "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+          "publishedAt": "2026-12-04T15:28:05Z",
+          "name": "0.13.13"
+        },
+        {
+          "id": "RE_kwDOPn2YWs4b-TUi",
+          "owner": "docker",
+          "repo": "docker-agent",
+          "tag": "v1.170.1",
+          "url": "https://github.com/docker/docker-agent/releases/tag/v1.170.1",
+          "publishedAt": "2026-12-04T15:03:36Z",
+          "name": "v1.170.1"
+        },
+        {
+          "id": "RE_kwDOC1Nn4M4b-MxU",
+          "owner": "sue445",
+          "repo": "gitpanda",
+          "tag": "v1.2.0",
+          "url": "https://github.com/sue445/gitpanda/releases/tag/v1.2.0",
+          "publishedAt": "2026-12-04T14:43:21Z",
+          "name": "v1.2.0"
+        },
+        {
+          "id": "RE_kwDOI2v4zc4b-JO7",
+          "owner": "pionxzh",
+          "repo": "wakaru",
+          "tag": "v1.18.0",
+          "url": "https://github.com/pionxzh/wakaru/releases/tag/v1.18.0",
+          "publishedAt": "2026-12-04T14:32:23Z",
+          "name": "v1.18.0"
+        },
+        {
+          "id": "RE_kwDOEd6VoM4b9tsf",
+          "owner": "traPtitech",
+          "repo": "NeoShowcase",
+          "tag": "v1.10.42",
+          "url": "https://github.com/traPtitech/NeoShowcase/releases/tag/v1.10.42",
+          "publishedAt": "2026-12-04T12:55:57Z",
+          "name": "v1.10.42"
+        },
+        {
+          "id": "RE_kwDOBoRDs84b9fiQ",
+          "owner": "traPtitech",
+          "repo": "traQ",
+          "tag": "v3.33.0",
+          "url": "https://github.com/traPtitech/traQ/releases/tag/v3.33.0",
+          "publishedAt": "2026-12-04T12:02:23Z",
+          "name": "v3.33.0"
+        },
+        {
+          "id": "RE_kwDOCRgRGs4b9PXH",
+          "owner": "wasmerio",
+          "repo": "wasmer",
+          "tag": "v7.6.0",
+          "url": "https://github.com/wasmerio/wasmer/releases/tag/v7.6.0",
+          "publishedAt": "2026-12-04T11:43:52Z",
+          "name": "Release v7.6.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4b9YcW",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.3",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.3",
+          "publishedAt": "2026-12-04T11:40:45Z",
+          "name": "v2026.12.3: Declared agent skills, uninstall hooks, and monorepo-wide mise audit"
+        },
+        {
           "id": "RE_kwDOE4c3is4b8zbd",
           "owner": "mantinedev",
           "repo": "mantine",
@@ -2652,8 +2805,8 @@
         "releaseHistoryCursor": null
       },
       "pionxzh/wakaru": {
-        "lastReleaseId": "RE_kwDOI2v4zc4a1_ER",
-        "lastPublishedAt": "2026-11-18T17:59:29Z",
+        "lastReleaseId": "RE_kwDOI2v4zc4b-JO7",
+        "lastPublishedAt": "2026-12-04T14:32:23Z",
         "releaseHistoryCursor": null
       },
       "Akifyss/obsidian-border": {
@@ -2798,8 +2951,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4b5deR",
-        "lastPublishedAt": "2026-12-03T16:45:06Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4b_Sla",
+        "lastPublishedAt": "2026-12-04T18:48:20Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3039,8 +3192,8 @@
         "releaseHistoryCursor": null
       },
       "docker/docker-agent": {
-        "lastReleaseId": "RE_kwDOPn2YWs4b8ZCv",
-        "lastPublishedAt": "2026-12-04T07:24:24Z",
+        "lastReleaseId": "RE_kwDOPn2YWs4b-TUi",
+        "lastPublishedAt": "2026-12-04T15:03:36Z",
         "releaseHistoryCursor": null
       },
       "apple/swift-homomorphic-encryption": {
@@ -3141,8 +3294,8 @@
       },
       "agentsmd/agents.md": {},
       "arktypeio/arktype": {
-        "lastReleaseId": "RE_kwDOC4NVf84b7A4f",
-        "lastPublishedAt": "2026-12-03T22:50:13Z",
+        "lastReleaseId": "RE_kwDOC4NVf84b_Ilz",
+        "lastPublishedAt": "2026-12-04T18:09:14Z",
         "releaseHistoryCursor": null
       },
       "ericc-ch/copilot-api": {
@@ -3528,8 +3681,8 @@
         "lastPublishedAt": "2026-07-08T15:58:56Z"
       },
       "wasmerio/wasmer": {
-        "lastReleaseId": "RE_kwDOCRgRGs4X5Akk",
-        "lastPublishedAt": "2026-10-01T11:32:50Z",
+        "lastReleaseId": "RE_kwDOCRgRGs4b9PXH",
+        "lastPublishedAt": "2026-12-04T11:43:52Z",
         "releaseHistoryCursor": null
       },
       "yui540/css-animations": {},
@@ -3666,8 +3819,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4b2vzV",
-        "lastPublishedAt": "2026-12-03T06:36:19Z",
+        "lastReleaseId": "RE_kwDOIvux3s4b9YcW",
+        "lastPublishedAt": "2026-12-04T11:40:45Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -4000,8 +4153,8 @@
         "lastPublishedAt": "2026-03-22T10:54:09Z"
       },
       "astral-sh/uv": {
-        "lastReleaseId": "RE_kwDOKbIFZc4bv4Fw",
-        "lastPublishedAt": "2026-12-01T22:25:48Z",
+        "lastReleaseId": "RE_kwDOKbIFZc4b-azE",
+        "lastPublishedAt": "2026-12-04T15:28:05Z",
         "releaseHistoryCursor": null
       },
       "snarfed/bridgy-fed": {},
@@ -4109,8 +4262,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4b1qRj",
-        "lastPublishedAt": "2026-12-02T23:51:27Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4b--aY",
+        "lastPublishedAt": "2026-12-04T17:31:11Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4303,8 +4456,9 @@
         "releaseHistoryCursor": null
       },
       "bufbuild/protovalidate": {
-        "lastReleaseId": "RE_kwDOJnl4i84U9wEU",
-        "lastPublishedAt": "2026-07-09T19:13:48Z"
+        "lastReleaseId": "RE_kwDOJnl4i84b_g1H",
+        "lastPublishedAt": "2026-12-04T19:46:35Z",
+        "releaseHistoryCursor": null
       },
       "bufbuild/protoc-gen-validate": {
         "lastReleaseId": "RE_kwDOBk0IP84RJvl-",
@@ -4348,8 +4502,8 @@
       },
       "SSlime-s/qtheme-v2": {},
       "traPtitech/NeoShowcase": {
-        "lastReleaseId": "RE_kwDOEd6VoM4bX9Pj",
-        "lastPublishedAt": "2026-11-26T10:36:07Z",
+        "lastReleaseId": "RE_kwDOEd6VoM4b9tsf",
+        "lastPublishedAt": "2026-12-04T12:55:57Z",
         "releaseHistoryCursor": null
       },
       "toshusai/one": {},
@@ -4737,8 +4891,8 @@
       },
       "olahol/melody": {},
       "traPtitech/traQ": {
-        "lastReleaseId": "RE_kwDOBoRDs84ae3ov",
-        "lastPublishedAt": "2026-11-13T14:02:56Z",
+        "lastReleaseId": "RE_kwDOBoRDs84b9fiQ",
+        "lastPublishedAt": "2026-12-04T12:02:23Z",
         "releaseHistoryCursor": null
       },
       "ryanoasis/nerd-fonts": {
@@ -4900,8 +5054,8 @@
         "releaseHistoryCursor": null
       },
       "sue445/gitpanda": {
-        "lastReleaseId": "RE_kwDOC1Nn4M4bfulN",
-        "lastPublishedAt": "2026-11-28T04:36:28Z",
+        "lastReleaseId": "RE_kwDOC1Nn4M4b-MxU",
+        "lastPublishedAt": "2026-12-04T14:43:21Z",
         "releaseHistoryCursor": null
       },
       "smart-splits-nvim/smart-splits.nvim": {
@@ -5004,8 +5158,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/copilot-sdk": {
-        "lastReleaseId": "RE_kwDOQ5Wxys4b58QK",
-        "lastPublishedAt": "2026-12-03T18:31:06Z",
+        "lastReleaseId": "RE_kwDOQ5Wxys4b_Dsa",
+        "lastPublishedAt": "2026-12-04T17:50:38Z",
         "releaseHistoryCursor": null
       },
       "aidnetic/deadcode": {},
