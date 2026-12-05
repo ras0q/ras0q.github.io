@@ -2,169 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "days": {
-      "2026-11-27": [
-        {
-          "id": "RE_kwDOQvjuaM4bfBok",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.810.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.810.0",
-          "publishedAt": "2026-11-27T22:26:27Z",
-          "name": "v0.810.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bewWH",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.809.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.809.0",
-          "publishedAt": "2026-11-27T20:43:53Z",
-          "name": "v0.809.0"
-        },
-        {
-          "id": "RE_kwDOIIPL1M4berhb",
-          "owner": "webpro-nl",
-          "repo": "knip",
-          "tag": "knip@6.49.0",
-          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.49.0",
-          "publishedAt": "2026-11-27T20:16:25Z",
-          "name": "Release 6.49.0"
-        },
-        {
-          "id": "RE_kwDOF0rAvc4bejwd",
-          "owner": "OpenWonderLabs",
-          "repo": "homebridge-switchbot",
-          "tag": "v5.6.0",
-          "url": "https://github.com/OpenWonderLabs/homebridge-switchbot/releases/tag/v5.6.0",
-          "publishedAt": "2026-11-27T19:34:26Z",
-          "name": "v5.6.0"
-        },
-        {
-          "id": "RE_kwDOAQ5kSs4beiqW",
-          "owner": "joerick",
-          "repo": "pyinstrument",
-          "tag": "v5.1.4",
-          "url": "https://github.com/joerick/pyinstrument/releases/tag/v5.1.4",
-          "publishedAt": "2026-11-27T19:28:47Z"
-        },
-        {
-          "id": "RE_kwDOF0rAvc4beh7I",
-          "owner": "OpenWonderLabs",
-          "repo": "homebridge-switchbot",
-          "tag": "v5.5.2",
-          "url": "https://github.com/OpenWonderLabs/homebridge-switchbot/releases/tag/v5.5.2",
-          "publishedAt": "2026-11-27T19:24:51Z",
-          "name": "v5.5.2"
-        },
-        {
-          "id": "RE_kwDOPbFNk84bd_mZ",
-          "owner": "earendil-works",
-          "repo": "pi",
-          "tag": "v1.7.0",
-          "url": "https://github.com/earendil-works/pi/releases/tag/v1.7.0",
-          "publishedAt": "2026-11-27T17:01:43Z",
-          "name": "v1.7.0"
-        },
-        {
-          "id": "RE_kwDOOt6mSM4bdOzd",
-          "owner": "charmbracelet",
-          "repo": "crush",
-          "tag": "v0.104.0",
-          "url": "https://github.com/charmbracelet/crush/releases/tag/v0.104.0",
-          "publishedAt": "2026-11-27T13:39:18Z",
-          "name": "v0.104.0"
-        },
-        {
-          "id": "RE_kwDOQ5Wxys4bdKnW",
-          "owner": "microsoft",
-          "repo": "copilot-sdk",
-          "tag": "v2.0.4",
-          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.4",
-          "publishedAt": "2026-11-27T13:23:09Z",
-          "name": "v2.0.4"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bc7-q",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.808.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.808.0",
-          "publishedAt": "2026-11-27T12:24:50Z",
-          "name": "v0.808.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bcm3g",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.807.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.807.0",
-          "publishedAt": "2026-11-27T10:57:12Z",
-          "name": "v0.807.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bcahp",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.806.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.806.0",
-          "publishedAt": "2026-11-27T10:11:05Z",
-          "name": "v0.806.0"
-        },
-        {
-          "id": "RE_kwDOPn2YWs4bb47t",
-          "owner": "docker",
-          "repo": "docker-agent",
-          "tag": "v1.167.0",
-          "url": "https://github.com/docker/docker-agent/releases/tag/v1.167.0",
-          "publishedAt": "2026-11-27T07:47:33Z",
-          "name": "v1.167.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bbaHT",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.805.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.805.0",
-          "publishedAt": "2026-11-27T04:33:17Z",
-          "name": "v0.805.0"
-        },
-        {
-          "id": "RE_kwDOFYUYQs4bbK4S",
-          "owner": "slidevjs",
-          "repo": "slidev",
-          "tag": "v53.2.0",
-          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.2.0",
-          "publishedAt": "2026-11-27T02:49:12Z",
-          "name": "v53.2.0"
-        },
-        {
-          "id": "RE_kwDOMRmaUs4ba-dm",
-          "owner": "amnweb",
-          "repo": "yasb",
-          "tag": "v2.0.9",
-          "url": "https://github.com/amnweb/yasb/releases/tag/v2.0.9",
-          "publishedAt": "2026-11-27T01:26:21Z",
-          "name": "v2.0.9"
-        },
-        {
-          "id": "RE_kwDOQ63fjM4ba-OO",
-          "owner": "eugenioenko",
-          "repo": "ttt",
-          "tag": "v1.14.0",
-          "url": "https://github.com/eugenioenko/ttt/releases/tag/v1.14.0",
-          "publishedAt": "2026-11-27T01:17:11Z",
-          "name": "v1.14.0"
-        }
-      ],
       "2026-11-28": [
         {
           "id": "RE_kwDOEDZuds4biKwf",
@@ -2078,6 +1924,15 @@
       ],
       "2026-12-04": [
         {
+          "id": "RE_kwDOMKikt84b_j79",
+          "owner": "apple",
+          "repo": "swift-homomorphic-encryption",
+          "tag": "1.1.0",
+          "url": "https://github.com/apple/swift-homomorphic-encryption/releases/tag/1.1.0",
+          "publishedAt": "2026-12-04T23:42:21Z",
+          "name": "Swift Homomorphic Encryption 1.1.0"
+        },
+        {
           "id": "RE_kwDOJnl4i84b_g1H",
           "owner": "bufbuild",
           "repo": "protovalidate",
@@ -2716,6 +2571,89 @@
           "publishedAt": "2026-12-04T01:49:10Z",
           "name": "cli-v0.1.36"
         }
+      ],
+      "2026-12-05": [
+        {
+          "id": "RE_kwDOQvjuaM4cBHeW",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.843.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.843.0",
+          "publishedAt": "2026-12-05T05:36:57Z",
+          "name": "v0.843.0"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cBBaI",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "arkregex@0.0.20",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.20",
+          "publishedAt": "2026-12-05T04:50:06Z",
+          "name": "arkregex@0.0.20"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cBBaC",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fast-check@0.0.26",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.26",
+          "publishedAt": "2026-12-05T04:50:05Z",
+          "name": "@ark/fast-check@0.0.26"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cBBZ2",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/attest@0.59.5",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.5",
+          "publishedAt": "2026-12-05T04:50:04Z",
+          "name": "@ark/attest@0.59.5"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cBBZx",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fs@0.57.4",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.4",
+          "publishedAt": "2026-12-05T04:50:03Z",
+          "name": "@ark/fs@0.57.4"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cBBZn",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/aot@3.0.4",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.4",
+          "publishedAt": "2026-12-05T04:50:02Z",
+          "name": "@ark/aot@3.0.4"
+        },
+        {
+          "id": "RE_kwDOAoUxF84cBBK-",
+          "owner": "preactjs",
+          "repo": "preact",
+          "tag": "11.3.0",
+          "url": "https://github.com/preactjs/preact/releases/tag/11.3.0",
+          "publishedAt": "2026-12-05T04:49:52Z",
+          "name": "11.3.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cA4PH",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.842.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.842.0",
+          "publishedAt": "2026-12-05T03:40:58Z",
+          "name": "v0.842.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cAjMx",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.841.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.841.0",
+          "publishedAt": "2026-12-05T01:06:25Z",
+          "name": "v0.841.0"
+        }
       ]
     }
   },
@@ -2951,8 +2889,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4b_Sla",
-        "lastPublishedAt": "2026-12-04T18:48:20Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cBHeW",
+        "lastPublishedAt": "2026-12-05T05:36:57Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3197,8 +3135,9 @@
         "releaseHistoryCursor": null
       },
       "apple/swift-homomorphic-encryption": {
-        "lastReleaseId": "RE_kwDOMKikt84T2xKL",
-        "lastPublishedAt": "2026-06-03T13:53:09Z"
+        "lastReleaseId": "RE_kwDOMKikt84b_j79",
+        "lastPublishedAt": "2026-12-04T23:42:21Z",
+        "releaseHistoryCursor": null
       },
       "k1LoW/gostyle": {
         "lastReleaseId": "RE_kwDOKR29284YTJgT",
@@ -3294,8 +3233,8 @@
       },
       "agentsmd/agents.md": {},
       "arktypeio/arktype": {
-        "lastReleaseId": "RE_kwDOC4NVf84b_Ilz",
-        "lastPublishedAt": "2026-12-04T18:09:14Z",
+        "lastReleaseId": "RE_kwDOC4NVf84cBBaI",
+        "lastPublishedAt": "2026-12-05T04:50:06Z",
         "releaseHistoryCursor": null
       },
       "ericc-ch/copilot-api": {
@@ -3809,8 +3748,8 @@
         "lastPublishedAt": "2024-12-24T12:10:23Z"
       },
       "preactjs/preact": {
-        "lastReleaseId": "RE_kwDOAoUxF84aAK2-",
-        "lastPublishedAt": "2026-11-06T08:18:41Z",
+        "lastReleaseId": "RE_kwDOAoUxF84cBBK-",
+        "lastPublishedAt": "2026-12-05T04:49:52Z",
         "releaseHistoryCursor": null
       },
       "47ng/nuqs": {
