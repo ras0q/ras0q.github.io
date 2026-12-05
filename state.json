@@ -2574,6 +2574,60 @@
       ],
       "2026-12-05": [
         {
+          "id": "RE_kwDOQvjuaM4cCqp1",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.844.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.844.0",
+          "publishedAt": "2026-12-05T16:11:54Z",
+          "name": "v0.844.0"
+        },
+        {
+          "id": "RE_kwDOIIPL1M4cCIFG",
+          "owner": "webpro-nl",
+          "repo": "knip",
+          "tag": "knip@6.52.0",
+          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.52.0",
+          "publishedAt": "2026-12-05T12:51:00Z",
+          "name": "Release 6.52.0"
+        },
+        {
+          "id": "RE_kwDOE7TOLM4cCE_h",
+          "owner": "evrone",
+          "repo": "go-clean-template",
+          "tag": "v1.9.5",
+          "url": "https://github.com/evrone/go-clean-template/releases/tag/v1.9.5",
+          "publishedAt": "2026-12-05T12:31:36Z",
+          "name": "v1.9.5"
+        },
+        {
+          "id": "RE_kwDOOr4uZ84cBQQA",
+          "owner": "callumalpass",
+          "repo": "tasknotes",
+          "tag": "5.1.2",
+          "url": "https://github.com/callumalpass/tasknotes/releases/tag/5.1.2",
+          "publishedAt": "2026-12-05T06:53:53Z",
+          "name": "5.1.2"
+        },
+        {
+          "id": "RE_kwDOCk1n-s4cBO-m",
+          "owner": "eure",
+          "repo": "swift-storybook",
+          "tag": "3.5.0",
+          "url": "https://github.com/eure/swift-storybook/releases/tag/3.5.0",
+          "publishedAt": "2026-12-05T06:35:34Z",
+          "name": "3.5.0"
+        },
+        {
+          "id": "RE_kwDOCh0R8c4cBJ3D",
+          "owner": "vlang",
+          "repo": "v",
+          "tag": "0.5.3",
+          "url": "https://github.com/vlang/v/releases/tag/0.5.3",
+          "publishedAt": "2026-12-05T05:56:11Z",
+          "name": "0.5.3"
+        },
+        {
           "id": "RE_kwDOQvjuaM4cBHeW",
           "owner": "ubugeeei-prod",
           "repo": "vize",
@@ -2889,8 +2943,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cBHeW",
-        "lastPublishedAt": "2026-12-05T05:36:57Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cCqp1",
+        "lastPublishedAt": "2026-12-05T16:11:54Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3164,8 +3218,8 @@
         "releaseHistoryCursor": null
       },
       "webpro-nl/knip": {
-        "lastReleaseId": "RE_kwDOIIPL1M4b8WXB",
-        "lastPublishedAt": "2026-12-04T07:10:29Z",
+        "lastReleaseId": "RE_kwDOIIPL1M4cCIFG",
+        "lastPublishedAt": "2026-12-05T12:51:00Z",
         "releaseHistoryCursor": null
       },
       "mmulet/term.everything": {},
@@ -3187,8 +3241,8 @@
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
-        "lastReleaseId": "RE_kwDOOr4uZ84byaNu",
-        "lastPublishedAt": "2026-12-02T11:23:37Z",
+        "lastReleaseId": "RE_kwDOOr4uZ84cBQQA",
+        "lastPublishedAt": "2026-12-05T06:53:53Z",
         "releaseHistoryCursor": null
       },
       "taskgenius/taskgenius-plugin": {
@@ -3599,8 +3653,8 @@
       },
       "tmc/nlm": {},
       "eure/swift-storybook": {
-        "lastReleaseId": "RE_kwDOCk1n-s4bjhVi",
-        "lastPublishedAt": "2026-11-29T11:25:33Z",
+        "lastReleaseId": "RE_kwDOCk1n-s4cBO-m",
+        "lastPublishedAt": "2026-12-05T06:35:34Z",
         "releaseHistoryCursor": null
       },
       "subframe7536/maple-font": {
@@ -4727,8 +4781,8 @@
         "releaseHistoryCursor": null
       },
       "evrone/go-clean-template": {
-        "lastReleaseId": "RE_kwDOE7TOLM4blEqY",
-        "lastPublishedAt": "2026-11-29T22:07:30Z",
+        "lastReleaseId": "RE_kwDOE7TOLM4cCE_h",
+        "lastPublishedAt": "2026-12-05T12:31:36Z",
         "releaseHistoryCursor": null
       },
       "uber-go/guide": {
@@ -4875,8 +4929,9 @@
       },
       "lowlighter/gracidea": {},
       "vlang/v": {
-        "lastReleaseId": "RE_kwDOCh0R8c4VCEXp",
-        "lastPublishedAt": "2026-07-12T22:56:06Z"
+        "lastReleaseId": "RE_kwDOCh0R8c4cBJ3D",
+        "lastPublishedAt": "2026-12-05T05:56:11Z",
+        "releaseHistoryCursor": null
       },
       "season1618/PentagonScript": {},
       "Mojashi/better-t2schola": {},
