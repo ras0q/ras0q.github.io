@@ -2418,6 +2418,58 @@
       ],
       "2026-12-06": [
         {
+          "id": "RE_kwDOIvux3s4cFIvg",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.4",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.4",
+          "publishedAt": "2026-12-06T11:05:15Z",
+          "name": "v2026.12.4: Skills from URLs, local paths and releases; faster command wrappers; Homebrew caveats"
+        },
+        {
+          "id": "RE_kwDORsUayc4cFAPO",
+          "owner": "babarot",
+          "repo": "gh-infra",
+          "tag": "v0.22.2",
+          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.22.2",
+          "publishedAt": "2026-12-06T10:00:38Z",
+          "name": "v0.22.2"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cEurC",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.851.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.851.0",
+          "publishedAt": "2026-12-06T08:02:20Z"
+        },
+        {
+          "id": "RE_kwDOBMN_y84cEeCv",
+          "owner": "chromedp",
+          "repo": "chromedp",
+          "tag": "v0.24.6",
+          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.6",
+          "publishedAt": "2026-12-06T05:40:18Z",
+          "name": "v0.24.6"
+        },
+        {
+          "id": "RE_kwDOBMN_y84cEbLH",
+          "owner": "chromedp",
+          "repo": "chromedp",
+          "tag": "v0.24.5",
+          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.5",
+          "publishedAt": "2026-12-06T05:17:21Z",
+          "name": "v0.24.5"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cERrL",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.850.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.850.0",
+          "publishedAt": "2026-12-06T04:05:09Z"
+        },
+        {
           "id": "RE_kwDOH-jzvc4cD8TP",
           "owner": "ultralytics",
           "repo": "ultralytics",
@@ -2569,8 +2621,8 @@
         "releaseHistoryCursor": null
       },
       "babarot/gh-infra": {
-        "lastReleaseId": "RE_kwDORsUayc4b2KKC",
-        "lastPublishedAt": "2026-12-03T02:43:44Z",
+        "lastReleaseId": "RE_kwDORsUayc4cFAPO",
+        "lastPublishedAt": "2026-12-06T10:00:38Z",
         "releaseHistoryCursor": null
       },
       "ras0q/noy": {
@@ -2661,8 +2713,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cDteZ",
-        "lastPublishedAt": "2026-12-05T23:29:51Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cEurC",
+        "lastPublishedAt": "2026-12-06T08:02:20Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3530,8 +3582,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4b9YcW",
-        "lastPublishedAt": "2026-12-04T11:40:45Z",
+        "lastReleaseId": "RE_kwDOIvux3s4cFIvg",
+        "lastPublishedAt": "2026-12-06T11:05:15Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -4453,8 +4505,8 @@
         "releaseHistoryCursor": null
       },
       "chromedp/chromedp": {
-        "lastReleaseId": "RE_kwDOBMN_y84cDd6u",
-        "lastPublishedAt": "2026-12-05T21:28:33Z",
+        "lastReleaseId": "RE_kwDOBMN_y84cEeCv",
+        "lastPublishedAt": "2026-12-06T05:40:18Z",
         "releaseHistoryCursor": null
       },
       "tkuchiki/slp": {
