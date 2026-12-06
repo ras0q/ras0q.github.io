@@ -2418,6 +2418,100 @@
       ],
       "2026-12-06": [
         {
+          "id": "RE_kwDOCciW1M4cGvKG",
+          "owner": "files-community",
+          "repo": "Files",
+          "tag": "v4.4",
+          "url": "https://github.com/files-community/Files/releases/tag/v4.4",
+          "publishedAt": "2026-12-06T20:51:19Z",
+          "name": "v4.4"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4cGn_v",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.13.1",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.13.1",
+          "publishedAt": "2026-12-06T20:07:41Z",
+          "name": "4.13.1"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cGixC",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.856.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.856.0",
+          "publishedAt": "2026-12-06T19:42:24Z"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4cGjeA",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.13.0",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.13.0",
+          "publishedAt": "2026-12-06T19:40:25Z",
+          "name": "4.13.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cGTgX",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.855.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.855.0",
+          "publishedAt": "2026-12-06T18:11:39Z"
+        },
+        {
+          "id": "RE_kwDOBlwsqc4cGOC2",
+          "owner": "air-verse",
+          "repo": "air",
+          "tag": "v1.67.5",
+          "url": "https://github.com/air-verse/air/releases/tag/v1.67.5",
+          "publishedAt": "2026-12-06T17:34:19Z",
+          "name": "v1.67.5"
+        },
+        {
+          "id": "RE_kwDOIIPL1M4cF9Yv",
+          "owner": "webpro-nl",
+          "repo": "knip",
+          "tag": "knip@6.53.0",
+          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.53.0",
+          "publishedAt": "2026-12-06T15:59:55Z",
+          "name": "Release 6.53.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cF6bF",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.854.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.854.0",
+          "publishedAt": "2026-12-06T15:51:08Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cFkun",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.853.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.853.0",
+          "publishedAt": "2026-12-06T13:53:35Z"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4cFdX3",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v7.24.0",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.24.0",
+          "publishedAt": "2026-12-06T13:05:59Z",
+          "name": "v7.24.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cFbsq",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.852.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.852.0",
+          "publishedAt": "2026-12-06T13:01:56Z"
+        },
+        {
           "id": "RE_kwDOIvux3s4cFIvg",
           "owner": "jdx",
           "repo": "mise",
@@ -2713,8 +2807,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cEurC",
-        "lastPublishedAt": "2026-12-06T08:02:20Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cGixC",
+        "lastPublishedAt": "2026-12-06T19:42:24Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2988,8 +3082,8 @@
         "releaseHistoryCursor": null
       },
       "webpro-nl/knip": {
-        "lastReleaseId": "RE_kwDOIIPL1M4cCIFG",
-        "lastPublishedAt": "2026-12-05T12:51:00Z",
+        "lastReleaseId": "RE_kwDOIIPL1M4cF9Yv",
+        "lastPublishedAt": "2026-12-06T15:59:55Z",
         "releaseHistoryCursor": null
       },
       "mmulet/term.everything": {},
@@ -3401,8 +3495,8 @@
         "lastPublishedAt": "2024-12-05T18:51:33Z"
       },
       "files-community/Files": {
-        "lastReleaseId": "RE_kwDOCciW1M4Ybcft",
-        "lastPublishedAt": "2026-10-11T18:35:07Z",
+        "lastReleaseId": "RE_kwDOCciW1M4cGvKG",
+        "lastPublishedAt": "2026-12-06T20:51:19Z",
         "releaseHistoryCursor": null
       },
       "pfrankov/obsidian-ai-providers": {
@@ -4015,8 +4109,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4cDdj7",
-        "lastPublishedAt": "2026-12-05T21:26:15Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4cGn_v",
+        "lastPublishedAt": "2026-12-06T20:07:41Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4689,8 +4783,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4bgAT6",
-        "lastPublishedAt": "2026-11-28T07:13:13Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4cFdX3",
+        "lastPublishedAt": "2026-12-06T13:05:59Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
@@ -4767,8 +4861,8 @@
         "releaseHistoryCursor": null
       },
       "air-verse/air": {
-        "lastReleaseId": "RE_kwDOBlwsqc4Vq0b6",
-        "lastPublishedAt": "2026-08-01T14:40:15Z",
+        "lastReleaseId": "RE_kwDOBlwsqc4cGOC2",
+        "lastPublishedAt": "2026-12-06T17:34:19Z",
         "releaseHistoryCursor": null
       },
       "AlecAivazis/survey": {
