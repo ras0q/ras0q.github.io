@@ -2,395 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-11-28",
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "days": {
-      "2026-11-28": [
-        {
-          "id": "RE_kwDOEDZuds4biKwf",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v7.0.3",
-          "url": "https://github.com/honkit/honkit/releases/tag/v7.0.3",
-          "publishedAt": "2026-11-28T23:43:17Z",
-          "name": "Release v7.0.3"
-        },
-        {
-          "id": "RE_kwDOHdhDLs4biKwS",
-          "owner": "taskgenius",
-          "repo": "taskgenius-plugin",
-          "tag": "10.1.1",
-          "url": "https://github.com/taskgenius/taskgenius-plugin/releases/tag/10.1.1",
-          "publishedAt": "2026-11-28T23:43:15Z",
-          "name": "10.1.1"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4biBGy",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.815.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.815.0",
-          "publishedAt": "2026-11-28T22:25:30Z",
-          "name": "v0.815.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bh6yc",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.814.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.814.0",
-          "publishedAt": "2026-11-28T21:35:55Z",
-          "name": "v0.814.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bheZ-",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/pds@0.20.1",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/pds%400.20.1",
-          "publishedAt": "2026-11-28T18:15:21Z",
-          "name": "@getcirrus/pds@0.20.1"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bheZp",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "upgrade-pds@0.1.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/upgrade-pds%400.1.0",
-          "publishedAt": "2026-11-28T18:15:18Z",
-          "name": "upgrade-pds@0.1.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bheZO",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/oauth-provider@0.7.1",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/oauth-provider%400.7.1",
-          "publishedAt": "2026-11-28T18:15:15Z",
-          "name": "@getcirrus/oauth-provider@0.7.1"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bheYw",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "create-pds@0.1.2",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/create-pds%400.1.2",
-          "publishedAt": "2026-11-28T18:15:12Z",
-          "name": "create-pds@0.1.2"
-        },
-        {
-          "id": "RE_kwDOO2B60c4bhdEI",
-          "owner": "anareaty",
-          "repo": "pretty-properties",
-          "tag": "2.3.5",
-          "url": "https://github.com/anareaty/pretty-properties/releases/tag/2.3.5",
-          "publishedAt": "2026-11-28T18:11:18Z",
-          "name": "2.3.5"
-        },
-        {
-          "id": "RE_kwDORsUayc4bhUZv",
-          "owner": "babarot",
-          "repo": "gh-infra",
-          "tag": "v0.22.0",
-          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.22.0",
-          "publishedAt": "2026-11-28T17:08:59Z",
-          "name": "v0.22.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bhOZK",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/space-conformance@0.1.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/space-conformance%400.1.0",
-          "publishedAt": "2026-11-28T16:30:08Z",
-          "name": "@getcirrus/space-conformance@0.1.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bhOYe",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/pds@0.20.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/pds%400.20.0",
-          "publishedAt": "2026-11-28T16:30:05Z",
-          "name": "@getcirrus/pds@0.20.0"
-        },
-        {
-          "id": "RE_kwDOHdhDLs4bhKSH",
-          "owner": "taskgenius",
-          "repo": "taskgenius-plugin",
-          "tag": "10.1.0",
-          "url": "https://github.com/taskgenius/taskgenius-plugin/releases/tag/10.1.0",
-          "publishedAt": "2026-11-28T16:03:26Z",
-          "name": "10.1.0"
-        },
-        {
-          "id": "RE_kwDOE4c3is4bg-gd",
-          "owner": "mantinedev",
-          "repo": "mantine",
-          "tag": "9.8.3",
-          "url": "https://github.com/mantinedev/mantine/releases/tag/9.8.3",
-          "publishedAt": "2026-11-28T14:49:21Z",
-          "name": "9.8.3"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bgo7D",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/spaces@0.2.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/spaces%400.2.0",
-          "publishedAt": "2026-11-28T12:24:20Z",
-          "name": "@getcirrus/spaces@0.2.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bgo6s",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/oauth-provider@0.7.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/oauth-provider%400.7.0",
-          "publishedAt": "2026-11-28T12:24:17Z",
-          "name": "@getcirrus/oauth-provider@0.7.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bgo6N",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "create-pds@0.1.1",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/create-pds%400.1.1",
-          "publishedAt": "2026-11-28T12:24:14Z",
-          "name": "create-pds@0.1.1"
-        },
-        {
-          "id": "RE_kwDOLFvGAc4bglRY",
-          "owner": "sweetpad-dev",
-          "repo": "sweetpad",
-          "tag": "cli-v0.1.31",
-          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.31",
-          "publishedAt": "2026-11-28T11:58:38Z",
-          "name": "cli-v0.1.31"
-        },
-        {
-          "id": "RE_kwDOHdhDLs4bgj_8",
-          "owner": "taskgenius",
-          "repo": "taskgenius-plugin",
-          "tag": "10.0.1",
-          "url": "https://github.com/taskgenius/taskgenius-plugin/releases/tag/10.0.1",
-          "publishedAt": "2026-11-28T11:50:53Z",
-          "name": "10.0.1"
-        },
-        {
-          "id": "RE_kwDOEDZuds4bgjoG",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v7.0.2",
-          "url": "https://github.com/honkit/honkit/releases/tag/v7.0.2",
-          "publishedAt": "2026-11-28T11:48:01Z",
-          "name": "Release v7.0.2"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgeYV",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "v1.29.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/v1.29.0",
-          "publishedAt": "2026-11-28T11:08:44Z",
-          "name": "v1.29.0"
-        },
-        {
-          "id": "RE_kwDOHdhDLs4bgWW6",
-          "owner": "taskgenius",
-          "repo": "taskgenius-plugin",
-          "tag": "10.0.0",
-          "url": "https://github.com/taskgenius/taskgenius-plugin/releases/tag/10.0.0",
-          "publishedAt": "2026-11-28T10:09:22Z",
-          "name": "10.0.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bgRmb",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.813.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.813.0",
-          "publishedAt": "2026-11-28T09:35:07Z",
-          "name": "v0.813.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgRPj",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-manifests-v0.19.14",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-manifests-v0.19.14",
-          "publishedAt": "2026-11-28T09:31:41Z",
-          "name": "binstalk-manifests-v0.19.14"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgROD",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-v0.32.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-v0.32.0",
-          "publishedAt": "2026-11-28T09:31:30Z",
-          "name": "binstalk-v0.32.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgREt",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "detect-targets-v0.1.99",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/detect-targets-v0.1.99",
-          "publishedAt": "2026-11-28T09:30:25Z",
-          "name": "detect-targets-v0.1.99"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgRDI",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-registry-v0.14.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-registry-v0.14.0",
-          "publishedAt": "2026-11-28T09:30:15Z",
-          "name": "binstalk-registry-v0.14.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgRBK",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-fetchers-v0.11.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-fetchers-v0.11.0",
-          "publishedAt": "2026-11-28T09:30:05Z",
-          "name": "binstalk-fetchers-v0.11.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgQ_y",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-git-repo-api-v0.6.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-git-repo-api-v0.6.0",
-          "publishedAt": "2026-11-28T09:29:56Z",
-          "name": "binstalk-git-repo-api-v0.6.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgQ-n",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-downloader-v0.15.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-downloader-v0.15.0",
-          "publishedAt": "2026-11-28T09:29:46Z",
-          "name": "binstalk-downloader-v0.15.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgQ3A",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-bins-v0.9.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-bins-v0.9.0",
-          "publishedAt": "2026-11-28T09:28:56Z",
-          "name": "binstalk-bins-v0.9.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgQ14",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "binstalk-types-v0.12.0",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-types-v0.12.0",
-          "publishedAt": "2026-11-28T09:28:47Z",
-          "name": "binstalk-types-v0.12.0"
-        },
-        {
-          "id": "RE_kwDOEyYzbs4bgQ0k",
-          "owner": "cargo-bins",
-          "repo": "cargo-binstall",
-          "tag": "atomic-file-install-v1.0.16",
-          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/atomic-file-install-v1.0.16",
-          "publishedAt": "2026-11-28T09:28:36Z",
-          "name": "atomic-file-install-v1.0.16"
-        },
-        {
-          "id": "RE_kwDOFJ5a6s4bgAT6",
-          "owner": "Milkdown",
-          "repo": "milkdown",
-          "tag": "v7.23.1",
-          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.23.1",
-          "publishedAt": "2026-11-28T07:13:13Z",
-          "name": "v7.23.1"
-        },
-        {
-          "id": "RE_kwDOGgFgVM4bf3Sh",
-          "owner": "usememos",
-          "repo": "memos",
-          "tag": "26.11.3",
-          "url": "https://github.com/usememos/memos/releases/tag/26.11.3",
-          "publishedAt": "2026-11-28T05:54:50Z",
-          "name": "26.11.3"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bfw19",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.812.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.812.0",
-          "publishedAt": "2026-11-28T04:57:26Z",
-          "name": "v0.812.0"
-        },
-        {
-          "id": "RE_kwDOC1Nn4M4bfulN",
-          "owner": "sue445",
-          "repo": "gitpanda",
-          "tag": "v1.1.0",
-          "url": "https://github.com/sue445/gitpanda/releases/tag/v1.1.0",
-          "publishedAt": "2026-11-28T04:36:28Z",
-          "name": "v1.1.0"
-        },
-        {
-          "id": "RE_kwDORsUayc4bfnmI",
-          "owner": "babarot",
-          "repo": "gh-infra",
-          "tag": "v0.21.0",
-          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.21.0",
-          "publishedAt": "2026-11-28T03:32:28Z",
-          "name": "v0.21.0"
-        },
-        {
-          "id": "RE_kwDOF0rAvc4bfnNa",
-          "owner": "OpenWonderLabs",
-          "repo": "homebridge-switchbot",
-          "tag": "v5.7.0",
-          "url": "https://github.com/OpenWonderLabs/homebridge-switchbot/releases/tag/v5.7.0",
-          "publishedAt": "2026-11-28T03:29:14Z",
-          "name": "v5.7.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bfd7t",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.811.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.811.0",
-          "publishedAt": "2026-11-28T02:23:33Z",
-          "name": "v0.811.0"
-        },
-        {
-          "id": "RE_kwDOLFvGAc4bfSPg",
-          "owner": "sweetpad-dev",
-          "repo": "sweetpad",
-          "tag": "cli-v0.1.30",
-          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.30",
-          "publishedAt": "2026-11-28T00:30:43Z",
-          "name": "cli-v0.1.30"
-        },
-        {
-          "id": "RE_kwDOCcSpD84bfO2A",
-          "owner": "nektos",
-          "repo": "act",
-          "tag": "v0.2.99",
-          "url": "https://github.com/nektos/act/releases/tag/v0.2.99",
-          "publishedAt": "2026-11-28T00:03:44Z",
-          "name": "v0.2.99"
-        }
-      ],
       "2026-11-29": [
         {
           "id": "RE_kwDOEDZuds4blNOe",
@@ -2574,6 +2194,93 @@
       ],
       "2026-12-05": [
         {
+          "id": "RE_kwDOLNM6gs4cDvVY",
+          "owner": "preactjs",
+          "repo": "vite-prerender-plugin",
+          "tag": "0.5.15",
+          "url": "https://github.com/preactjs/vite-prerender-plugin/releases/tag/0.5.15",
+          "publishedAt": "2026-12-05T23:38:58Z",
+          "name": "0.5.15"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cDteZ",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.849.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.849.0",
+          "publishedAt": "2026-12-05T23:29:51Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cDkI8",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.848.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.848.0",
+          "publishedAt": "2026-12-05T22:19:23Z"
+        },
+        {
+          "id": "RE_kwDOBMN_y84cDd6u",
+          "owner": "chromedp",
+          "repo": "chromedp",
+          "tag": "v0.24.4",
+          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.4",
+          "publishedAt": "2026-12-05T21:28:33Z",
+          "name": "v0.24.4"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4cDdj7",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.12.4",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.12.4",
+          "publishedAt": "2026-12-05T21:26:15Z",
+          "name": "4.12.4"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cDcdT",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.847.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.847.0",
+          "publishedAt": "2026-12-05T21:25:23Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cDM4w",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.846.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.846.0",
+          "publishedAt": "2026-12-05T19:53:34Z",
+          "name": "v0.846.0"
+        },
+        {
+          "id": "RE_kwDORKDUAs4cDBga",
+          "owner": "alberti42",
+          "repo": "zsh-appearance-control",
+          "tag": "v2.3.2",
+          "url": "https://github.com/alberti42/zsh-appearance-control/releases/tag/v2.3.2",
+          "publishedAt": "2026-12-05T18:19:23Z",
+          "name": "v2.3.2"
+        },
+        {
+          "id": "RE_kwDOFxE1Fs4cC9OB",
+          "owner": "waydabber",
+          "repo": "m1ddc",
+          "tag": "v1.3.4",
+          "url": "https://github.com/waydabber/m1ddc/releases/tag/v1.3.4",
+          "publishedAt": "2026-12-05T17:50:48Z",
+          "name": "v1.3.4"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cC2QE",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.845.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.845.0",
+          "publishedAt": "2026-12-05T17:23:45Z",
+          "name": "v0.845.0"
+        },
+        {
           "id": "RE_kwDOQvjuaM4cCqp1",
           "owner": "ubugeeei-prod",
           "repo": "vize",
@@ -2708,6 +2415,17 @@
           "publishedAt": "2026-12-05T01:06:25Z",
           "name": "v0.841.0"
         }
+      ],
+      "2026-12-06": [
+        {
+          "id": "RE_kwDOH-jzvc4cD8TP",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.228",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228",
+          "publishedAt": "2026-12-06T01:16:14Z",
+          "name": "v8.4.228 - `ultralytics 8.4.228` Predict up to 1,000 detections per image and return original-size masks by default (#27217)"
+        }
       ]
     }
   },
@@ -2787,8 +2505,8 @@
         "lastPublishedAt": "2026-03-20T21:40:20Z"
       },
       "preactjs/vite-prerender-plugin": {
-        "lastReleaseId": "RE_kwDOLNM6gs4XqegP",
-        "lastPublishedAt": "2026-09-26T01:03:58Z",
+        "lastReleaseId": "RE_kwDOLNM6gs4cDvVY",
+        "lastPublishedAt": "2026-12-05T23:38:58Z",
         "releaseHistoryCursor": null
       },
       "open-telemetry/opentelemetry-go-compile-instrumentation": {
@@ -2943,8 +2661,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cCqp1",
-        "lastPublishedAt": "2026-12-05T16:11:54Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cDteZ",
+        "lastPublishedAt": "2026-12-05T23:29:51Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2994,8 +2712,8 @@
         "releaseHistoryCursor": null
       },
       "alberti42/zsh-appearance-control": {
-        "lastReleaseId": "RE_kwDORKDUAs4ZnldR",
-        "lastPublishedAt": "2026-10-31T08:19:00Z",
+        "lastReleaseId": "RE_kwDORKDUAs4cDBga",
+        "lastPublishedAt": "2026-12-05T18:19:23Z",
         "releaseHistoryCursor": null
       },
       "DaltonSW/prism": {
@@ -4245,8 +3963,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4bZR2h",
-        "lastPublishedAt": "2026-11-26T15:44:03Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4cDdj7",
+        "lastPublishedAt": "2026-12-05T21:26:15Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4255,8 +3973,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4b--aY",
-        "lastPublishedAt": "2026-12-04T17:31:11Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4cD8TP",
+        "lastPublishedAt": "2026-12-06T01:16:14Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4735,8 +4453,8 @@
         "releaseHistoryCursor": null
       },
       "chromedp/chromedp": {
-        "lastReleaseId": "RE_kwDOBMN_y84b2KS_",
-        "lastPublishedAt": "2026-12-03T02:44:30Z",
+        "lastReleaseId": "RE_kwDOBMN_y84cDd6u",
+        "lastPublishedAt": "2026-12-05T21:28:33Z",
         "releaseHistoryCursor": null
       },
       "tkuchiki/slp": {
@@ -5125,8 +4843,8 @@
         "releaseHistoryCursor": null
       },
       "waydabber/m1ddc": {
-        "lastReleaseId": "RE_kwDOFxE1Fs4bDAj7",
-        "lastPublishedAt": "2026-11-21T15:09:33Z",
+        "lastReleaseId": "RE_kwDOFxE1Fs4cC9OB",
+        "lastPublishedAt": "2026-12-05T17:50:48Z",
         "releaseHistoryCursor": null
       },
       "docker/sbx-releases": {
