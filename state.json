@@ -2,242 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "days": {
-      "2026-11-29": [
-        {
-          "id": "RE_kwDOEDZuds4blNOe",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v8.1.0",
-          "url": "https://github.com/honkit/honkit/releases/tag/v8.1.0",
-          "publishedAt": "2026-11-29T23:10:21Z",
-          "name": "Release v8.1.0"
-        },
-        {
-          "id": "RE_kwDOBqNIoM4blHSU",
-          "owner": "miniflux",
-          "repo": "v2",
-          "tag": "2.3.6",
-          "url": "https://github.com/miniflux/v2/releases/tag/2.3.6",
-          "publishedAt": "2026-11-29T22:31:52Z",
-          "name": "Miniflux 2.3.6"
-        },
-        {
-          "id": "RE_kwDOBMN_y84blHzW",
-          "owner": "chromedp",
-          "repo": "chromedp",
-          "tag": "v0.24.1",
-          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.1",
-          "publishedAt": "2026-11-29T22:30:10Z",
-          "name": "v0.24.1"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4blGa3",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.222",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.222",
-          "publishedAt": "2026-11-29T22:19:47Z",
-          "name": "v8.4.222 - Cap OpenVINO CPU threads only when a cgroup quota is tighter than the plugin's own pool (#27378)"
-        },
-        {
-          "id": "RE_kwDOE7TOLM4blEqY",
-          "owner": "evrone",
-          "repo": "go-clean-template",
-          "tag": "v1.19.4",
-          "url": "https://github.com/evrone/go-clean-template/releases/tag/v1.19.4",
-          "publishedAt": "2026-11-29T22:07:30Z",
-          "name": "v1.19.4"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4bkpTp",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.221",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.221",
-          "publishedAt": "2026-11-29T19:05:37Z",
-          "name": "v8.4.221 - Return every dense-scene detection from OBB exports with nms=True (#27422)"
-        },
-        {
-          "id": "RE_kwDOMqJZbM4bkOZU",
-          "owner": "obsidianmd",
-          "repo": "obsidian-clipper",
-          "tag": "1.8.6",
-          "url": "https://github.com/obsidianmd/obsidian-clipper/releases/tag/1.8.6",
-          "publishedAt": "2026-11-29T16:13:35Z",
-          "name": "1.8.6"
-        },
-        {
-          "id": "RE_kwDOIvux3s4bkHRD",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.11.15",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.11.15",
-          "publishedAt": "2026-11-29T15:38:23Z",
-          "name": "v2026.11.15: Broad security hardening, ubi backend removed, and trust on typed commands"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bkH3r",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.817.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.817.0",
-          "publishedAt": "2026-11-29T15:34:13Z",
-          "name": "v0.817.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bj-yY",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.816.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.816.0",
-          "publishedAt": "2026-11-29T14:39:27Z",
-          "name": "v0.816.0"
-        },
-        {
-          "id": "RE_kwDOEDZuds4bjzWH",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v8.0.1",
-          "url": "https://github.com/honkit/honkit/releases/tag/v8.0.1",
-          "publishedAt": "2026-11-29T13:27:44Z",
-          "name": "Release v8.0.1"
-        },
-        {
-          "id": "RE_kwDOEDZuds4bjl6_",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v8.0.0",
-          "url": "https://github.com/honkit/honkit/releases/tag/v8.0.0",
-          "publishedAt": "2026-11-29T11:57:52Z",
-          "name": "Release v8.0.0"
-        },
-        {
-          "id": "RE_kwDOCk1n-s4bjhVi",
-          "owner": "eure",
-          "repo": "swift-storybook",
-          "tag": "3.4.0",
-          "url": "https://github.com/eure/swift-storybook/releases/tag/3.4.0",
-          "publishedAt": "2026-11-29T11:25:33Z",
-          "name": "3.4.0"
-        },
-        {
-          "id": "RE_kwDOO3BWs84bjf4d",
-          "owner": "tak-dcxi",
-          "repo": "kiso.css",
-          "tag": "v1.2.5",
-          "url": "https://github.com/tak-dcxi/kiso.css/releases/tag/v1.2.5",
-          "publishedAt": "2026-11-29T11:15:31Z",
-          "name": "v1.2.5"
-        },
-        {
-          "id": "RE_kwDOK-QCA84bjaEf",
-          "owner": "olimorris",
-          "repo": "codecompanion.nvim",
-          "tag": "v20.4.0",
-          "url": "https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.4.0",
-          "publishedAt": "2026-11-29T10:33:38Z",
-          "name": "v20.4.0"
-        },
-        {
-          "id": "RE_kwDOFYUYQs4bjS-g",
-          "owner": "slidevjs",
-          "repo": "slidev",
-          "tag": "v53.2.1",
-          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.2.1",
-          "publishedAt": "2026-11-29T09:42:16Z",
-          "name": "v53.2.1"
-        },
-        {
-          "id": "RE_kwDOEDZuds4bjSNp",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v7.3.0",
-          "url": "https://github.com/honkit/honkit/releases/tag/v7.3.0",
-          "publishedAt": "2026-11-29T09:36:27Z",
-          "name": "Release v7.3.0"
-        },
-        {
-          "id": "RE_kwDOKMzyM84bjRdf",
-          "owner": "OpenSwiftUIProject",
-          "repo": "OpenSwiftUI",
-          "tag": "0.26.0",
-          "url": "https://github.com/OpenSwiftUIProject/OpenSwiftUI/releases/tag/0.26.0",
-          "publishedAt": "2026-11-29T09:31:22Z",
-          "name": "0.26.0: Controls and Material Support"
-        },
-        {
-          "id": "RE_kwDOGkmMps4bjH77",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "3.3.2",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/3.3.2",
-          "publishedAt": "2026-11-29T08:14:02Z",
-          "name": "3.3.2"
-        },
-        {
-          "id": "RE_kwDOEDZuds4bjDKo",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v7.2.0",
-          "url": "https://github.com/honkit/honkit/releases/tag/v7.2.0",
-          "publishedAt": "2026-11-29T08:00:32Z",
-          "name": "Release v7.2.0"
-        },
-        {
-          "id": "RE_kwDOOr4uZ84bi8Kx",
-          "owner": "callumalpass",
-          "repo": "tasknotes",
-          "tag": "5.1.0",
-          "url": "https://github.com/callumalpass/tasknotes/releases/tag/5.1.0",
-          "publishedAt": "2026-11-29T07:21:28Z",
-          "name": "5.1.0"
-        },
-        {
-          "id": "RE_kwDOEDZuds4biwFl",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v7.1.0",
-          "url": "https://github.com/honkit/honkit/releases/tag/v7.1.0",
-          "publishedAt": "2026-11-29T05:26:34Z",
-          "name": "Release v7.1.0"
-        },
-        {
-          "id": "RE_kwDOHdhDLs4bipwY",
-          "owner": "taskgenius",
-          "repo": "taskgenius-plugin",
-          "tag": "10.1.3",
-          "url": "https://github.com/taskgenius/taskgenius-plugin/releases/tag/10.1.3",
-          "publishedAt": "2026-11-29T04:25:20Z",
-          "name": "10.1.3"
-        },
-        {
-          "id": "RE_kwDOHdhDLs4bieIZ",
-          "owner": "taskgenius",
-          "repo": "taskgenius-plugin",
-          "tag": "10.1.2",
-          "url": "https://github.com/taskgenius/taskgenius-plugin/releases/tag/10.1.2",
-          "publishedAt": "2026-11-29T02:36:40Z",
-          "name": "10.1.2"
-        },
-        {
-          "id": "RE_kwDOEDZuds4biPTJ",
-          "owner": "honkit",
-          "repo": "honkit",
-          "tag": "v7.0.4",
-          "url": "https://github.com/honkit/honkit/releases/tag/v7.0.4",
-          "publishedAt": "2026-11-29T00:21:55Z",
-          "name": "Release v7.0.4"
-        }
-      ],
       "2026-11-30": [
         {
           "id": "RE_kwDOLFvGAc4bqUFG",
@@ -2418,6 +2191,15 @@
       ],
       "2026-12-06": [
         {
+          "id": "RE_kwDOC3PEAc4cHCw3",
+          "owner": "dprint",
+          "repo": "dprint",
+          "tag": "0.66.2",
+          "url": "https://github.com/dprint/dprint/releases/tag/0.66.2",
+          "publishedAt": "2026-12-06T22:58:59Z",
+          "name": "0.66.2"
+        },
+        {
           "id": "RE_kwDOCciW1M4cGvKG",
           "owner": "files-community",
           "repo": "Files",
@@ -2571,6 +2353,43 @@
           "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228",
           "publishedAt": "2026-12-06T01:16:14Z",
           "name": "v8.4.228 - `ultralytics 8.4.228` Predict up to 1,000 detections per image and return original-size masks by default (#27217)"
+        }
+      ],
+      "2026-12-07": [
+        {
+          "id": "RE_kwDODVAw7c4cHtzl",
+          "owner": "traPtitech",
+          "repo": "traQ_S-UI",
+          "tag": "v3.34.10",
+          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.34.10",
+          "publishedAt": "2026-12-07T03:44:44Z",
+          "name": "v3.34.10"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4cHkjh",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.229",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.229",
+          "publishedAt": "2026-12-07T02:45:27Z",
+          "name": "v8.4.229 - Report bounded image examples for detection confusion matrix outcomes (#27381)"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cHQ7i",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.857.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.857.0",
+          "publishedAt": "2026-12-07T00:41:12Z"
+        },
+        {
+          "id": "RE_kwDONOlzK84cHMDG",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.0",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.0",
+          "publishedAt": "2026-12-07T00:01:22Z",
+          "name": "0.8.0"
         }
       ]
     }
@@ -2807,8 +2626,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cGixC",
-        "lastPublishedAt": "2026-12-06T19:42:24Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cHQ7i",
+        "lastPublishedAt": "2026-12-07T00:41:12Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3093,8 +2912,8 @@
         "releaseHistoryCursor": null
       },
       "traPtitech/traQ_S-UI": {
-        "lastReleaseId": "RE_kwDODVAw7c4br4Wr",
-        "lastPublishedAt": "2026-12-01T08:44:59Z",
+        "lastReleaseId": "RE_kwDODVAw7c4cHtzl",
+        "lastPublishedAt": "2026-12-07T03:44:44Z",
         "releaseHistoryCursor": null
       },
       "yadm-dev/yadm": {},
@@ -3529,8 +3348,8 @@
       "sheepla/renedit": {},
       "mazrean/deno-mcp-server": {},
       "ndc-stone/stone_engine": {
-        "lastReleaseId": "RE_kwDONOlzK84b14tH",
-        "lastPublishedAt": "2026-12-03T01:08:06Z",
+        "lastReleaseId": "RE_kwDONOlzK84cHMDG",
+        "lastPublishedAt": "2026-12-07T00:01:22Z",
         "releaseHistoryCursor": null
       },
       "microsoft/typescript-go": {
@@ -3747,8 +3566,8 @@
         "lastPublishedAt": "2025-07-16T19:04:34Z"
       },
       "dprint/dprint": {
-        "lastReleaseId": "RE_kwDOC3PEAc4bucPc",
-        "lastPublishedAt": "2026-12-01T17:52:06Z",
+        "lastReleaseId": "RE_kwDOC3PEAc4cHCw3",
+        "lastPublishedAt": "2026-12-06T22:58:59Z",
         "releaseHistoryCursor": null
       },
       "eythaann/Seelen-UI": {
@@ -4119,8 +3938,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4cD8TP",
-        "lastPublishedAt": "2026-12-06T01:16:14Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4cHkjh",
+        "lastPublishedAt": "2026-12-07T02:45:27Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
