@@ -2357,6 +2357,301 @@
       ],
       "2026-12-07": [
         {
+          "id": "RE_kwDOPAlvYM4cL9L1",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "schema-v1.36.0",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/schema-v1.36.0",
+          "publishedAt": "2026-12-07T21:12:24Z",
+          "name": "Schema v1.36.0"
+        },
+        {
+          "id": "RE_kwDOPAlvYM4cL9LP",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "v1.23.0",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.23.0",
+          "publishedAt": "2026-12-07T21:12:22Z",
+          "name": "Rust Crate v1.23.0"
+        },
+        {
+          "id": "RE_kwDOOeTgGM4cK8DN",
+          "owner": "modelcontextprotocol",
+          "repo": "go-sdk",
+          "tag": "v1.9.1",
+          "url": "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1",
+          "publishedAt": "2026-12-07T17:04:34Z",
+          "name": "v1.9.1"
+        },
+        {
+          "id": "RE_kwDOAdU7Z84cKsZS",
+          "owner": "eclipsesource",
+          "repo": "jsonforms",
+          "tag": "v3.9.0",
+          "url": "https://github.com/eclipsesource/jsonforms/releases/tag/v3.9.0",
+          "publishedAt": "2026-12-07T16:15:37Z",
+          "name": "v3.9.0"
+        },
+        {
+          "id": "RE_kwDOBSXbR84cKlw1",
+          "owner": "elastic",
+          "repo": "go-elasticsearch",
+          "tag": "v9.6.0",
+          "url": "https://github.com/elastic/go-elasticsearch/releases/tag/v9.6.0",
+          "publishedAt": "2026-12-07T15:55:05Z",
+          "name": "v9.6.0"
+        },
+        {
+          "id": "RE_kwDOQ5Wxys4cKZ3k",
+          "owner": "microsoft",
+          "repo": "copilot-sdk",
+          "tag": "v2.0.9",
+          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.9",
+          "publishedAt": "2026-12-07T15:19:38Z",
+          "name": "v2.0.9"
+        },
+        {
+          "id": "RE_kwDOEE38qM4cJbBG",
+          "owner": "foambubble",
+          "repo": "foam",
+          "tag": "vscode@0.51.0",
+          "url": "https://github.com/foambubble/foam/releases/tag/vscode%400.51.0",
+          "publishedAt": "2026-12-07T11:58:20Z",
+          "name": "vscode@0.51.0"
+        },
+        {
+          "id": "RE_kwDOEE38qM4cJbAx",
+          "owner": "foambubble",
+          "repo": "foam",
+          "tag": "cli@0.48.2",
+          "url": "https://github.com/foambubble/foam/releases/tag/cli%400.48.2",
+          "publishedAt": "2026-12-07T11:58:18Z",
+          "name": "cli@0.48.2"
+        },
+        {
+          "id": "RE_kwDOEE38qM4cJbAU",
+          "owner": "foambubble",
+          "repo": "foam",
+          "tag": "core@0.53.0",
+          "url": "https://github.com/foambubble/foam/releases/tag/core%400.53.0",
+          "publishedAt": "2026-12-07T11:58:17Z",
+          "name": "core@0.53.0"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWd_",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/plugin-test@0.2.15",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-test%400.2.15",
+          "publishedAt": "2026-12-07T11:40:52Z",
+          "name": "@emdash-cms/plugin-test@0.2.15"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWdJ",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/sandbox-workerd@0.9.10",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/sandbox-workerd%400.9.10",
+          "publishedAt": "2026-12-07T11:40:49Z",
+          "name": "@emdash-cms/sandbox-workerd@0.9.10"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWcY",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/plugin-forms@0.2.16",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-forms%400.2.16",
+          "publishedAt": "2026-12-07T11:40:46Z",
+          "name": "@emdash-cms/plugin-forms@0.2.16"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWbg",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/plugin-embeds@0.1.62",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-embeds%400.1.62",
+          "publishedAt": "2026-12-07T11:40:43Z",
+          "name": "@emdash-cms/plugin-embeds@0.1.62"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWay",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/plugin-ai-moderation@0.2.5",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-ai-moderation%400.2.5",
+          "publishedAt": "2026-12-07T11:40:40Z",
+          "name": "@emdash-cms/plugin-ai-moderation@0.2.5"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWaE",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/cloudflare@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/cloudflare%401.7.1",
+          "publishedAt": "2026-12-07T11:40:37Z",
+          "name": "@emdash-cms/cloudflare@1.7.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWZK",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "emdash@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/emdash%401.7.1",
+          "publishedAt": "2026-12-07T11:40:34Z",
+          "name": "emdash@1.7.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWYc",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/auth-atproto@0.2.54",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/auth-atproto%400.2.54",
+          "publishedAt": "2026-12-07T11:40:31Z",
+          "name": "@emdash-cms/auth-atproto@0.2.54"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWXh",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/plugin-cli@0.13.9",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-cli%400.13.9",
+          "publishedAt": "2026-12-07T11:40:28Z",
+          "name": "@emdash-cms/plugin-cli@0.13.9"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWWg",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/admin@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/admin%401.7.1",
+          "publishedAt": "2026-12-07T11:40:25Z",
+          "name": "@emdash-cms/admin@1.7.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWVm",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/x402@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/x402%401.7.1",
+          "publishedAt": "2026-12-07T11:40:22Z",
+          "name": "@emdash-cms/x402@1.7.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWUh",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/registry-verification@0.4.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/registry-verification%400.4.1",
+          "publishedAt": "2026-12-07T11:40:19Z",
+          "name": "@emdash-cms/registry-verification@0.4.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWTm",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/gutenberg-to-portable-text@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/gutenberg-to-portable-text%401.7.1",
+          "publishedAt": "2026-12-07T11:40:16Z",
+          "name": "@emdash-cms/gutenberg-to-portable-text@1.7.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWSr",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "create-emdash@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/create-emdash%401.7.1",
+          "publishedAt": "2026-12-07T11:40:13Z",
+          "name": "create-emdash@1.7.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWRv",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/blocks@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/blocks%401.7.1",
+          "publishedAt": "2026-12-07T11:40:10Z",
+          "name": "@emdash-cms/blocks@1.7.1"
+        },
+        {
+          "id": "RE_kwDOR2vLLM4cJWQ0",
+          "owner": "emdash-cms",
+          "repo": "emdash",
+          "tag": "@emdash-cms/auth@1.7.1",
+          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/auth%401.7.1",
+          "publishedAt": "2026-12-07T11:40:07Z",
+          "name": "@emdash-cms/auth@1.7.1"
+        },
+        {
+          "id": "RE_kwDORsUayc4cJV_P",
+          "owner": "babarot",
+          "repo": "gh-infra",
+          "tag": "v0.23.0",
+          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.23.0",
+          "publishedAt": "2026-12-07T11:39:03Z",
+          "name": "v0.23.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4cJOGo",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.5",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.5",
+          "publishedAt": "2026-12-07T11:23:31Z",
+          "name": "v2026.12.5: Warn about ignored #USAGE lines in file tasks"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cJNAY",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.859.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.859.0",
+          "publishedAt": "2026-12-07T11:12:57Z"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4cJDJl",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.230",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.230",
+          "publishedAt": "2026-12-07T10:33:55Z",
+          "name": "v8.4.230 - Remove Platform confusion example collection (#27583)"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cI3YW",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.858.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.858.0",
+          "publishedAt": "2026-12-07T09:59:53Z"
+        },
+        {
+          "id": "RE_kwDOObWEYM4cIt-5",
+          "owner": "google-gemini",
+          "repo": "gemini-cli",
+          "tag": "v0.72.1",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+          "publishedAt": "2026-12-07T09:17:40Z",
+          "name": "Release v0.72.1"
+        },
+        {
+          "id": "RE_kwDONTbpg84cIbT-",
+          "owner": "charmbracelet",
+          "repo": "fang",
+          "tag": "v2.1.0",
+          "url": "https://github.com/charmbracelet/fang/releases/tag/v2.1.0",
+          "publishedAt": "2026-12-07T08:02:44Z",
+          "name": "v2.1.0"
+        },
+        {
+          "id": "RE_kwDONOlzK84cIDhs",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.1",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.1",
+          "publishedAt": "2026-12-07T06:02:48Z",
+          "name": "0.8.1"
+        },
+        {
           "id": "RE_kwDODVAw7c4cHtzl",
           "owner": "traPtitech",
           "repo": "traQ_S-UI",
@@ -2534,8 +2829,8 @@
         "releaseHistoryCursor": null
       },
       "babarot/gh-infra": {
-        "lastReleaseId": "RE_kwDORsUayc4cFAPO",
-        "lastPublishedAt": "2026-12-06T10:00:38Z",
+        "lastReleaseId": "RE_kwDORsUayc4cJV_P",
+        "lastPublishedAt": "2026-12-07T11:39:03Z",
         "releaseHistoryCursor": null
       },
       "ras0q/noy": {
@@ -2626,8 +2921,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cHQ7i",
-        "lastPublishedAt": "2026-12-07T00:41:12Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cJNAY",
+        "lastPublishedAt": "2026-12-07T11:12:57Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2919,8 +3214,8 @@
       "yadm-dev/yadm": {},
       "dahlia/optique": {},
       "agentclientprotocol/agent-client-protocol": {
-        "lastReleaseId": "RE_kwDOPAlvYM4bLngq",
-        "lastPublishedAt": "2026-11-23T21:40:40Z",
+        "lastReleaseId": "RE_kwDOPAlvYM4cL9L1",
+        "lastPublishedAt": "2026-12-07T21:12:24Z",
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
@@ -3076,8 +3371,8 @@
         "lastPublishedAt": "2025-12-04T04:49:44Z"
       },
       "modelcontextprotocol/go-sdk": {
-        "lastReleaseId": "RE_kwDOOeTgGM4bnyWw",
-        "lastPublishedAt": "2026-11-30T13:31:37Z",
+        "lastReleaseId": "RE_kwDOOeTgGM4cK8DN",
+        "lastPublishedAt": "2026-12-07T17:04:34Z",
         "releaseHistoryCursor": null
       },
       "charmbracelet/glow": {
@@ -3086,8 +3381,8 @@
         "releaseHistoryCursor": null
       },
       "google-gemini/gemini-cli": {
-        "lastReleaseId": "RE_kwDOObWEYM4bxIpP",
-        "lastPublishedAt": "2026-12-02T05:40:47Z",
+        "lastReleaseId": "RE_kwDOObWEYM4cIt-5",
+        "lastPublishedAt": "2026-12-07T09:17:40Z",
         "releaseHistoryCursor": null
       },
       "denoland/deno-esbuild-plugin": {
@@ -3096,8 +3391,9 @@
       },
       "Eraxyso/Go-Template": {},
       "charmbracelet/fang": {
-        "lastReleaseId": "RE_kwDONTbpg84Ro194",
-        "lastPublishedAt": "2026-03-11T23:37:39Z"
+        "lastReleaseId": "RE_kwDONTbpg84cIbT-",
+        "lastPublishedAt": "2026-12-07T08:02:44Z",
+        "releaseHistoryCursor": null
       },
       "tak-dcxi/kiso.css": {
         "lastReleaseId": "RE_kwDOO3BWs84bjf4d",
@@ -3348,8 +3644,8 @@
       "sheepla/renedit": {},
       "mazrean/deno-mcp-server": {},
       "ndc-stone/stone_engine": {
-        "lastReleaseId": "RE_kwDONOlzK84cHMDG",
-        "lastPublishedAt": "2026-12-07T00:01:22Z",
+        "lastReleaseId": "RE_kwDONOlzK84cIDhs",
+        "lastPublishedAt": "2026-12-07T06:02:48Z",
         "releaseHistoryCursor": null
       },
       "microsoft/typescript-go": {
@@ -3476,8 +3772,9 @@
         "lastPublishedAt": "2026-03-26T03:36:04Z"
       },
       "eclipsesource/jsonforms": {
-        "lastReleaseId": "RE_kwDOAdU7Z84UQ-QE",
-        "lastPublishedAt": "2026-06-16T08:30:51Z"
+        "lastReleaseId": "RE_kwDOAdU7Z84cKsZS",
+        "lastPublishedAt": "2026-12-07T16:15:37Z",
+        "releaseHistoryCursor": null
       },
       "zodui/zodui": {},
       "uhyo/please-star-first": {
@@ -3495,8 +3792,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4cFIvg",
-        "lastPublishedAt": "2026-12-06T11:05:15Z",
+        "lastReleaseId": "RE_kwDOIvux3s4cJOGo",
+        "lastPublishedAt": "2026-12-07T11:23:31Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3938,8 +4235,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4cHkjh",
-        "lastPublishedAt": "2026-12-07T02:45:27Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4cJDJl",
+        "lastPublishedAt": "2026-12-07T10:33:55Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4320,8 +4617,8 @@
         "lastPublishedAt": "2025-06-18T21:21:40Z"
       },
       "foambubble/foam": {
-        "lastReleaseId": "RE_kwDOEE38qM4bTB4j",
-        "lastPublishedAt": "2026-11-25T10:44:41Z",
+        "lastReleaseId": "RE_kwDOEE38qM4cJbBG",
+        "lastPublishedAt": "2026-12-07T11:58:20Z",
         "releaseHistoryCursor": null
       },
       "maruel/panicparse": {
@@ -4433,8 +4730,8 @@
         "releaseHistoryCursor": null
       },
       "elastic/go-elasticsearch": {
-        "lastReleaseId": "RE_kwDOBSXbR84axpN1",
-        "lastPublishedAt": "2026-11-17T21:30:59Z",
+        "lastReleaseId": "RE_kwDOBSXbR84cKlw1",
+        "lastPublishedAt": "2026-12-07T15:55:05Z",
         "releaseHistoryCursor": null
       },
       "peaks-cc/iOS_architecture_samplecode": {},
@@ -4766,8 +5063,8 @@
         "releaseHistoryCursor": null
       },
       "emdash-cms/emdash": {
-        "lastReleaseId": "RE_kwDOR2vLLM4bvDqd",
-        "lastPublishedAt": "2026-12-01T19:35:43Z",
+        "lastReleaseId": "RE_kwDOR2vLLM4cJWd_",
+        "lastPublishedAt": "2026-12-07T11:40:52Z",
         "releaseHistoryCursor": null
       },
       "github/gh-actions-lock": {
@@ -4835,8 +5132,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/copilot-sdk": {
-        "lastReleaseId": "RE_kwDOQ5Wxys4b_Dsa",
-        "lastPublishedAt": "2026-12-04T17:50:38Z",
+        "lastReleaseId": "RE_kwDOQ5Wxys4cKZ3k",
+        "lastPublishedAt": "2026-12-07T15:19:38Z",
         "releaseHistoryCursor": null
       },
       "aidnetic/deadcode": {},
