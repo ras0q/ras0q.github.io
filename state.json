@@ -2,458 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "days": {
-      "2026-12-01": [
-        {
-          "id": "RE_kwDOLFvGAc4bwK8s",
-          "owner": "sweetpad-dev",
-          "repo": "sweetpad",
-          "tag": "cli-v0.1.33",
-          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.33",
-          "publishedAt": "2026-12-01T23:42:37Z",
-          "name": "cli-v0.1.33"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4bwKEc",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.225",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.225",
-          "publishedAt": "2026-12-01T23:37:36Z",
-          "name": "v8.4.225 - Stop AutoBatch probing larger batches once one exceeds GPU memory (#27481)"
-        },
-        {
-          "id": "RE_kwDOKbIFZc4bv4Fw",
-          "owner": "astral-sh",
-          "repo": "uv",
-          "tag": "0.13.12",
-          "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
-          "publishedAt": "2026-12-01T22:25:48Z",
-          "name": "0.13.12"
-        },
-        {
-          "id": "RE_kwDOBMN_y84bvzAp",
-          "owner": "chromedp",
-          "repo": "chromedp",
-          "tag": "v0.24.2",
-          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.2",
-          "publishedAt": "2026-12-01T22:10:33Z",
-          "name": "v0.24.2"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bvxNO",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/pds@0.20.2",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/pds%400.20.2",
-          "publishedAt": "2026-12-01T22:07:03Z",
-          "name": "@getcirrus/pds@0.20.2"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bvxLI",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/spaces@0.3.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/spaces%400.3.0",
-          "publishedAt": "2026-12-01T22:07:00Z",
-          "name": "@getcirrus/spaces@0.3.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bvxKa",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/space-conformance@0.2.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/space-conformance%400.2.0",
-          "publishedAt": "2026-12-01T22:06:57Z",
-          "name": "@getcirrus/space-conformance@0.2.0"
-        },
-        {
-          "id": "RE_kwDOQvKulM4bvxIM",
-          "owner": "ascorbic",
-          "repo": "cirrus",
-          "tag": "@getcirrus/oauth-provider@0.8.0",
-          "url": "https://github.com/ascorbic/cirrus/releases/tag/%40getcirrus/oauth-provider%400.8.0",
-          "publishedAt": "2026-12-01T22:06:54Z",
-          "name": "@getcirrus/oauth-provider@0.8.0"
-        },
-        {
-          "id": "RE_kwDOIIPL1M4bvniO",
-          "owner": "webpro-nl",
-          "repo": "knip",
-          "tag": "knip@6.50.0",
-          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.50.0",
-          "publishedAt": "2026-12-01T21:37:12Z",
-          "name": "Release 6.50.0"
-        },
-        {
-          "id": "RE_kwDOCnR4Zc4bvSOC",
-          "owner": "JanDeDobbeleer",
-          "repo": "oh-my-posh",
-          "tag": "v33.4.2",
-          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.4.2",
-          "publishedAt": "2026-12-01T20:16:58Z",
-          "name": "v33.4.2"
-        },
-        {
-          "id": "RE_kwDOE2oqQs4bvKIZ",
-          "owner": "grafana",
-          "repo": "pyroscope",
-          "tag": "v2.5.0",
-          "url": "https://github.com/grafana/pyroscope/releases/tag/v2.5.0",
-          "publishedAt": "2026-12-01T19:53:58Z",
-          "name": "v2.5.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDqd",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-test@0.2.14",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-test%400.2.14",
-          "publishedAt": "2026-12-01T19:35:43Z",
-          "name": "@emdash-cms/plugin-test@0.2.14"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDpV",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/sandbox-workerd@0.9.9",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/sandbox-workerd%400.9.9",
-          "publishedAt": "2026-12-01T19:35:40Z",
-          "name": "@emdash-cms/sandbox-workerd@0.9.9"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDoY",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-forms@0.2.15",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-forms%400.2.15",
-          "publishedAt": "2026-12-01T19:35:37Z",
-          "name": "@emdash-cms/plugin-forms@0.2.15"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDni",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-embeds@0.1.61",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-embeds%400.1.61",
-          "publishedAt": "2026-12-01T19:35:34Z",
-          "name": "@emdash-cms/plugin-embeds@0.1.61"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDmq",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-audit-log@0.2.5",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-audit-log%400.2.5",
-          "publishedAt": "2026-12-01T19:35:31Z",
-          "name": "@emdash-cms/plugin-audit-log@0.2.5"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDl2",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-atproto@0.2.6",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-atproto%400.2.6",
-          "publishedAt": "2026-12-01T19:35:29Z",
-          "name": "@emdash-cms/plugin-atproto@0.2.6"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDk3",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/cloudflare@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/cloudflare%401.7.0",
-          "publishedAt": "2026-12-01T19:35:25Z",
-          "name": "@emdash-cms/cloudflare@1.7.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDkH",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "emdash@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/emdash%401.7.0",
-          "publishedAt": "2026-12-01T19:35:23Z",
-          "name": "emdash@1.7.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDjU",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/auth-atproto@0.2.53",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/auth-atproto%400.2.53",
-          "publishedAt": "2026-12-01T19:35:20Z",
-          "name": "@emdash-cms/auth-atproto@0.2.53"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDib",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/admin@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/admin%401.7.0",
-          "publishedAt": "2026-12-01T19:35:16Z",
-          "name": "@emdash-cms/admin@1.7.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDhc",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/x402@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/x402%401.7.0",
-          "publishedAt": "2026-12-01T19:35:13Z",
-          "name": "@emdash-cms/x402@1.7.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDgh",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/plugin-cli@0.13.8",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/plugin-cli%400.13.8",
-          "publishedAt": "2026-12-01T19:35:11Z",
-          "name": "@emdash-cms/plugin-cli@0.13.8"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDfY",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/gutenberg-to-portable-text@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/gutenberg-to-portable-text%401.7.0",
-          "publishedAt": "2026-12-01T19:35:07Z",
-          "name": "@emdash-cms/gutenberg-to-portable-text@1.7.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDea",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "create-emdash@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/create-emdash%401.7.0",
-          "publishedAt": "2026-12-01T19:35:04Z",
-          "name": "create-emdash@1.7.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDdg",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/blocks@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/blocks%401.7.0",
-          "publishedAt": "2026-12-01T19:35:01Z",
-          "name": "@emdash-cms/blocks@1.7.0"
-        },
-        {
-          "id": "RE_kwDOR2vLLM4bvDco",
-          "owner": "emdash-cms",
-          "repo": "emdash",
-          "tag": "@emdash-cms/auth@1.7.0",
-          "url": "https://github.com/emdash-cms/emdash/releases/tag/%40emdash-cms/auth%401.7.0",
-          "publishedAt": "2026-12-01T19:34:58Z",
-          "name": "@emdash-cms/auth@1.7.0"
-        },
-        {
-          "id": "RE_kwDOKbIFZc4bu09s",
-          "owner": "astral-sh",
-          "repo": "uv",
-          "tag": "0.13.11",
-          "url": "https://github.com/astral-sh/uv/releases/tag/0.13.11",
-          "publishedAt": "2026-12-01T18:57:58Z",
-          "name": "0.13.11"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bus3W",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.826.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.826.0",
-          "publishedAt": "2026-12-01T18:35:03Z",
-          "name": "v0.826.0"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4bulLn",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v0.39.3",
-          "url": "https://github.com/microsoft/apm/releases/tag/v0.39.3",
-          "publishedAt": "2026-12-01T18:10:31Z",
-          "name": "v0.39.3"
-        },
-        {
-          "id": "RE_kwDOC3PEAc4bucPc",
-          "owner": "dprint",
-          "repo": "dprint",
-          "tag": "0.66.1",
-          "url": "https://github.com/dprint/dprint/releases/tag/0.66.1",
-          "publishedAt": "2026-12-01T17:52:06Z",
-          "name": "0.66.1"
-        },
-        {
-          "id": "RE_kwDOCd2s284buKyA",
-          "owner": "emilk",
-          "repo": "egui",
-          "tag": "0.38.0",
-          "url": "https://github.com/emilk/egui/releases/tag/0.38.0",
-          "publishedAt": "2026-12-01T16:52:42Z",
-          "name": "egui 0.38.0 - `egui::EmbeddedView`"
-        },
-        {
-          "id": "RE_kwDOOfp6ts4buBC4",
-          "owner": "nickjvandyke",
-          "repo": "eslint-plugin-react-you-might-not-need-an-effect",
-          "tag": "v1.3.4",
-          "url": "https://github.com/nickjvandyke/eslint-plugin-react-you-might-not-need-an-effect/releases/tag/v1.3.4",
-          "publishedAt": "2026-12-01T16:20:37Z",
-          "name": "v1.3.4"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4btjFo",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.825.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.825.0",
-          "publishedAt": "2026-12-01T14:48:56Z",
-          "name": "v0.825.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4btNrJ",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.824.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.824.0",
-          "publishedAt": "2026-12-01T13:45:08Z",
-          "name": "v0.824.0"
-        },
-        {
-          "id": "RE_kwDOQ5Wxys4bs9FP",
-          "owner": "microsoft",
-          "repo": "copilot-sdk",
-          "tag": "v2.0.5",
-          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.5",
-          "publishedAt": "2026-12-01T12:52:43Z",
-          "name": "v2.0.5"
-        },
-        {
-          "id": "RE_kwDONpzSS84bsnGo",
-          "owner": "open-telemetry",
-          "repo": "opentelemetry-go-compile-instrumentation",
-          "tag": "v1.3.0",
-          "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/tag/v1.3.0",
-          "publishedAt": "2026-12-01T11:50:47Z",
-          "name": "v1.3.0/v0.2.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bsqga",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.823.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.823.0",
-          "publishedAt": "2026-12-01T11:49:45Z",
-          "name": "v0.823.0"
-        },
-        {
-          "id": "RE_kwDOPf38cc4bsljK",
-          "owner": "docker",
-          "repo": "github-builder",
-          "tag": "v1.21.0",
-          "url": "https://github.com/docker/github-builder/releases/tag/v1.21.0",
-          "publishedAt": "2026-12-01T11:27:36Z",
-          "name": "v1.21.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bsVGY",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.822.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.822.0",
-          "publishedAt": "2026-12-01T10:31:04Z",
-          "name": "v0.822.0"
-        },
-        {
-          "id": "RE_kwDODVAw7c4br4Wr",
-          "owner": "traPtitech",
-          "repo": "traQ_S-UI",
-          "tag": "v3.34.9",
-          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.34.9",
-          "publishedAt": "2026-12-01T08:44:59Z",
-          "name": "v3.34.9"
-        },
-        {
-          "id": "RE_kwDODRcWac4bryZ4",
-          "owner": "charmbracelet",
-          "repo": "glow",
-          "tag": "v3.1.0",
-          "url": "https://github.com/charmbracelet/glow/releases/tag/v3.1.0",
-          "publishedAt": "2026-12-01T08:21:37Z",
-          "name": "v3.1.0"
-        },
-        {
-          "id": "RE_kwDOIvux3s4brh2n",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.0",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.0",
-          "publishedAt": "2026-12-01T07:13:29Z",
-          "name": "v2026.12.0: Parallel inline scripts in tasks, CVSS v4 audit ratings, and removed 2026.12.0 deprecations"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4brik5",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.821.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.821.0",
-          "publishedAt": "2026-12-01T07:11:09Z",
-          "name": "v0.821.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4brYx4",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.820.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.820.0",
-          "publishedAt": "2026-12-01T06:19:03Z",
-          "name": "v0.820.0"
-        },
-        {
-          "id": "RE_kwDOHxfx2s4brV6W",
-          "owner": "giginet",
-          "repo": "Scipio",
-          "tag": "0.35.0",
-          "url": "https://github.com/giginet/Scipio/releases/tag/0.35.0",
-          "publishedAt": "2026-12-01T06:02:55Z",
-          "name": "0.35.0"
-        },
-        {
-          "id": "RE_kwDOCv6UO84bjIGc",
-          "owner": "microsoft",
-          "repo": "PowerToys",
-          "tag": "v0.102.3290",
-          "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290",
-          "publishedAt": "2026-12-01T04:59:17Z",
-          "name": "Release v0.102.3290.0"
-        },
-        {
-          "id": "RE_kwDOC3PEAc4bq2PM",
-          "owner": "dprint",
-          "repo": "dprint",
-          "tag": "0.66.0",
-          "url": "https://github.com/dprint/dprint/releases/tag/0.66.0",
-          "publishedAt": "2026-12-01T03:04:20Z",
-          "name": "0.66.0"
-        },
-        {
-          "id": "RE_kwDOJYD24s4bqxPL",
-          "owner": "google",
-          "repo": "heir",
-          "tag": "v2026.12.01",
-          "url": "https://github.com/google/heir/releases/tag/v2026.12.01",
-          "publishedAt": "2026-12-01T02:25:28Z",
-          "name": "v2026.12.01"
-        }
-      ],
       "2026-12-02": [
         {
           "id": "RE_kwDOH-jzvc4b1qRj",
@@ -2624,6 +2181,24 @@
       ],
       "2026-12-08": [
         {
+          "id": "RE_kwDOBMN_y84cSA6N",
+          "owner": "chromedp",
+          "repo": "chromedp",
+          "tag": "v0.24.8",
+          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.8",
+          "publishedAt": "2026-12-08T23:49:18Z",
+          "name": "v0.24.8"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4cR4w-",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.231",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.231",
+          "publishedAt": "2026-12-08T23:07:20Z",
+          "name": "v8.4.231 - Introducing Ultralytics Tracker, our most accurate tracker yet (#27617)"
+        },
+        {
           "id": "RE_kwDOObWEYM4cR0ML",
           "owner": "google-gemini",
           "repo": "gemini-cli",
@@ -2813,6 +2388,115 @@
           "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.9",
           "publishedAt": "2026-12-08T02:59:52Z",
           "name": "v2.2.9"
+        }
+      ],
+      "2026-12-09": [
+        {
+          "id": "RE_kwDODeVIac4cTd-o",
+          "owner": "charmbracelet",
+          "repo": "bubbletea",
+          "tag": "v2.3.0",
+          "url": "https://github.com/charmbracelet/bubbletea/releases/tag/v2.3.0",
+          "publishedAt": "2026-12-09T08:18:24Z",
+          "name": "v2.3.0"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4cTQVu",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v7.25.0",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.25.0",
+          "publishedAt": "2026-12-09T07:18:40Z",
+          "name": "v7.25.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cTDSY",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.867.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.867.0",
+          "publishedAt": "2026-12-09T06:18:44Z"
+        },
+        {
+          "id": "RE_kwDONOlzK84cS_1A",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.2",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.2",
+          "publishedAt": "2026-12-09T05:53:03Z",
+          "name": "0.8.2"
+        },
+        {
+          "id": "RE_kwDOOELNJM4cS3bi",
+          "owner": "voidzero-dev",
+          "repo": "vite-plus",
+          "tag": "v1.10.0",
+          "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.10.0",
+          "publishedAt": "2026-12-09T05:04:26Z",
+          "name": "vite-plus v1.10.0"
+        },
+        {
+          "id": "RE_kwDOQ52_2c4cSZUH",
+          "owner": "vercel-labs",
+          "repo": "json-render",
+          "tag": "v0.24.0",
+          "url": "https://github.com/vercel-labs/json-render/releases/tag/v0.24.0",
+          "publishedAt": "2026-12-09T02:09:45Z",
+          "name": "v0.24.0"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cSK-E",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "arkregex@0.0.22",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.22",
+          "publishedAt": "2026-12-09T00:46:31Z",
+          "name": "arkregex@0.0.22"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cSK9z",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fast-check@0.0.28",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.28",
+          "publishedAt": "2026-12-09T00:46:30Z",
+          "name": "@ark/fast-check@0.0.28"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cSK9p",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/attest@0.59.7",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.7",
+          "publishedAt": "2026-12-09T00:46:29Z",
+          "name": "@ark/attest@0.59.7"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cSK9Z",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/aot@3.0.6",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.6",
+          "publishedAt": "2026-12-09T00:46:28Z",
+          "name": "@ark/aot@3.0.6"
+        },
+        {
+          "id": "RE_kwDOC4NVf84cSK9h",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fs@0.57.6",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.6",
+          "publishedAt": "2026-12-09T00:46:28Z",
+          "name": "@ark/fs@0.57.6"
+        },
+        {
+          "id": "RE_kwDOJCIvuc4cSEKW",
+          "owner": "skiptools",
+          "repo": "skip",
+          "tag": "1.9.25",
+          "url": "https://github.com/skiptools/skip/releases/tag/1.9.25",
+          "publishedAt": "2026-12-09T00:07:39Z",
+          "name": "1.9.25"
         }
       ]
     }
@@ -3029,8 +2713,8 @@
       },
       "berserkdisruptors/contextual-commits": {},
       "voidzero-dev/vite-plus": {
-        "lastReleaseId": "RE_kwDOOELNJM4b2S1G",
-        "lastPublishedAt": "2026-12-03T03:33:59Z",
+        "lastReleaseId": "RE_kwDOOELNJM4cS3bi",
+        "lastPublishedAt": "2026-12-09T05:04:26Z",
         "releaseHistoryCursor": null
       },
       "mixigroup/mixi2-api": {
@@ -3049,8 +2733,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cQzsG",
-        "lastPublishedAt": "2026-12-08T18:41:41Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cTDSY",
+        "lastPublishedAt": "2026-12-09T06:18:44Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3122,8 +2806,8 @@
       },
       "openresponses/openresponses": {},
       "vercel-labs/json-render": {
-        "lastReleaseId": "RE_kwDOQ52_2c4a4NUV",
-        "lastPublishedAt": "2026-11-19T06:04:29Z",
+        "lastReleaseId": "RE_kwDOQ52_2c4cSZUH",
+        "lastPublishedAt": "2026-12-09T02:09:45Z",
         "releaseHistoryCursor": null
       },
       "github/copilot-sdk": {
@@ -3393,8 +3077,8 @@
       },
       "agentsmd/agents.md": {},
       "arktypeio/arktype": {
-        "lastReleaseId": "RE_kwDOC4NVf84cMIn2",
-        "lastPublishedAt": "2026-12-07T21:57:35Z",
+        "lastReleaseId": "RE_kwDOC4NVf84cSK-E",
+        "lastPublishedAt": "2026-12-09T00:46:31Z",
         "releaseHistoryCursor": null
       },
       "ericc-ch/copilot-api": {
@@ -3772,8 +3456,8 @@
       "sheepla/renedit": {},
       "mazrean/deno-mcp-server": {},
       "ndc-stone/stone_engine": {
-        "lastReleaseId": "RE_kwDONOlzK84cIDhs",
-        "lastPublishedAt": "2026-12-07T06:02:48Z",
+        "lastReleaseId": "RE_kwDONOlzK84cS_1A",
+        "lastPublishedAt": "2026-12-09T05:53:03Z",
         "releaseHistoryCursor": null
       },
       "microsoft/typescript-go": {
@@ -4181,8 +3865,8 @@
       "cp-20/dotfiles": {},
       "pikachu0310/metamorphic-mastery-server": {},
       "skiptools/skip": {
-        "lastReleaseId": "RE_kwDOJCIvuc4bze7-",
-        "lastPublishedAt": "2026-12-02T15:06:17Z",
+        "lastReleaseId": "RE_kwDOJCIvuc4cSEKW",
+        "lastPublishedAt": "2026-12-09T00:07:39Z",
         "releaseHistoryCursor": null
       },
       "H4kor/fedi-games": {},
@@ -4363,8 +4047,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4cJDJl",
-        "lastPublishedAt": "2026-12-07T10:33:55Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4cR4w-",
+        "lastPublishedAt": "2026-12-08T23:07:20Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4843,8 +4527,8 @@
         "releaseHistoryCursor": null
       },
       "chromedp/chromedp": {
-        "lastReleaseId": "RE_kwDOBMN_y84cRtMk",
-        "lastPublishedAt": "2026-12-08T22:13:50Z",
+        "lastReleaseId": "RE_kwDOBMN_y84cSA6N",
+        "lastPublishedAt": "2026-12-08T23:49:18Z",
         "releaseHistoryCursor": null
       },
       "tkuchiki/slp": {
@@ -4908,8 +4592,8 @@
         "releaseHistoryCursor": null
       },
       "charmbracelet/bubbletea": {
-        "lastReleaseId": "RE_kwDODeVIac4bYDY8",
-        "lastPublishedAt": "2026-11-26T10:58:57Z",
+        "lastReleaseId": "RE_kwDODeVIac4cTd-o",
+        "lastPublishedAt": "2026-12-09T08:18:24Z",
         "releaseHistoryCursor": null
       },
       "viraptor/reverse-interview": {},
@@ -5027,8 +4711,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4cFdX3",
-        "lastPublishedAt": "2026-12-06T13:05:59Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4cTQVu",
+        "lastPublishedAt": "2026-12-09T07:18:40Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
