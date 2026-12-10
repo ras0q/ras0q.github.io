@@ -2,341 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ],
     "days": {
-      "2026-12-02": [
-        {
-          "id": "RE_kwDOH-jzvc4b1qRj",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.226",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.226",
-          "publishedAt": "2026-12-02T23:51:27Z",
-          "name": "v8.4.226 - Speed up box and keypoint scaling with in-place tensor views (#27511)"
-        },
-        {
-          "id": "RE_kwDOPYoUTM4b1poH",
-          "owner": "Fission-AI",
-          "repo": "OpenSpec",
-          "tag": "@fission-ai/openspec@2.3.0",
-          "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/%40fission-ai/openspec%402.3.0",
-          "publishedAt": "2026-12-02T23:48:05Z",
-          "name": "v2.3.0 - Lifecycle Actions"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1kB2",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arkregex@0.0.17",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.17",
-          "publishedAt": "2026-12-02T23:20:21Z",
-          "name": "arkregex@0.0.17"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1kBn",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fast-check@0.0.23",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.23",
-          "publishedAt": "2026-12-02T23:20:20Z",
-          "name": "@ark/fast-check@0.0.23"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1kBa",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/attest@0.59.1",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.1",
-          "publishedAt": "2026-12-02T23:20:19Z",
-          "name": "@ark/attest@0.59.1"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1kBH",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fs@0.57.1",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.1",
-          "publishedAt": "2026-12-02T23:20:18Z",
-          "name": "@ark/fs@0.57.1"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1kAs",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/aot@3.0.1",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.1",
-          "publishedAt": "2026-12-02T23:20:17Z",
-          "name": "@ark/aot@3.0.1"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4b1gbz",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.835.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.835.0",
-          "publishedAt": "2026-12-02T23:04:01Z",
-          "name": "v0.835.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1FYt",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arktype@3.0.0",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arktype%403.0.0",
-          "publishedAt": "2026-12-02T21:39:08Z",
-          "name": "ArkType 3.0.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1FYT",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arkregex@0.0.16",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.16",
-          "publishedAt": "2026-12-02T21:13:40Z",
-          "name": "arkregex@0.0.16"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1FYD",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fast-check@0.0.22",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.22",
-          "publishedAt": "2026-12-02T21:13:38Z",
-          "name": "@ark/fast-check@0.0.22"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1FXv",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/attest@0.59.0",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.0",
-          "publishedAt": "2026-12-02T21:13:37Z",
-          "name": "@ark/attest@0.59.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1FXb",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fs@0.57.0",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.0",
-          "publishedAt": "2026-12-02T21:13:36Z",
-          "name": "@ark/fs@0.57.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b1FXF",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/aot@3.0.0",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.0",
-          "publishedAt": "2026-12-02T21:13:35Z",
-          "name": "@ark/aot@3.0.0"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4b0-PC",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v0.39.4",
-          "url": "https://github.com/microsoft/apm/releases/tag/v0.39.4",
-          "publishedAt": "2026-12-02T20:47:07Z",
-          "name": "v0.39.4"
-        },
-        {
-          "id": "RE_kwDOPn2YWs4b0rxo",
-          "owner": "docker",
-          "repo": "docker-agent",
-          "tag": "v1.168.1",
-          "url": "https://github.com/docker/docker-agent/releases/tag/v1.168.1",
-          "publishedAt": "2026-12-02T19:42:36Z",
-          "name": "v1.168.1"
-        },
-        {
-          "id": "RE_kwDOKDDt4c4bzkdT",
-          "owner": "docmost",
-          "repo": "docmost",
-          "tag": "v0.98.1",
-          "url": "https://github.com/docmost/docmost/releases/tag/v0.98.1",
-          "publishedAt": "2026-12-02T18:35:14Z",
-          "name": "v0.98.1"
-        },
-        {
-          "id": "RE_kwDODGtc284b0IiT",
-          "owner": "adobe",
-          "repo": "react-spectrum",
-          "tag": "react-aria-components@1.23.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
-          "publishedAt": "2026-12-02T17:20:59Z",
-          "name": "React Aria Components v1.23.0"
-        },
-        {
-          "id": "RE_kwDODGtc284b0H81",
-          "owner": "adobe",
-          "repo": "react-spectrum",
-          "tag": "@react-spectrum/s2@1.9.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum/s2%401.9.0",
-          "publishedAt": "2026-12-02T17:18:29Z",
-          "name": "React Spectrum S2 1.9.0"
-        },
-        {
-          "id": "RE_kwDOJCIvuc4bze7-",
-          "owner": "skiptools",
-          "repo": "skip",
-          "tag": "1.9.24",
-          "url": "https://github.com/skiptools/skip/releases/tag/1.9.24",
-          "publishedAt": "2026-12-02T15:06:17Z",
-          "name": "1.9.24"
-        },
-        {
-          "id": "RE_kwDORQ3jDc4bzR3k",
-          "owner": "vercel-labs",
-          "repo": "portless",
-          "tag": "v0.19.0",
-          "url": "https://github.com/vercel-labs/portless/releases/tag/v0.19.0",
-          "publishedAt": "2026-12-02T14:27:41Z",
-          "name": "v0.19.0"
-        },
-        {
-          "id": "RE_kwDOPn2YWs4by9vM",
-          "owner": "docker",
-          "repo": "docker-agent",
-          "tag": "v1.168.0",
-          "url": "https://github.com/docker/docker-agent/releases/tag/v1.168.0",
-          "publishedAt": "2026-12-02T13:27:05Z",
-          "name": "v1.168.0"
-        },
-        {
-          "id": "RE_kwDOQ5Wxys4by4BX",
-          "owner": "microsoft",
-          "repo": "copilot-sdk",
-          "tag": "v2.0.6",
-          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.6",
-          "publishedAt": "2026-12-02T13:07:57Z",
-          "name": "v2.0.6"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4by0ZG",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.834.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.834.0",
-          "publishedAt": "2026-12-02T12:56:08Z",
-          "name": "v0.834.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bylGE",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.833.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.833.0",
-          "publishedAt": "2026-12-02T12:03:45Z",
-          "name": "v0.833.0"
-        },
-        {
-          "id": "RE_kwDOABpTD84bydSK",
-          "owner": "github-linguist",
-          "repo": "linguist",
-          "tag": "v9.8.0",
-          "url": "https://github.com/github-linguist/linguist/releases/tag/v9.8.0",
-          "publishedAt": "2026-12-02T11:34:22Z",
-          "name": "v9.8.0"
-        },
-        {
-          "id": "RE_kwDOIvux3s4byanl",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.1",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.1",
-          "publishedAt": "2026-12-02T11:31:42Z",
-          "name": "v2026.12.1: Smarter `--affected` selection in monorepos, and container daemons on Windows"
-        },
-        {
-          "id": "RE_kwDOOr4uZ84byaNu",
-          "owner": "callumalpass",
-          "repo": "tasknotes",
-          "tag": "5.1.1",
-          "url": "https://github.com/callumalpass/tasknotes/releases/tag/5.1.1",
-          "publishedAt": "2026-12-02T11:23:37Z",
-          "name": "5.1.1"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4byW4D",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.832.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.832.0",
-          "publishedAt": "2026-12-02T11:11:16Z",
-          "name": "v0.832.0"
-        },
-        {
-          "id": "RE_kwDOLNZwwc4byL8E",
-          "owner": "e18e",
-          "repo": "module-replacements",
-          "tag": "3.5.0",
-          "url": "https://github.com/e18e/module-replacements/releases/tag/3.5.0",
-          "publishedAt": "2026-12-02T10:30:40Z",
-          "name": "3.5.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bxyZ5",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.831.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.831.0",
-          "publishedAt": "2026-12-02T08:58:27Z",
-          "name": "v0.831.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bxVg6",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.830.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.830.0",
-          "publishedAt": "2026-12-02T06:51:06Z",
-          "name": "v0.830.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bxNSo",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.829.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.829.0",
-          "publishedAt": "2026-12-02T06:07:55Z",
-          "name": "v0.829.0"
-        },
-        {
-          "id": "RE_kwDOObWEYM4bxIpP",
-          "owner": "google-gemini",
-          "repo": "gemini-cli",
-          "tag": "v0.72.0",
-          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
-          "publishedAt": "2026-12-02T05:40:47Z",
-          "name": "Release v0.72.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bxEhq",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.828.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.828.0",
-          "publishedAt": "2026-12-02T05:17:40Z",
-          "name": "v0.828.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4bw02Y",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.827.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.827.0",
-          "publishedAt": "2026-12-02T03:43:52Z",
-          "name": "v0.827.0"
-        }
-      ],
       "2026-12-03": [
         {
           "id": "RE_kwDOLFvGAc4b7Jwk",
@@ -2392,6 +2066,145 @@
       ],
       "2026-12-09": [
         {
+          "id": "RE_kwDOQvjuaM4cXlNp",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.872.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.872.0",
+          "publishedAt": "2026-12-09T23:15:37Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cXYG9",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.871.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.871.0",
+          "publishedAt": "2026-12-09T22:16:49Z"
+        },
+        {
+          "id": "RE_kwDOPAlvYM4cXTEN",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "schema-v1.37.0",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/schema-v1.37.0",
+          "publishedAt": "2026-12-09T21:49:23Z",
+          "name": "Schema v1.37.0"
+        },
+        {
+          "id": "RE_kwDOPAlvYM4cXTDo",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "v1.24.0",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.24.0",
+          "publishedAt": "2026-12-09T21:49:21Z",
+          "name": "Rust Crate v1.24.0"
+        },
+        {
+          "id": "RE_kwDOPbFNk84cXDFC",
+          "owner": "earendil-works",
+          "repo": "pi",
+          "tag": "v1.9.0",
+          "url": "https://github.com/earendil-works/pi/releases/tag/v1.9.0",
+          "publishedAt": "2026-12-09T21:11:14Z",
+          "name": "v1.9.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cW4DO",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.870.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.870.0",
+          "publishedAt": "2026-12-09T20:16:59Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cWdC2",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.869.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.869.0",
+          "publishedAt": "2026-12-09T18:42:24Z"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4cVoXC",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.0",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.0",
+          "publishedAt": "2026-12-09T15:48:57Z",
+          "name": "v1.12.0"
+        },
+        {
+          "id": "RE_kwDOQ5Wxys4cVoBn",
+          "owner": "microsoft",
+          "repo": "copilot-sdk",
+          "tag": "v2.0.11",
+          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.11",
+          "publishedAt": "2026-12-09T15:47:50Z",
+          "name": "v2.0.11"
+        },
+        {
+          "id": "RE_kwDOAWRolM4cVeVY",
+          "owner": "protocolbuffers",
+          "repo": "protobuf",
+          "tag": "v37.0",
+          "url": "https://github.com/protocolbuffers/protobuf/releases/tag/v37.0",
+          "publishedAt": "2026-12-09T15:29:24Z",
+          "name": "Protocol Buffers v37.0"
+        },
+        {
+          "id": "RE_kwDOIIPL1M4cVQPF",
+          "owner": "webpro-nl",
+          "repo": "knip",
+          "tag": "knip@6.55.0",
+          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.55.0",
+          "publishedAt": "2026-12-09T14:40:11Z",
+          "name": "Release 6.55.0"
+        },
+        {
+          "id": "RE_kwDORdcLgM4cUjKG",
+          "owner": "docker",
+          "repo": "sbx-releases",
+          "tag": "v0.56.0",
+          "url": "https://github.com/docker/sbx-releases/releases/tag/v0.56.0",
+          "publishedAt": "2026-12-09T12:25:37Z",
+          "name": "v0.56.0"
+        },
+        {
+          "id": "RE_kwDOABpTD84cUiDb",
+          "owner": "github-linguist",
+          "repo": "linguist",
+          "tag": "v9.8.2",
+          "url": "https://github.com/github-linguist/linguist/releases/tag/v9.8.2",
+          "publishedAt": "2026-12-09T12:21:35Z",
+          "name": "v9.8.2"
+        },
+        {
+          "id": "RE_kwDOIvux3s4cUWjQ",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.6",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.6",
+          "publishedAt": "2026-12-09T11:49:48Z",
+          "name": "v2026.12.6: MSI unpacking, aqua rename_exe, skill patches, MISE_TILDE_HOME, and smarter task freshness"
+        },
+        {
+          "id": "RE_kwDOB_QrUM4cK61Q",
+          "owner": "denoland",
+          "repo": "deno",
+          "tag": "v2.9.9",
+          "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+          "publishedAt": "2026-12-09T10:38:30Z",
+          "name": "v2.9.9"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cT2IS",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.868.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.868.0",
+          "publishedAt": "2026-12-09T09:54:38Z"
+        },
+        {
           "id": "RE_kwDODeVIac4cTd-o",
           "owner": "charmbracelet",
           "repo": "bubbletea",
@@ -2497,6 +2310,24 @@
           "url": "https://github.com/skiptools/skip/releases/tag/1.9.25",
           "publishedAt": "2026-12-09T00:07:39Z",
           "name": "1.9.25"
+        }
+      ],
+      "2026-12-10": [
+        {
+          "id": "RE_kwDOQvjuaM4cX7ld",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.874.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.874.0",
+          "publishedAt": "2026-12-10T01:15:30Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cXwDN",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.873.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.873.0",
+          "publishedAt": "2026-12-10T00:12:55Z"
         }
       ]
     }
@@ -2733,8 +2564,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cTDSY",
-        "lastPublishedAt": "2026-12-09T06:18:44Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cX7ld",
+        "lastPublishedAt": "2026-12-10T01:15:30Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3008,8 +2839,8 @@
         "releaseHistoryCursor": null
       },
       "webpro-nl/knip": {
-        "lastReleaseId": "RE_kwDOIIPL1M4cReTT",
-        "lastPublishedAt": "2026-12-08T21:13:43Z",
+        "lastReleaseId": "RE_kwDOIIPL1M4cVQPF",
+        "lastPublishedAt": "2026-12-09T14:40:11Z",
         "releaseHistoryCursor": null
       },
       "mmulet/term.everything": {},
@@ -3026,8 +2857,8 @@
       "yadm-dev/yadm": {},
       "dahlia/optique": {},
       "agentclientprotocol/agent-client-protocol": {
-        "lastReleaseId": "RE_kwDOPAlvYM4cME_u",
-        "lastPublishedAt": "2026-12-07T21:43:01Z",
+        "lastReleaseId": "RE_kwDOPAlvYM4cXTEN",
+        "lastPublishedAt": "2026-12-09T21:49:23Z",
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
@@ -3307,8 +3138,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4b3Aoc",
-        "lastPublishedAt": "2026-12-03T07:48:44Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4cVoXC",
+        "lastPublishedAt": "2026-12-09T15:48:57Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -3604,8 +3435,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4cJOGo",
-        "lastPublishedAt": "2026-12-07T11:23:31Z",
+        "lastReleaseId": "RE_kwDOIvux3s4cUWjQ",
+        "lastPublishedAt": "2026-12-09T11:49:48Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3724,8 +3555,8 @@
         "lastPublishedAt": "2026-01-31T11:24:10Z"
       },
       "denoland/deno": {
-        "lastReleaseId": "RE_kwDOB_QrUM4ZAgjI",
-        "lastPublishedAt": "2026-10-21T15:28:53Z",
+        "lastReleaseId": "RE_kwDOB_QrUM4cK61Q",
+        "lastPublishedAt": "2026-12-09T10:38:30Z",
         "releaseHistoryCursor": null
       },
       "go-michi/michi": {},
@@ -4169,8 +4000,8 @@
       "meta-llama/llama": {},
       "bufbuild/buf-examples": {},
       "protocolbuffers/protobuf": {
-        "lastReleaseId": "RE_kwDOAWRolM4XTQBD",
-        "lastPublishedAt": "2026-09-17T17:33:01Z",
+        "lastReleaseId": "RE_kwDOAWRolM4cVeVY",
+        "lastPublishedAt": "2026-12-09T15:29:24Z",
         "releaseHistoryCursor": null
       },
       "hydescarf/Obsidian-Theme-Mado-Miniflow": {
@@ -4607,8 +4438,8 @@
         "lastPublishedAt": "2022-03-02T23:33:52Z"
       },
       "github-linguist/linguist": {
-        "lastReleaseId": "RE_kwDOABpTD84b3o3h",
-        "lastPublishedAt": "2026-12-03T10:22:56Z",
+        "lastReleaseId": "RE_kwDOABpTD84cUiDb",
+        "lastPublishedAt": "2026-12-09T12:21:35Z",
         "releaseHistoryCursor": null
       },
       "ikatyang/emoji-cheat-sheet": {},
@@ -4885,8 +4716,8 @@
         "releaseHistoryCursor": null
       },
       "earendil-works/pi": {
-        "lastReleaseId": "RE_kwDOPbFNk84b4H9l",
-        "lastPublishedAt": "2026-12-03T12:41:14Z",
+        "lastReleaseId": "RE_kwDOPbFNk84cXDFC",
+        "lastPublishedAt": "2026-12-09T21:11:14Z",
         "releaseHistoryCursor": null
       },
       "go-fynx/deadcode": {},
@@ -4922,8 +4753,8 @@
         "releaseHistoryCursor": null
       },
       "docker/sbx-releases": {
-        "lastReleaseId": "RE_kwDORdcLgM4cPi1O",
-        "lastPublishedAt": "2026-12-08T14:15:19Z",
+        "lastReleaseId": "RE_kwDORdcLgM4cUjKG",
+        "lastPublishedAt": "2026-12-09T12:25:37Z",
         "releaseHistoryCursor": null
       },
       "petamoriken/yuzuko": {
@@ -4944,8 +4775,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/copilot-sdk": {
-        "lastReleaseId": "RE_kwDOQ5Wxys4cQujd",
-        "lastPublishedAt": "2026-12-08T18:16:41Z",
+        "lastReleaseId": "RE_kwDOQ5Wxys4cVoBn",
+        "lastPublishedAt": "2026-12-09T15:47:50Z",
         "releaseHistoryCursor": null
       },
       "aidnetic/deadcode": {},
