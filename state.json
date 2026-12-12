@@ -2,665 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "days": {
-      "2026-12-04": [
-        {
-          "id": "RE_kwDOMKikt84b_j79",
-          "owner": "apple",
-          "repo": "swift-homomorphic-encryption",
-          "tag": "1.1.0",
-          "url": "https://github.com/apple/swift-homomorphic-encryption/releases/tag/1.1.0",
-          "publishedAt": "2026-12-04T23:42:21Z",
-          "name": "Swift Homomorphic Encryption 1.1.0"
-        },
-        {
-          "id": "RE_kwDOJnl4i84b_g1H",
-          "owner": "bufbuild",
-          "repo": "protovalidate",
-          "tag": "v1.3.0",
-          "url": "https://github.com/bufbuild/protovalidate/releases/tag/v1.3.0",
-          "publishedAt": "2026-12-04T19:46:35Z",
-          "name": "v1.3.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4b_Sla",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.840.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.840.0",
-          "publishedAt": "2026-12-04T18:48:20Z",
-          "name": "v0.840.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b_Ilz",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arkregex@0.0.19",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.19",
-          "publishedAt": "2026-12-04T18:09:14Z",
-          "name": "arkregex@0.0.19"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b_Ild",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fast-check@0.0.25",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.25",
-          "publishedAt": "2026-12-04T18:09:13Z",
-          "name": "@ark/fast-check@0.0.25"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b_IlM",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/attest@0.59.4",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.4",
-          "publishedAt": "2026-12-04T18:09:12Z",
-          "name": "@ark/attest@0.59.4"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b_Iky",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fs@0.57.3",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.3",
-          "publishedAt": "2026-12-04T18:09:11Z",
-          "name": "@ark/fs@0.57.3"
-        },
-        {
-          "id": "RE_kwDOC4NVf84b_Ikb",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/aot@3.0.3",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.3",
-          "publishedAt": "2026-12-04T18:09:09Z",
-          "name": "@ark/aot@3.0.3"
-        },
-        {
-          "id": "RE_kwDOQ5Wxys4b_Dsa",
-          "owner": "microsoft",
-          "repo": "copilot-sdk",
-          "tag": "v2.0.8",
-          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.8",
-          "publishedAt": "2026-12-04T17:50:38Z",
-          "name": "v2.0.8"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4b--aY",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.227",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.227",
-          "publishedAt": "2026-12-04T17:31:11Z",
-          "name": "v8.4.227 - `ultralytics 8.4.227` More accurate QNN W8A16 exports with per-channel weight scales (#27540)"
-        },
-        {
-          "id": "RE_kwDOKbIFZc4b-azE",
-          "owner": "astral-sh",
-          "repo": "uv",
-          "tag": "0.13.13",
-          "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
-          "publishedAt": "2026-12-04T15:28:05Z",
-          "name": "0.13.13"
-        },
-        {
-          "id": "RE_kwDOPn2YWs4b-TUi",
-          "owner": "docker",
-          "repo": "docker-agent",
-          "tag": "v1.170.1",
-          "url": "https://github.com/docker/docker-agent/releases/tag/v1.170.1",
-          "publishedAt": "2026-12-04T15:03:36Z",
-          "name": "v1.170.1"
-        },
-        {
-          "id": "RE_kwDOC1Nn4M4b-MxU",
-          "owner": "sue445",
-          "repo": "gitpanda",
-          "tag": "v1.2.0",
-          "url": "https://github.com/sue445/gitpanda/releases/tag/v1.2.0",
-          "publishedAt": "2026-12-04T14:43:21Z",
-          "name": "v1.2.0"
-        },
-        {
-          "id": "RE_kwDOI2v4zc4b-JO7",
-          "owner": "pionxzh",
-          "repo": "wakaru",
-          "tag": "v1.18.0",
-          "url": "https://github.com/pionxzh/wakaru/releases/tag/v1.18.0",
-          "publishedAt": "2026-12-04T14:32:23Z",
-          "name": "v1.18.0"
-        },
-        {
-          "id": "RE_kwDOEd6VoM4b9tsf",
-          "owner": "traPtitech",
-          "repo": "NeoShowcase",
-          "tag": "v1.10.42",
-          "url": "https://github.com/traPtitech/NeoShowcase/releases/tag/v1.10.42",
-          "publishedAt": "2026-12-04T12:55:57Z",
-          "name": "v1.10.42"
-        },
-        {
-          "id": "RE_kwDOBoRDs84b9fiQ",
-          "owner": "traPtitech",
-          "repo": "traQ",
-          "tag": "v3.33.0",
-          "url": "https://github.com/traPtitech/traQ/releases/tag/v3.33.0",
-          "publishedAt": "2026-12-04T12:02:23Z",
-          "name": "v3.33.0"
-        },
-        {
-          "id": "RE_kwDOCRgRGs4b9PXH",
-          "owner": "wasmerio",
-          "repo": "wasmer",
-          "tag": "v7.6.0",
-          "url": "https://github.com/wasmerio/wasmer/releases/tag/v7.6.0",
-          "publishedAt": "2026-12-04T11:43:52Z",
-          "name": "Release v7.6.0"
-        },
-        {
-          "id": "RE_kwDOIvux3s4b9YcW",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.3",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.3",
-          "publishedAt": "2026-12-04T11:40:45Z",
-          "name": "v2026.12.3: Declared agent skills, uninstall hooks, and monorepo-wide mise audit"
-        },
-        {
-          "id": "RE_kwDOE4c3is4b8zbd",
-          "owner": "mantinedev",
-          "repo": "mantine",
-          "tag": "9.9.0",
-          "url": "https://github.com/mantinedev/mantine/releases/tag/9.9.0",
-          "publishedAt": "2026-12-04T09:17:26Z",
-          "name": "9.9.0"
-        },
-        {
-          "id": "RE_kwDOGNEXps4b8fKj",
-          "owner": "vrtmrz",
-          "repo": "obsidian-livesync",
-          "tag": "1.0.54",
-          "url": "https://github.com/vrtmrz/obsidian-livesync/releases/tag/1.0.54",
-          "publishedAt": "2026-12-04T08:15:16Z",
-          "name": "1.0.54"
-        },
-        {
-          "id": "RE_kwDOPn2YWs4b8ZCv",
-          "owner": "docker",
-          "repo": "docker-agent",
-          "tag": "v1.170.0",
-          "url": "https://github.com/docker/docker-agent/releases/tag/v1.170.0",
-          "publishedAt": "2026-12-04T07:24:24Z",
-          "name": "v1.170.0"
-        },
-        {
-          "id": "RE_kwDOIIPL1M4b8WXB",
-          "owner": "webpro-nl",
-          "repo": "knip",
-          "tag": "knip@6.51.1",
-          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.51.1",
-          "publishedAt": "2026-12-04T07:10:29Z",
-          "name": "Release 6.51.1"
-        },
-        {
-          "id": "RE_kwDOOJyWhM4b8LhE",
-          "owner": "amatya-aditya",
-          "repo": "obsidian-rss-dashboard",
-          "tag": "2.8.1",
-          "url": "https://github.com/amatya-aditya/obsidian-rss-dashboard/releases/tag/2.8.1",
-          "publishedAt": "2026-12-04T06:26:11Z",
-          "name": "2.8.1"
-        },
-        {
-          "id": "RE_kwDOQHjZG84b8Ix0",
-          "owner": "esmuellert",
-          "repo": "codediff.nvim",
-          "tag": "v4.2.2",
-          "url": "https://github.com/esmuellert/codediff.nvim/releases/tag/v4.2.2",
-          "publishedAt": "2026-12-04T05:56:23Z",
-          "name": "Release v4.2.2"
-        },
-        {
-          "id": "RE_kwDORWiFDM4b8Hao",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.7",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.7",
-          "publishedAt": "2026-12-04T05:48:12Z",
-          "name": "v2.2.7"
-        },
-        {
-          "id": "RE_kwDOOIl6Q84b8FfO",
-          "owner": "k1LoW",
-          "repo": "deck",
-          "tag": "v1.24.6",
-          "url": "https://github.com/k1LoW/deck/releases/tag/v1.24.6",
-          "publishedAt": "2026-12-04T05:39:58Z",
-          "name": "v1.24.6"
-        },
-        {
-          "id": "RE_kwDOQHjZG84b70Ns",
-          "owner": "esmuellert",
-          "repo": "codediff.nvim",
-          "tag": "v4.2.1",
-          "url": "https://github.com/esmuellert/codediff.nvim/releases/tag/v4.2.1",
-          "publishedAt": "2026-12-04T03:50:24Z",
-          "name": "Release v4.2.1"
-        },
-        {
-          "id": "RE_kwDOQHjZG84b7rUF",
-          "owner": "esmuellert",
-          "repo": "codediff.nvim",
-          "tag": "v4.2.0",
-          "url": "https://github.com/esmuellert/codediff.nvim/releases/tag/v4.2.0",
-          "publishedAt": "2026-12-04T02:56:57Z",
-          "name": "Release v4.2.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7l0m",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "ui@0.15.0",
-          "url": "https://github.com/remix-run/remix/releases/tag/ui%400.15.0",
-          "publishedAt": "2026-12-04T02:27:40Z",
-          "name": "ui v0.15.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7l0a",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "remix@3.4.0",
-          "url": "https://github.com/remix-run/remix/releases/tag/remix%403.4.0",
-          "publishedAt": "2026-12-04T02:27:39Z",
-          "name": "remix v3.4.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7l0S",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "static-middleware@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/static-middleware%401.0.4",
-          "publishedAt": "2026-12-04T02:27:38Z",
-          "name": "static-middleware v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lz_",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "render-middleware@1.1.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/render-middleware%401.1.2",
-          "publishedAt": "2026-12-04T02:27:37Z",
-          "name": "render-middleware v1.1.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7l0J",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "spa@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/spa%401.0.4",
-          "publishedAt": "2026-12-04T02:27:37Z",
-          "name": "spa v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lzy",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "session-middleware@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/session-middleware%401.0.4",
-          "publishedAt": "2026-12-04T02:27:36Z",
-          "name": "session-middleware v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lzk",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "node-hmr@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/node-hmr%401.0.2",
-          "publishedAt": "2026-12-04T02:27:35Z",
-          "name": "node-hmr v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lzV",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "node-fetch-server@1.1.0",
-          "url": "https://github.com/remix-run/remix/releases/tag/node-fetch-server%401.1.0",
-          "publishedAt": "2026-12-04T02:27:34Z",
-          "name": "node-fetch-server v1.1.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lzJ",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "method-override-middleware@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/method-override-middleware%401.0.2",
-          "publishedAt": "2026-12-04T02:27:33Z",
-          "name": "method-override-middleware v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lzB",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "logger-middleware@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/logger-middleware%401.0.2",
-          "publishedAt": "2026-12-04T02:27:32Z",
-          "name": "logger-middleware v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7ly1",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "form-data-middleware@1.1.3",
-          "url": "https://github.com/remix-run/remix/releases/tag/form-data-middleware%401.1.3",
-          "publishedAt": "2026-12-04T02:27:31Z",
-          "name": "form-data-middleware v1.1.3"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lyo",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "form-data-parser@1.1.3",
-          "url": "https://github.com/remix-run/remix/releases/tag/form-data-parser%401.1.3",
-          "publishedAt": "2026-12-04T02:27:31Z",
-          "name": "form-data-parser v1.1.3"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lyc",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "multipart-parser@1.1.3",
-          "url": "https://github.com/remix-run/remix/releases/tag/multipart-parser%401.1.3",
-          "publishedAt": "2026-12-04T02:27:30Z",
-          "name": "multipart-parser v1.1.3"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lyR",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "file-storage-s3@1.1.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/file-storage-s3%401.1.2",
-          "publishedAt": "2026-12-04T02:27:29Z",
-          "name": "file-storage-s3 v1.1.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lyI",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "fetch-proxy@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/fetch-proxy%401.0.4",
-          "publishedAt": "2026-12-04T02:27:28Z",
-          "name": "fetch-proxy v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lx3",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "data-schema@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/data-schema%401.0.2",
-          "publishedAt": "2026-12-04T02:27:27Z",
-          "name": "data-schema v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lxm",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "csrf-middleware@1.0.3",
-          "url": "https://github.com/remix-run/remix/releases/tag/csrf-middleware%401.0.3",
-          "publishedAt": "2026-12-04T02:27:26Z",
-          "name": "csrf-middleware v1.0.3"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lxe",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "csp-middleware@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/csp-middleware%401.0.2",
-          "publishedAt": "2026-12-04T02:27:25Z",
-          "name": "csp-middleware v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lxO",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "cors-middleware@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/cors-middleware%401.0.4",
-          "publishedAt": "2026-12-04T02:27:24Z",
-          "name": "cors-middleware v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lw5",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "cookie@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/cookie%401.0.4",
-          "publishedAt": "2026-12-04T02:27:23Z",
-          "name": "cookie v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lxA",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "cop-middleware@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/cop-middleware%401.0.2",
-          "publishedAt": "2026-12-04T02:27:23Z",
-          "name": "cop-middleware v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lwy",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "compression-middleware@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/compression-middleware%401.0.4",
-          "publishedAt": "2026-12-04T02:27:22Z",
-          "name": "compression-middleware v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lwn",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "response@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/response%401.0.4",
-          "publishedAt": "2026-12-04T02:27:21Z",
-          "name": "response v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lwb",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "component-hmr@1.0.3",
-          "url": "https://github.com/remix-run/remix/releases/tag/component-hmr%401.0.3",
-          "publishedAt": "2026-12-04T02:27:20Z",
-          "name": "component-hmr v1.0.3"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lwP",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "component@1.4.0",
-          "url": "https://github.com/remix-run/remix/releases/tag/component%401.4.0",
-          "publishedAt": "2026-12-04T02:27:19Z",
-          "name": "component v1.4.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lwE",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "cli@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/cli%401.0.4",
-          "publishedAt": "2026-12-04T02:27:18Z",
-          "name": "cli v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lv9",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "test@1.2.1",
-          "url": "https://github.com/remix-run/remix/releases/tag/test%401.2.1",
-          "publishedAt": "2026-12-04T02:27:17Z",
-          "name": "test v1.2.1"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lvs",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "node-tsx@1.0.1",
-          "url": "https://github.com/remix-run/remix/releases/tag/node-tsx%401.0.1",
-          "publishedAt": "2026-12-04T02:27:16Z",
-          "name": "node-tsx v1.0.1"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lvj",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "data-table-sqlite@1.1.1",
-          "url": "https://github.com/remix-run/remix/releases/tag/data-table-sqlite%401.1.1",
-          "publishedAt": "2026-12-04T02:27:15Z",
-          "name": "data-table-sqlite v1.1.1"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lvQ",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "data-table-mysql@1.1.1",
-          "url": "https://github.com/remix-run/remix/releases/tag/data-table-mysql%401.1.1",
-          "publishedAt": "2026-12-04T02:27:14Z",
-          "name": "data-table-mysql v1.1.1"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lvc",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "data-table-postgres@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/data-table-postgres%401.0.2",
-          "publishedAt": "2026-12-04T02:27:14Z",
-          "name": "data-table-postgres v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lvC",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "data-table@1.2.0",
-          "url": "https://github.com/remix-run/remix/releases/tag/data-table%401.2.0",
-          "publishedAt": "2026-12-04T02:27:13Z",
-          "name": "data-table v1.2.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lu3",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "auth-middleware@1.0.3",
-          "url": "https://github.com/remix-run/remix/releases/tag/auth-middleware%401.0.3",
-          "publishedAt": "2026-12-04T02:27:12Z",
-          "name": "auth-middleware v1.0.3"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7luv",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "auth@1.0.3",
-          "url": "https://github.com/remix-run/remix/releases/tag/auth%401.0.3",
-          "publishedAt": "2026-12-04T02:27:11Z",
-          "name": "auth v1.0.3"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lug",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "async-context-middleware@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/async-context-middleware%401.0.2",
-          "publishedAt": "2026-12-04T02:27:10Z",
-          "name": "async-context-middleware v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7luP",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "fetch-router@1.1.0",
-          "url": "https://github.com/remix-run/remix/releases/tag/fetch-router%401.1.0",
-          "publishedAt": "2026-12-04T02:27:09Z",
-          "name": "fetch-router v1.1.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7lt7",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "route-pattern@1.1.0",
-          "url": "https://github.com/remix-run/remix/releases/tag/route-pattern%401.1.0",
-          "publishedAt": "2026-12-04T02:27:07Z",
-          "name": "route-pattern v1.1.0"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7ltw",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "assets@1.0.4",
-          "url": "https://github.com/remix-run/remix/releases/tag/assets%401.0.4",
-          "publishedAt": "2026-12-04T02:27:06Z",
-          "name": "assets v1.0.4"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7ltk",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "headers@1.1.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/headers%401.1.2",
-          "publishedAt": "2026-12-04T02:27:05Z",
-          "name": "headers v1.1.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7ltX",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "file-storage@1.0.2",
-          "url": "https://github.com/remix-run/remix/releases/tag/file-storage%401.0.2",
-          "publishedAt": "2026-12-04T02:27:04Z",
-          "name": "file-storage v1.0.2"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7ltQ",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "fs@1.0.1",
-          "url": "https://github.com/remix-run/remix/releases/tag/fs%401.0.1",
-          "publishedAt": "2026-12-04T02:27:03Z",
-          "name": "fs v1.0.1"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7ltH",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "lazy-file@5.0.9",
-          "url": "https://github.com/remix-run/remix/releases/tag/lazy-file%405.0.9",
-          "publishedAt": "2026-12-04T02:27:03Z",
-          "name": "lazy-file v5.0.9"
-        },
-        {
-          "id": "RE_kwDOElPqBM4b7ls9",
-          "owner": "remix-run",
-          "repo": "remix",
-          "tag": "mime@1.0.1",
-          "url": "https://github.com/remix-run/remix/releases/tag/mime%401.0.1",
-          "publishedAt": "2026-12-04T02:27:02Z",
-          "name": "mime v1.0.1"
-        },
-        {
-          "id": "RE_kwDOLFvGAc4b7fXs",
-          "owner": "sweetpad-dev",
-          "repo": "sweetpad",
-          "tag": "cli-v0.1.36",
-          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.36",
-          "publishedAt": "2026-12-04T01:49:10Z",
-          "name": "cli-v0.1.36"
-        }
-      ],
       "2026-12-05": [
         {
           "id": "RE_kwDOLNM6gs4cDvVY",
@@ -2288,6 +1638,163 @@
       ],
       "2026-12-11": [
         {
+          "id": "RE_kwDOQvjuaM4cjOyR",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.883.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.883.0",
+          "publishedAt": "2026-12-11T23:59:46Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cjBte",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.882.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.882.0",
+          "publishedAt": "2026-12-11T22:53:28Z"
+        },
+        {
+          "id": "RE_kwDOPYoUTM4cjCZE",
+          "owner": "Fission-AI",
+          "repo": "OpenSpec",
+          "tag": "v2.4.0",
+          "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.0",
+          "publishedAt": "2026-12-11T22:49:27Z",
+          "name": "v2.4.0 - Presets, dedicated store checkouts"
+        },
+        {
+          "id": "RE_kwDOPbFNk84ci-E3",
+          "owner": "earendil-works",
+          "repo": "pi",
+          "tag": "v1.10.0",
+          "url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+          "publishedAt": "2026-12-11T22:48:19Z",
+          "name": "v1.10.0"
+        },
+        {
+          "id": "RE_kwDOBOOjGs4ciw97",
+          "owner": "j0k3r",
+          "repo": "banditore",
+          "tag": "6.3.0",
+          "url": "https://github.com/j0k3r/banditore/releases/tag/6.3.0",
+          "publishedAt": "2026-12-11T21:47:43Z",
+          "name": "6.3.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4ciiWz",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.881.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.881.0",
+          "publishedAt": "2026-12-11T20:51:37Z"
+        },
+        {
+          "id": "RE_kwDORWiFDM4cicUU",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.14",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.14",
+          "publishedAt": "2026-12-11T20:19:33Z",
+          "name": "v2.2.14"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4ciBv6",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.880.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.880.0",
+          "publishedAt": "2026-12-11T18:51:25Z"
+        },
+        {
+          "id": "RE_kwDOOIl6Q84ch2zF",
+          "owner": "k1LoW",
+          "repo": "deck",
+          "tag": "v1.24.8",
+          "url": "https://github.com/k1LoW/deck/releases/tag/v1.24.8",
+          "publishedAt": "2026-12-11T18:06:26Z",
+          "name": "v1.24.8"
+        },
+        {
+          "id": "RE_kwDOQ5Wxys4ch0eL",
+          "owner": "microsoft",
+          "repo": "copilot-sdk",
+          "tag": "v2.0.12",
+          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.12",
+          "publishedAt": "2026-12-11T17:58:09Z",
+          "name": "v2.0.12"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4chui3",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.879.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.879.0",
+          "publishedAt": "2026-12-11T17:47:03Z"
+        },
+        {
+          "id": "RE_kwDORWiFDM4chcnD",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.13",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.13",
+          "publishedAt": "2026-12-11T16:58:03Z",
+          "name": "v2.2.13"
+        },
+        {
+          "id": "RE_kwDOPAlvYM4chZaI",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "schema-v1.38.0",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/schema-v1.38.0",
+          "publishedAt": "2026-12-11T16:46:58Z",
+          "name": "Schema v1.38.0"
+        },
+        {
+          "id": "RE_kwDOPAlvYM4chZZn",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "v1.25.0",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.25.0",
+          "publishedAt": "2026-12-11T16:46:56Z",
+          "name": "Rust Crate v1.25.0"
+        },
+        {
+          "id": "RE_kwDOBLlNSM4cg9mB",
+          "owner": "lingui",
+          "repo": "js-lingui",
+          "tag": "v6.13.0",
+          "url": "https://github.com/lingui/js-lingui/releases/tag/v6.13.0",
+          "publishedAt": "2026-12-11T15:23:24Z",
+          "name": "v6.13.0"
+        },
+        {
+          "id": "RE_kwDOGvUVTs4cgmFV",
+          "owner": "nitrojs",
+          "repo": "nitro",
+          "tag": "v3.0.261211-rc",
+          "url": "https://github.com/nitrojs/nitro/releases/tag/v3.0.261211-rc",
+          "publishedAt": "2026-12-11T14:22:12Z",
+          "name": "v3.0.261211-rc"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4cgZag",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.234",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.234",
+          "publishedAt": "2026-12-11T13:42:16Z",
+          "name": "v8.4.234 - ultralytics 8.4.234 Track exported models with detector appearance features through embed=n (#27625)"
+        },
+        {
+          "id": "RE_kwDOJKcikM4cfobl",
+          "owner": "withastro",
+          "repo": "starlight",
+          "tag": "@astrojs/starlight@0.43.3",
+          "url": "https://github.com/withastro/starlight/releases/tag/%40astrojs/starlight%400.43.3",
+          "publishedAt": "2026-12-11T11:08:15Z",
+          "name": "@astrojs/starlight@0.43.3"
+        },
+        {
           "id": "RE_kwDOOIl6Q84cehuj",
           "owner": "k1LoW",
           "repo": "deck",
@@ -2323,6 +1830,42 @@
           "publishedAt": "2026-12-11T02:11:50Z",
           "name": "v0.27.0"
         }
+      ],
+      "2026-12-12": [
+        {
+          "id": "RE_kwDOQvjuaM4cj4rH",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.885.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.885.0",
+          "publishedAt": "2026-12-12T04:56:15Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cjpBp",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.884.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.884.0",
+          "publishedAt": "2026-12-12T03:00:32Z"
+        },
+        {
+          "id": "RE_kwDOAeC4a84cjpDO",
+          "owner": "labstack",
+          "repo": "echo",
+          "tag": "v5.5.0",
+          "url": "https://github.com/labstack/echo/releases/tag/v5.5.0",
+          "publishedAt": "2026-12-12T02:54:15Z",
+          "name": "v5.5.0"
+        },
+        {
+          "id": "RE_kwDODVAw7c4cjXYL",
+          "owner": "traPtitech",
+          "repo": "traQ_S-UI",
+          "tag": "v3.34.13",
+          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.34.13",
+          "publishedAt": "2026-12-12T00:48:36Z",
+          "name": "v3.34.13"
+        }
       ]
     }
   },
@@ -2355,8 +1898,8 @@
         "releaseHistoryCursor": null
       },
       "lingui/js-lingui": {
-        "lastReleaseId": "RE_kwDOBLlNSM4ZzRe5",
-        "lastPublishedAt": "2026-11-03T15:23:28Z",
+        "lastReleaseId": "RE_kwDOBLlNSM4cg9mB",
+        "lastPublishedAt": "2026-12-11T15:23:24Z",
         "releaseHistoryCursor": null
       },
       "docmost/docmost": {
@@ -2396,8 +1939,8 @@
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
-        "lastReleaseId": "RE_kwDORWiFDM4cZ9hi",
-        "lastPublishedAt": "2026-12-10T11:28:12Z",
+        "lastReleaseId": "RE_kwDORWiFDM4cicUU",
+        "lastPublishedAt": "2026-12-11T20:19:33Z",
         "releaseHistoryCursor": null
       },
       "Wansmer/symbol-usage.nvim": {},
@@ -2562,8 +2105,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cZk91",
-        "lastPublishedAt": "2026-12-10T10:07:31Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cj4rH",
+        "lastPublishedAt": "2026-12-12T04:56:15Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2608,8 +2151,8 @@
         "releaseHistoryCursor": null
       },
       "Fission-AI/OpenSpec": {
-        "lastReleaseId": "RE_kwDOPYoUTM4b1poH",
-        "lastPublishedAt": "2026-12-02T23:48:05Z",
+        "lastReleaseId": "RE_kwDOPYoUTM4cjCZE",
+        "lastPublishedAt": "2026-12-11T22:49:27Z",
         "releaseHistoryCursor": null
       },
       "alberti42/zsh-appearance-control": {
@@ -2629,8 +2172,8 @@
         "releaseHistoryCursor": null
       },
       "nitrojs/nitro": {
-        "lastReleaseId": "RE_kwDOGvUVTs4Zz_WH",
-        "lastPublishedAt": "2026-11-03T18:16:27Z",
+        "lastReleaseId": "RE_kwDOGvUVTs4cgmFV",
+        "lastPublishedAt": "2026-12-11T14:22:12Z",
         "releaseHistoryCursor": null
       },
       "openresponses/openresponses": {},
@@ -2661,8 +2204,8 @@
         "releaseHistoryCursor": null
       },
       "labstack/echo": {
-        "lastReleaseId": "RE_kwDOAeC4a84bALNs",
-        "lastPublishedAt": "2026-11-20T18:13:55Z",
+        "lastReleaseId": "RE_kwDOAeC4a84cjpDO",
+        "lastPublishedAt": "2026-12-12T02:54:15Z",
         "releaseHistoryCursor": null
       },
       "adrian-thurston/ragel": {},
@@ -2771,8 +2314,8 @@
       },
       "Monster0506/obsidian-neovim": {},
       "withastro/starlight": {
-        "lastReleaseId": "RE_kwDOJKcikM4cOtUS",
-        "lastPublishedAt": "2026-12-08T11:13:39Z",
+        "lastReleaseId": "RE_kwDOJKcikM4cfobl",
+        "lastPublishedAt": "2026-12-11T11:08:15Z",
         "releaseHistoryCursor": null
       },
       "boltlessengineer/NativeVim": {},
@@ -2848,15 +2391,15 @@
         "releaseHistoryCursor": null
       },
       "traPtitech/traQ_S-UI": {
-        "lastReleaseId": "RE_kwDODVAw7c4cegF7",
-        "lastPublishedAt": "2026-12-11T06:27:17Z",
+        "lastReleaseId": "RE_kwDODVAw7c4cjXYL",
+        "lastPublishedAt": "2026-12-12T00:48:36Z",
         "releaseHistoryCursor": null
       },
       "yadm-dev/yadm": {},
       "dahlia/optique": {},
       "agentclientprotocol/agent-client-protocol": {
-        "lastReleaseId": "RE_kwDOPAlvYM4cXTEN",
-        "lastPublishedAt": "2026-12-09T21:49:23Z",
+        "lastReleaseId": "RE_kwDOPAlvYM4chZaI",
+        "lastPublishedAt": "2026-12-11T16:46:58Z",
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
@@ -3261,8 +2804,8 @@
         "releaseHistoryCursor": null
       },
       "k1LoW/deck": {
-        "lastReleaseId": "RE_kwDOOIl6Q84cehuj",
-        "lastPublishedAt": "2026-12-11T06:40:42Z",
+        "lastReleaseId": "RE_kwDOOIl6Q84ch2zF",
+        "lastPublishedAt": "2026-12-11T18:06:26Z",
         "releaseHistoryCursor": null
       },
       "typedgrammar/typed-japanese": {},
@@ -3796,8 +3339,8 @@
         "releaseHistoryCursor": null
       },
       "j0k3r/banditore": {
-        "lastReleaseId": "RE_kwDOBOOjGs4bnL3l",
-        "lastPublishedAt": "2026-11-30T11:10:11Z",
+        "lastReleaseId": "RE_kwDOBOOjGs4ciw97",
+        "lastPublishedAt": "2026-12-11T21:47:43Z",
         "releaseHistoryCursor": null
       },
       "youta-t/its": {},
@@ -3876,8 +3419,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4cbKF8",
-        "lastPublishedAt": "2026-12-10T15:23:12Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4cgZag",
+        "lastPublishedAt": "2026-12-11T13:42:16Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4714,8 +4257,8 @@
         "releaseHistoryCursor": null
       },
       "earendil-works/pi": {
-        "lastReleaseId": "RE_kwDOPbFNk84cc6nc",
-        "lastPublishedAt": "2026-12-10T21:52:39Z",
+        "lastReleaseId": "RE_kwDOPbFNk84ci-E3",
+        "lastPublishedAt": "2026-12-11T22:48:19Z",
         "releaseHistoryCursor": null
       },
       "go-fynx/deadcode": {},
@@ -4773,8 +4316,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/copilot-sdk": {
-        "lastReleaseId": "RE_kwDOQ5Wxys4cVoBn",
-        "lastPublishedAt": "2026-12-09T15:47:50Z",
+        "lastReleaseId": "RE_kwDOQ5Wxys4ch0eL",
+        "lastPublishedAt": "2026-12-11T17:58:09Z",
         "releaseHistoryCursor": null
       },
       "aidnetic/deadcode": {},
