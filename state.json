@@ -1833,6 +1833,415 @@
       ],
       "2026-12-12": [
         {
+          "id": "RE_kwDOTPb-Hc4cmypY",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.18",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.18",
+          "publishedAt": "2026-12-12T23:35:17Z",
+          "name": "pixel v0.4.18"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cmvlt",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.17",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.17",
+          "publishedAt": "2026-12-12T23:14:12Z",
+          "name": "pixel v0.4.17"
+        },
+        {
+          "id": "RE_kwDOC3PEAc4cmtD1",
+          "owner": "dprint",
+          "repo": "dprint",
+          "tag": "0.67.1",
+          "url": "https://github.com/dprint/dprint/releases/tag/0.67.1",
+          "publishedAt": "2026-12-12T23:04:47Z",
+          "name": "0.67.1"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cmsvB",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.16",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.16",
+          "publishedAt": "2026-12-12T22:55:43Z",
+          "name": "pixel v0.4.16"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4cmjru",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.236",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.236",
+          "publishedAt": "2026-12-12T21:56:32Z",
+          "name": "v8.4.236 - Export YOLO models for the D-Robotics RDK X5 with format=rdk (#24019)"
+        },
+        {
+          "id": "RE_kwDORWiFDM4cmjRz",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.17",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.17",
+          "publishedAt": "2026-12-12T21:53:57Z",
+          "name": "v2.2.17"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cmhAy",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.15",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.15",
+          "publishedAt": "2026-12-12T21:39:14Z",
+          "name": "pixel v0.4.15"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cmeLP",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.14",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.14",
+          "publishedAt": "2026-12-12T21:21:02Z",
+          "name": "pixel v0.4.14"
+        },
+        {
+          "id": "RE_kwDOPYoUTM4cmbLy",
+          "owner": "Fission-AI",
+          "repo": "OpenSpec",
+          "tag": "v2.4.1",
+          "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.1",
+          "publishedAt": "2026-12-12T21:02:50Z",
+          "name": "v2.4.1 - Safer skill updates"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cmYh7",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.13",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.13",
+          "publishedAt": "2026-12-12T20:46:29Z",
+          "name": "pixel v0.4.13"
+        },
+        {
+          "id": "RE_kwDOC3PEAc4cmV6A",
+          "owner": "dprint",
+          "repo": "dprint",
+          "tag": "0.67.0",
+          "url": "https://github.com/dprint/dprint/releases/tag/0.67.0",
+          "publishedAt": "2026-12-12T20:32:51Z",
+          "name": "0.67.0"
+        },
+        {
+          "id": "RE_kwDONOlzK84cmUYL",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.6",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.6",
+          "publishedAt": "2026-12-12T20:21:52Z",
+          "name": "0.8.6"
+        },
+        {
+          "id": "RE_kwDONOlzK84cmRb8",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.5",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.5",
+          "publishedAt": "2026-12-12T20:04:37Z",
+          "name": "0.8.5"
+        },
+        {
+          "id": "RE_kwDOCN71Oc4cmRVz",
+          "owner": "o2sh",
+          "repo": "onefetch",
+          "tag": "3.4.0",
+          "url": "https://github.com/o2sh/onefetch/releases/tag/3.4.0",
+          "publishedAt": "2026-12-12T20:04:02Z",
+          "name": "3.4.0"
+        },
+        {
+          "id": "RE_kwDONOlzK84cmOPH",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.4",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.4",
+          "publishedAt": "2026-12-12T19:46:36Z",
+          "name": "0.8.4"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cmBL6",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.890.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.890.0",
+          "publishedAt": "2026-12-12T18:41:21Z"
+        },
+        {
+          "id": "RE_kwDORSib_s4cmBab",
+          "owner": "openclaw",
+          "repo": "acpx",
+          "tag": "v0.25.0",
+          "url": "https://github.com/openclaw/acpx/releases/tag/v0.25.0",
+          "publishedAt": "2026-12-12T18:35:57Z",
+          "name": "v0.25.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cl9TP",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.12",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.12",
+          "publishedAt": "2026-12-12T18:14:25Z",
+          "name": "pixel v0.4.12"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cl4v9",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.11",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.11",
+          "publishedAt": "2026-12-12T17:49:13Z",
+          "name": "pixel v0.4.11"
+        },
+        {
+          "id": "RE_kwDORWiFDM4cl33g",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.16",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.16",
+          "publishedAt": "2026-12-12T17:44:27Z",
+          "name": "v2.2.16"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4cloHH",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "v1.30.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/v1.30.0",
+          "publishedAt": "2026-12-12T16:20:34Z",
+          "name": "v1.30.0"
+        },
+        {
+          "id": "RE_kwDORWiFDM4clf5I",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.15",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.15",
+          "publishedAt": "2026-12-12T15:36:19Z",
+          "name": "v2.2.15"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cleD3",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.889.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.889.0",
+          "publishedAt": "2026-12-12T15:32:39Z"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYs8",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "detect-wasi-v1.0.62",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/detect-wasi-v1.0.62",
+          "publishedAt": "2026-12-12T14:57:52Z",
+          "name": "detect-wasi-v1.0.62"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYsE",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-manifests-v0.19.15",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-manifests-v0.19.15",
+          "publishedAt": "2026-12-12T14:57:48Z",
+          "name": "binstalk-manifests-v0.19.15"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYqd",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-v0.33.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-v0.33.0",
+          "publishedAt": "2026-12-12T14:57:41Z",
+          "name": "binstalk-v0.33.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYcM",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "detect-targets-v0.1.100",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/detect-targets-v0.1.100",
+          "publishedAt": "2026-12-12T14:56:28Z",
+          "name": "detect-targets-v0.1.100"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYaN",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-registry-v0.15.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-registry-v0.15.0",
+          "publishedAt": "2026-12-12T14:56:18Z",
+          "name": "binstalk-registry-v0.15.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYX7",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-fetchers-v0.12.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-fetchers-v0.12.0",
+          "publishedAt": "2026-12-12T14:56:07Z",
+          "name": "binstalk-fetchers-v0.12.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYSM",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-git-repo-api-v0.6.1",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-git-repo-api-v0.6.1",
+          "publishedAt": "2026-12-12T14:55:37Z",
+          "name": "binstalk-git-repo-api-v0.6.1"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYQP",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-downloader-v0.16.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-downloader-v0.16.0",
+          "publishedAt": "2026-12-12T14:55:27Z",
+          "name": "binstalk-downloader-v0.16.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYGc",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-bins-v0.10.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-bins-v0.10.0",
+          "publishedAt": "2026-12-12T14:54:36Z",
+          "name": "binstalk-bins-v0.10.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYDu",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-types-v0.13.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-types-v0.13.0",
+          "publishedAt": "2026-12-12T14:54:24Z",
+          "name": "binstalk-types-v0.13.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4clYBF",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "atomic-file-install-v1.0.17",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/atomic-file-install-v1.0.17",
+          "publishedAt": "2026-12-12T14:54:10Z",
+          "name": "atomic-file-install-v1.0.17"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4clKVD",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.888.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.888.0",
+          "publishedAt": "2026-12-12T13:44:07Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4ck74j",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.887.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.887.0",
+          "publishedAt": "2026-12-12T12:20:09Z"
+        },
+        {
+          "id": "RE_kwDOFA4JCs4ck7gl",
+          "owner": "tadashi-aikawa",
+          "repo": "obsidian-various-complements-plugin",
+          "tag": "12.0.0",
+          "url": "https://github.com/tadashi-aikawa/obsidian-various-complements-plugin/releases/tag/12.0.0",
+          "publishedAt": "2026-12-12T12:11:31Z",
+          "name": "12.0.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4ck1-Y",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.7",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.7",
+          "publishedAt": "2026-12-12T11:45:03Z",
+          "name": "v2026.12.7: GitHub Enterprise skill sources and Node.js release-age fixes"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4ckxcA",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.886.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.886.0",
+          "publishedAt": "2026-12-12T11:15:30Z"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4ckyXz",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.235",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.235",
+          "publishedAt": "2026-12-12T11:15:04Z",
+          "name": "v8.4.235 - ultralytics 8.4.235 Better tracking when `classes` is set: the Ultralytics Tracker keeps every class as crowd evidence (#27691)"
+        },
+        {
+          "id": "RE_kwDOKbIFZc4cksRw",
+          "owner": "astral-sh",
+          "repo": "uv",
+          "tag": "0.13.15",
+          "url": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
+          "publishedAt": "2026-12-12T10:36:16Z",
+          "name": "0.13.15"
+        },
+        {
+          "id": "RE_kwDONOlzK84ckgsz",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.3",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.3",
+          "publishedAt": "2026-12-12T09:20:36Z",
+          "name": "0.8.3"
+        },
+        {
+          "id": "RE_kwDOEd6VoM4ckVPF",
+          "owner": "traPtitech",
+          "repo": "NeoShowcase",
+          "tag": "v1.11.1",
+          "url": "https://github.com/traPtitech/NeoShowcase/releases/tag/v1.11.1",
+          "publishedAt": "2026-12-12T08:22:45Z",
+          "name": "v1.11.1"
+        },
+        {
+          "id": "RE_kwDOJCIvuc4ckITx",
+          "owner": "skiptools",
+          "repo": "skip",
+          "tag": "1.9.26",
+          "url": "https://github.com/skiptools/skip/releases/tag/1.9.26",
+          "publishedAt": "2026-12-12T06:49:12Z",
+          "name": "1.9.26"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4ckE0F",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.10",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.10",
+          "publishedAt": "2026-12-12T06:22:06Z",
+          "name": "pixel v0.4.10"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4ckCY4",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.9",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.9",
+          "publishedAt": "2026-12-12T06:04:09Z",
+          "name": "pixel v0.4.9"
+        },
+        {
           "id": "RE_kwDOQvjuaM4cj4rH",
           "owner": "ubugeeei-prod",
           "repo": "vize",
@@ -1934,13 +2343,13 @@
         "releaseHistoryCursor": null
       },
       "openclaw/acpx": {
-        "lastReleaseId": "RE_kwDORSib_s4ceSpk",
-        "lastPublishedAt": "2026-12-11T05:07:38Z",
+        "lastReleaseId": "RE_kwDORSib_s4cmBab",
+        "lastPublishedAt": "2026-12-12T18:35:57Z",
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
-        "lastReleaseId": "RE_kwDORWiFDM4cicUU",
-        "lastPublishedAt": "2026-12-11T20:19:33Z",
+        "lastReleaseId": "RE_kwDORWiFDM4cmjRz",
+        "lastPublishedAt": "2026-12-12T21:53:57Z",
         "releaseHistoryCursor": null
       },
       "Wansmer/symbol-usage.nvim": {},
@@ -2105,8 +2514,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4cj4rH",
-        "lastPublishedAt": "2026-12-12T04:56:15Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cmBL6",
+        "lastPublishedAt": "2026-12-12T18:41:21Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2151,8 +2560,8 @@
         "releaseHistoryCursor": null
       },
       "Fission-AI/OpenSpec": {
-        "lastReleaseId": "RE_kwDOPYoUTM4cjCZE",
-        "lastPublishedAt": "2026-12-11T22:49:27Z",
+        "lastReleaseId": "RE_kwDOPYoUTM4cmbLy",
+        "lastPublishedAt": "2026-12-12T21:02:50Z",
         "releaseHistoryCursor": null
       },
       "alberti42/zsh-appearance-control": {
@@ -2828,8 +3237,8 @@
       "sheepla/renedit": {},
       "mazrean/deno-mcp-server": {},
       "ndc-stone/stone_engine": {
-        "lastReleaseId": "RE_kwDONOlzK84cS_1A",
-        "lastPublishedAt": "2026-12-09T05:53:03Z",
+        "lastReleaseId": "RE_kwDONOlzK84cmUYL",
+        "lastPublishedAt": "2026-12-12T20:21:52Z",
         "releaseHistoryCursor": null
       },
       "microsoft/typescript-go": {
@@ -2864,8 +3273,8 @@
       },
       "ykwe/MNoto-Sans-alpha": {},
       "cargo-bins/cargo-binstall": {
-        "lastReleaseId": "RE_kwDOEyYzbs4bgeYV",
-        "lastPublishedAt": "2026-11-28T11:08:44Z",
+        "lastReleaseId": "RE_kwDOEyYzbs4cloHH",
+        "lastPublishedAt": "2026-12-12T16:20:34Z",
         "releaseHistoryCursor": null
       },
       "jesseduffield/lazydocker": {
@@ -2976,8 +3385,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4cUWjQ",
-        "lastPublishedAt": "2026-12-09T11:49:48Z",
+        "lastReleaseId": "RE_kwDOIvux3s4ck1-Y",
+        "lastPublishedAt": "2026-12-12T11:45:03Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3047,8 +3456,8 @@
         "lastPublishedAt": "2025-07-16T19:04:34Z"
       },
       "dprint/dprint": {
-        "lastReleaseId": "RE_kwDOC3PEAc4cQwXg",
-        "lastPublishedAt": "2026-12-08T18:25:04Z",
+        "lastReleaseId": "RE_kwDOC3PEAc4cmtD1",
+        "lastPublishedAt": "2026-12-12T23:04:47Z",
         "releaseHistoryCursor": null
       },
       "eythaann/Seelen-UI": {
@@ -3237,8 +3646,8 @@
       "cp-20/dotfiles": {},
       "pikachu0310/metamorphic-mastery-server": {},
       "skiptools/skip": {
-        "lastReleaseId": "RE_kwDOJCIvuc4cSEKW",
-        "lastPublishedAt": "2026-12-09T00:07:39Z",
+        "lastReleaseId": "RE_kwDOJCIvuc4ckITx",
+        "lastPublishedAt": "2026-12-12T06:49:12Z",
         "releaseHistoryCursor": null
       },
       "H4kor/fedi-games": {},
@@ -3310,8 +3719,8 @@
         "lastPublishedAt": "2026-03-22T10:54:09Z"
       },
       "astral-sh/uv": {
-        "lastReleaseId": "RE_kwDOKbIFZc4cbHqo",
-        "lastPublishedAt": "2026-12-10T15:16:26Z",
+        "lastReleaseId": "RE_kwDOKbIFZc4cksRw",
+        "lastPublishedAt": "2026-12-12T10:36:16Z",
         "releaseHistoryCursor": null
       },
       "snarfed/bridgy-fed": {},
@@ -3383,8 +3792,8 @@
         "releaseHistoryCursor": null
       },
       "tadashi-aikawa/obsidian-various-complements-plugin": {
-        "lastReleaseId": "RE_kwDOFA4JCs4Weqpl",
-        "lastPublishedAt": "2026-08-26T12:53:29Z",
+        "lastReleaseId": "RE_kwDOFA4JCs4ck7gl",
+        "lastPublishedAt": "2026-12-12T12:11:31Z",
         "releaseHistoryCursor": null
       },
       "eza-community/eza": {
@@ -3419,8 +3828,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4cgZag",
-        "lastPublishedAt": "2026-12-11T13:42:16Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4cmjru",
+        "lastPublishedAt": "2026-12-12T21:56:32Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -3659,8 +4068,8 @@
       },
       "SSlime-s/qtheme-v2": {},
       "traPtitech/NeoShowcase": {
-        "lastReleaseId": "RE_kwDOEd6VoM4cNOqM",
-        "lastPublishedAt": "2026-12-08T04:18:42Z",
+        "lastReleaseId": "RE_kwDOEd6VoM4ckVPF",
+        "lastPublishedAt": "2026-12-12T08:22:45Z",
         "releaseHistoryCursor": null
       },
       "toshusai/one": {},
@@ -4144,8 +4553,8 @@
       "dersvenhesse/awesome-scriptable": {},
       "SSlime-s/afk-animation": {},
       "o2sh/onefetch": {
-        "lastReleaseId": "RE_kwDOCN71Oc4bDrTk",
-        "lastPublishedAt": "2026-11-21T20:03:27Z",
+        "lastReleaseId": "RE_kwDOCN71Oc4cmRVz",
+        "lastPublishedAt": "2026-12-12T20:04:02Z",
         "releaseHistoryCursor": null
       },
       "tesso57/WinterHack2020": {},
@@ -4321,7 +4730,12 @@
         "releaseHistoryCursor": null
       },
       "aidnetic/deadcode": {},
-      "vladikk/modularity": {}
+      "vladikk/modularity": {},
+      "zenbu-labs/terminal-browser": {
+        "lastPublishedAt": "2026-12-12T23:35:17Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4cmypY",
+        "releaseHistoryCursor": null
+      }
     }
   }
 }
