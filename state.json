@@ -2236,6 +2236,181 @@
       ],
       "2026-12-14": [
         {
+          "id": "RE_kwDOQvjuaM4cvkAP",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.910.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.910.0",
+          "publishedAt": "2026-12-14T20:16:04Z"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4cvlnB",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.24",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.24",
+          "publishedAt": "2026-12-14T20:14:42Z",
+          "name": "pixel v0.4.24"
+        },
+        {
+          "id": "RE_kwDORSib_s4cvYPQ",
+          "owner": "openclaw",
+          "repo": "acpx",
+          "tag": "v0.26.0",
+          "url": "https://github.com/openclaw/acpx/releases/tag/v0.26.0",
+          "publishedAt": "2026-12-14T19:28:22Z",
+          "name": "v0.26.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cu7cB",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.909.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.909.0",
+          "publishedAt": "2026-12-14T18:00:00Z"
+        },
+        {
+          "id": "RE_kwDOQ5Wxys4cu0LY",
+          "owner": "microsoft",
+          "repo": "copilot-sdk",
+          "tag": "v2.0.13",
+          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.13",
+          "publishedAt": "2026-12-14T17:29:50Z",
+          "name": "v2.0.13"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cuddA",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.908.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.908.0",
+          "publishedAt": "2026-12-14T16:29:43Z"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4cuddy",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.239",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.239",
+          "publishedAt": "2026-12-14T16:22:25Z",
+          "name": "v8.4.239 - ultralytics 8.4.239 Quieter exports and fewer dependency reinstalls across export formats (#27734)"
+        },
+        {
+          "id": "RE_kwDOBLNzts4cuSh9",
+          "owner": "heroiclabs",
+          "repo": "nakama",
+          "tag": "v3.43.0",
+          "url": "https://github.com/heroiclabs/nakama/releases/tag/v3.43.0",
+          "publishedAt": "2026-12-14T15:50:35Z",
+          "name": "v3.43.0"
+        },
+        {
+          "id": "RE_kwDOPyZEpc4ctESY",
+          "owner": "microsoft",
+          "repo": "apm",
+          "tag": "v0.40.3",
+          "url": "https://github.com/microsoft/apm/releases/tag/v0.40.3",
+          "publishedAt": "2026-12-14T12:02:19Z",
+          "name": "v0.40.3"
+        },
+        {
+          "id": "RE_kwDOIvux3s4cs6xe",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.8",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.8",
+          "publishedAt": "2026-12-14T11:49:23Z",
+          "name": "v2026.12.8: Skills for whole repositories and git:: sources, apt/dnf/pacman prune, and smarter monorepo task selection"
+        },
+        {
+          "id": "RE_kwDOA8qxFM4cs_y4",
+          "owner": "zalando",
+          "repo": "go-keyring",
+          "tag": "v0.2.9",
+          "url": "https://github.com/zalando/go-keyring/releases/tag/v0.2.9",
+          "publishedAt": "2026-12-14T11:46:47Z",
+          "name": "v0.2.9"
+        },
+        {
+          "id": "RE_kwDOGNEXps4cs7u6",
+          "owner": "vrtmrz",
+          "repo": "obsidian-livesync",
+          "tag": "1.0.56",
+          "url": "https://github.com/vrtmrz/obsidian-livesync/releases/tag/1.0.56",
+          "publishedAt": "2026-12-14T11:34:24Z",
+          "name": "1.0.56"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4cs4xy",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.16.0",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.0",
+          "publishedAt": "2026-12-14T11:22:38Z",
+          "name": "4.16.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4cs1rP",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.907.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.907.0",
+          "publishedAt": "2026-12-14T11:18:54Z"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4cst4o",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.238",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.238",
+          "publishedAt": "2026-12-14T10:47:53Z",
+          "name": "v8.4.238 - ultralytics 8.4.238 Faster `yolo predict` startup, saved videos and live streams (#27720)"
+        },
+        {
+          "id": "RE_kwDOJE7Z-84csV7k",
+          "owner": "Zxilly",
+          "repo": "go-size-analyzer",
+          "tag": "v1.15.0",
+          "url": "https://github.com/Zxilly/go-size-analyzer/releases/tag/v1.15.0",
+          "publishedAt": "2026-12-14T09:35:41Z",
+          "name": "v1.15.0"
+        },
+        {
+          "id": "RE_kwDOOC1fY84csN4q",
+          "owner": "lynx-family",
+          "repo": "lynx",
+          "tag": "4.3.0",
+          "url": "https://github.com/lynx-family/lynx/releases/tag/4.3.0",
+          "publishedAt": "2026-12-14T09:11:21Z",
+          "name": "4.3.0"
+        },
+        {
+          "id": "RE_kwDODVAw7c4cr_wp",
+          "owner": "traPtitech",
+          "repo": "traQ_S-UI",
+          "tag": "v3.35.2",
+          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.35.2",
+          "publishedAt": "2026-12-14T08:18:19Z",
+          "name": "v3.35.2"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4crZHG",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.906.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.906.0",
+          "publishedAt": "2026-12-14T05:16:53Z"
+        },
+        {
+          "id": "RE_kwDODVAw7c4crJGr",
+          "owner": "traPtitech",
+          "repo": "traQ_S-UI",
+          "tag": "v3.35.1",
+          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.35.1",
+          "publishedAt": "2026-12-14T03:34:36Z",
+          "name": "v3.35.1"
+        },
+        {
           "id": "RE_kwDOQvjuaM4crAjC",
           "owner": "ubugeeei-prod",
           "repo": "vize",
@@ -2337,8 +2512,8 @@
         "releaseHistoryCursor": null
       },
       "openclaw/acpx": {
-        "lastReleaseId": "RE_kwDORSib_s4cmBab",
-        "lastPublishedAt": "2026-12-12T18:35:57Z",
+        "lastReleaseId": "RE_kwDORSib_s4cvYPQ",
+        "lastPublishedAt": "2026-12-14T19:28:22Z",
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
@@ -2449,8 +2624,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/apm": {
-        "lastReleaseId": "RE_kwDOPyZEpc4cpaQh",
-        "lastPublishedAt": "2026-12-13T16:59:31Z",
+        "lastReleaseId": "RE_kwDOPyZEpc4ctESY",
+        "lastPublishedAt": "2026-12-14T12:02:19Z",
         "releaseHistoryCursor": null
       },
       "leochiu-a/slidev-workspace": {
@@ -2508,8 +2683,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4crAjC",
-        "lastPublishedAt": "2026-12-14T02:51:44Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4cvkAP",
+        "lastPublishedAt": "2026-12-14T20:16:04Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2694,8 +2869,9 @@
         "lastPublishedAt": "2026-03-01T09:06:11Z"
       },
       "zalando/go-keyring": {
-        "lastReleaseId": "RE_kwDOA8qxFM4R5Eep",
-        "lastPublishedAt": "2026-03-23T12:08:03Z"
+        "lastReleaseId": "RE_kwDOA8qxFM4cs_y4",
+        "lastPublishedAt": "2026-12-14T11:46:47Z",
+        "releaseHistoryCursor": null
       },
       "justinas/alice": {},
       "RUNFUNRUN/ime-toggle": {},
@@ -2794,8 +2970,8 @@
         "releaseHistoryCursor": null
       },
       "traPtitech/traQ_S-UI": {
-        "lastReleaseId": "RE_kwDODVAw7c4cpQ3H",
-        "lastPublishedAt": "2026-12-13T16:12:48Z",
+        "lastReleaseId": "RE_kwDODVAw7c4cr_wp",
+        "lastPublishedAt": "2026-12-14T08:18:19Z",
         "releaseHistoryCursor": null
       },
       "yadm-dev/yadm": {},
@@ -3098,8 +3274,8 @@
         "lastPublishedAt": "2025-02-08T21:08:39Z"
       },
       "heroiclabs/nakama": {
-        "lastReleaseId": "RE_kwDOBLNzts4ZzEgy",
-        "lastPublishedAt": "2026-11-03T14:40:04Z",
+        "lastReleaseId": "RE_kwDOBLNzts4cuSh9",
+        "lastPublishedAt": "2026-12-14T15:50:35Z",
         "releaseHistoryCursor": null
       },
       "Spotifyd/spotifyd": {
@@ -3261,8 +3437,8 @@
       },
       "swiftlang/swift-evolution": {},
       "lynx-family/lynx": {
-        "lastReleaseId": "RE_kwDOOC1fY84afukZ",
-        "lastPublishedAt": "2026-11-13T17:30:26Z",
+        "lastReleaseId": "RE_kwDOOC1fY84csN4q",
+        "lastPublishedAt": "2026-12-14T09:11:21Z",
         "releaseHistoryCursor": null
       },
       "ykwe/MNoto-Sans-alpha": {},
@@ -3379,8 +3555,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4ck1-Y",
-        "lastPublishedAt": "2026-12-12T11:45:03Z",
+        "lastReleaseId": "RE_kwDOIvux3s4cs6xe",
+        "lastPublishedAt": "2026-12-14T11:49:23Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3557,8 +3733,8 @@
       },
       "Ye-D/PPML-Resource": {},
       "Zxilly/go-size-analyzer": {
-        "lastReleaseId": "RE_kwDOJE7Z-84Xs3Cb",
-        "lastPublishedAt": "2026-09-27T12:11:57Z",
+        "lastReleaseId": "RE_kwDOJE7Z-84csV7k",
+        "lastPublishedAt": "2026-12-14T09:35:41Z",
         "releaseHistoryCursor": null
       },
       "compose-spec/compose-spec": {},
@@ -3812,8 +3988,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4cqJwY",
-        "lastPublishedAt": "2026-12-13T21:11:56Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4cs4xy",
+        "lastPublishedAt": "2026-12-14T11:22:38Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -3822,8 +3998,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4cqYF4",
-        "lastPublishedAt": "2026-12-13T22:29:54Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4cuddy",
+        "lastPublishedAt": "2026-12-14T16:22:25Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -3953,8 +4129,8 @@
         "lastPublishedAt": "2024-03-07T07:09:53Z"
       },
       "vrtmrz/obsidian-livesync": {
-        "lastReleaseId": "RE_kwDOGNEXps4cqzCs",
-        "lastPublishedAt": "2026-12-14T01:23:25Z",
+        "lastReleaseId": "RE_kwDOGNEXps4cs7u6",
+        "lastPublishedAt": "2026-12-14T11:34:24Z",
         "releaseHistoryCursor": null
       },
       "gtjamesa/obsidian-livesync": {},
@@ -4719,15 +4895,15 @@
         "releaseHistoryCursor": null
       },
       "microsoft/copilot-sdk": {
-        "lastReleaseId": "RE_kwDOQ5Wxys4ch0eL",
-        "lastPublishedAt": "2026-12-11T17:58:09Z",
+        "lastReleaseId": "RE_kwDOQ5Wxys4cu0LY",
+        "lastPublishedAt": "2026-12-14T17:29:50Z",
         "releaseHistoryCursor": null
       },
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4cqT4t",
-        "lastPublishedAt": "2026-12-13T22:03:55Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4cvlnB",
+        "lastPublishedAt": "2026-12-14T20:14:42Z",
         "releaseHistoryCursor": null
       }
     }
