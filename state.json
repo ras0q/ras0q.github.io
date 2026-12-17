@@ -2770,6 +2770,78 @@
       ],
       "2026-12-17": [
         {
+          "id": "RE_kwDOH-jzvc4dBNwu",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.245",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.245",
+          "publishedAt": "2026-12-17T18:43:55Z",
+          "name": "v8.4.245 - ultralytics 8.4.245 Unify GFLOPs profiling and skip quiet model summaries (#27824)"
+        },
+        {
+          "id": "RE_kwDONQkKUc4dA6v2",
+          "owner": "xtool-org",
+          "repo": "xtool",
+          "tag": "1.25.0",
+          "url": "https://github.com/xtool-org/xtool/releases/tag/1.25.0",
+          "publishedAt": "2026-12-17T18:35:10Z",
+          "name": "v1.25.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4dA9ZQ",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.32",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.32",
+          "publishedAt": "2026-12-17T17:50:19Z",
+          "name": "pixel v0.4.32"
+        },
+        {
+          "id": "RE_kwDOJcq7QM4dA7eE",
+          "owner": "modular",
+          "repo": "modular",
+          "tag": "max/v26.8.0",
+          "url": "https://github.com/modular/modular/releases/tag/max/v26.8.0",
+          "publishedAt": "2026-12-17T17:44:06Z",
+          "name": "MAX 26.8 / Mojo 1.3.0"
+        },
+        {
+          "id": "RE_kwDOHy0Bzc4dAv8n",
+          "owner": "astral-sh",
+          "repo": "ruff",
+          "tag": "0.17.8",
+          "url": "https://github.com/astral-sh/ruff/releases/tag/0.17.8",
+          "publishedAt": "2026-12-17T17:08:56Z",
+          "name": "0.17.8"
+        },
+        {
+          "id": "RE_kwDOOt6mSM4dAquj",
+          "owner": "charmbracelet",
+          "repo": "crush",
+          "tag": "v1.1.0",
+          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.1.0",
+          "publishedAt": "2026-12-17T16:55:50Z",
+          "name": "v1.1.0"
+        },
+        {
+          "id": "RE_kwDOMKikt84c5GqJ",
+          "owner": "apple",
+          "repo": "swift-homomorphic-encryption",
+          "tag": "1.2.0",
+          "url": "https://github.com/apple/swift-homomorphic-encryption/releases/tag/1.2.0",
+          "publishedAt": "2026-12-17T15:04:15Z",
+          "name": "Swift Homomorphic Encryption 1.2.0"
+        },
+        {
+          "id": "RE_kwDOJFqMhs4c__HD",
+          "owner": "mattn",
+          "repo": "bsky",
+          "tag": "v0.0.83",
+          "url": "https://github.com/mattn/bsky/releases/tag/v0.0.83",
+          "publishedAt": "2026-12-17T14:50:15Z",
+          "name": "bsky v0.0.83"
+        },
+        {
           "id": "RE_kwDOFoksYM4c_8ck",
           "owner": "nvim-mini",
           "repo": "mini.nvim",
@@ -3007,8 +3079,8 @@
       "ikura-hamu/ooo": {},
       "n-ari/decomd": {},
       "mattn/bsky": {
-        "lastReleaseId": "RE_kwDOJFqMhs4WPTkj",
-        "lastPublishedAt": "2026-08-19T14:18:08Z",
+        "lastReleaseId": "RE_kwDOJFqMhs4c__HD",
+        "lastPublishedAt": "2026-12-17T14:50:15Z",
         "releaseHistoryCursor": null
       },
       "abap34/ss": {
@@ -3260,8 +3332,8 @@
       "nostr-protocol/nips": {},
       "t3tra-dev/MoZuku": {},
       "charmbracelet/crush": {
-        "lastReleaseId": "RE_kwDOOt6mSM4cbRhd",
-        "lastPublishedAt": "2026-12-10T15:43:42Z",
+        "lastReleaseId": "RE_kwDOOt6mSM4dAquj",
+        "lastPublishedAt": "2026-12-17T16:55:50Z",
         "releaseHistoryCursor": null
       },
       "mrjones2014/smart-splits.nvim": {
@@ -3361,8 +3433,8 @@
         "releaseHistoryCursor": null
       },
       "apple/swift-homomorphic-encryption": {
-        "lastReleaseId": "RE_kwDOMKikt84b_j79",
-        "lastPublishedAt": "2026-12-04T23:42:21Z",
+        "lastReleaseId": "RE_kwDOMKikt84c5GqJ",
+        "lastPublishedAt": "2026-12-17T15:04:15Z",
         "releaseHistoryCursor": null
       },
       "k1LoW/gostyle": {
@@ -3646,8 +3718,8 @@
         "releaseHistoryCursor": null
       },
       "xtool-org/xtool": {
-        "lastReleaseId": "RE_kwDONQkKUc4ZQdsS",
-        "lastPublishedAt": "2026-10-26T00:18:19Z",
+        "lastReleaseId": "RE_kwDONQkKUc4dA6v2",
+        "lastPublishedAt": "2026-12-17T18:35:10Z",
         "releaseHistoryCursor": null
       },
       "foliojs/pdfkit": {
@@ -4357,8 +4429,8 @@
       },
       "youta-t/its": {},
       "modular/modular": {
-        "lastReleaseId": "RE_kwDOJcq7QM4ZGMOg",
-        "lastPublishedAt": "2026-10-22T18:21:28Z",
+        "lastReleaseId": "RE_kwDOJcq7QM4dA7eE",
+        "lastPublishedAt": "2026-12-17T17:44:06Z",
         "releaseHistoryCursor": null
       },
       "bluesky-social/indigo": {},
@@ -4431,8 +4503,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4c8Fqa",
-        "lastPublishedAt": "2026-12-16T21:55:32Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dBNwu",
+        "lastPublishedAt": "2026-12-17T18:43:55Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4488,8 +4560,8 @@
       "hustvl/4DGaussians": {},
       "Kazuhito00/MoveNet-Python-Example": {},
       "astral-sh/ruff": {
-        "lastReleaseId": "RE_kwDOHy0Bzc4cbfM0",
-        "lastPublishedAt": "2026-12-10T16:25:04Z",
+        "lastReleaseId": "RE_kwDOHy0Bzc4dAv8n",
+        "lastPublishedAt": "2026-12-17T17:08:56Z",
         "releaseHistoryCursor": null
       },
       "astral-sh/rye": {
@@ -5336,8 +5408,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4c7MKX",
-        "lastPublishedAt": "2026-12-16T18:37:04Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dA9ZQ",
+        "lastPublishedAt": "2026-12-17T17:50:19Z",
         "releaseHistoryCursor": null
       }
     }
