@@ -2770,6 +2770,94 @@
       ],
       "2026-12-17": [
         {
+          "id": "RE_kwDOFoksYM4c_8ck",
+          "owner": "nvim-mini",
+          "repo": "mini.nvim",
+          "tag": "v0.19.0",
+          "url": "https://github.com/nvim-mini/mini.nvim/releases/tag/v0.19.0",
+          "publishedAt": "2026-12-17T14:43:03Z",
+          "name": "Version 0.19.0"
+        },
+        {
+          "id": "RE_kwDON8rJ9M4c_5PJ",
+          "owner": "ravitemer",
+          "repo": "mcp-hub",
+          "tag": "v5.1.0",
+          "url": "https://github.com/ravitemer/mcp-hub/releases/tag/v5.1.0",
+          "publishedAt": "2026-12-17T14:34:17Z",
+          "name": "v5.1.0"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4c-pMN",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.16.4",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.4",
+          "publishedAt": "2026-12-17T10:22:22Z",
+          "name": "4.16.4"
+        },
+        {
+          "id": "RE_kwDOGkmMps4c-fSD",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.0.2",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.0.2",
+          "publishedAt": "2026-12-17T09:49:54Z",
+          "name": "4.0.2"
+        },
+        {
+          "id": "RE_kwDOGkmMps4c-DPn",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.0.1",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.0.1",
+          "publishedAt": "2026-12-17T08:12:57Z",
+          "name": "4.0.1"
+        },
+        {
+          "id": "RE_kwDOGkmMps4c914g",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.0.0",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.0.0",
+          "publishedAt": "2026-12-17T07:17:16Z",
+          "name": "4.0.0"
+        },
+        {
+          "id": "RE_kwDOF9Sih84c9sF0",
+          "owner": "aquaproj",
+          "repo": "aqua",
+          "tag": "v2.66.2",
+          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.2",
+          "publishedAt": "2026-12-17T06:34:15Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4c9jxi",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.916.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.916.0",
+          "publishedAt": "2026-12-17T05:58:45Z"
+        },
+        {
+          "id": "RE_kwDOO2B60c4c9kV4",
+          "owner": "anareaty",
+          "repo": "pretty-properties",
+          "tag": "2.3.8",
+          "url": "https://github.com/anareaty/pretty-properties/releases/tag/2.3.8",
+          "publishedAt": "2026-12-17T05:55:32Z",
+          "name": "2.3.8"
+        },
+        {
+          "id": "RE_kwDON8rJ9M4c9gtx",
+          "owner": "ravitemer",
+          "repo": "mcp-hub",
+          "tag": "v5.0.0",
+          "url": "https://github.com/ravitemer/mcp-hub/releases/tag/v5.0.0",
+          "publishedAt": "2026-12-17T05:35:38Z",
+          "name": "v5.0.0"
+        },
+        {
           "id": "RE_kwDOFYUYQs4c82kN",
           "owner": "slidevjs",
           "repo": "slidev",
@@ -3026,8 +3114,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4c438u",
-        "lastPublishedAt": "2026-12-16T11:19:02Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4c9jxi",
+        "lastPublishedAt": "2026-12-17T05:58:45Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3203,8 +3291,8 @@
       },
       "traP-jp/go-proposal-minutes-subscriber": {},
       "anareaty/pretty-properties": {
-        "lastReleaseId": "RE_kwDOO2B60c4c0-a2",
-        "lastPublishedAt": "2026-12-15T17:52:59Z",
+        "lastReleaseId": "RE_kwDOO2B60c4c9kV4",
+        "lastPublishedAt": "2026-12-17T05:55:32Z",
         "releaseHistoryCursor": null
       },
       "mehm8128/rehype-toc": {
@@ -3416,8 +3504,9 @@
         "releaseHistoryCursor": null
       },
       "ravitemer/mcp-hub": {
-        "lastReleaseId": "RE_kwDON8rJ9M4OaFEK",
-        "lastPublishedAt": "2025-08-22T05:48:39Z"
+        "lastReleaseId": "RE_kwDON8rJ9M4c_5PJ",
+        "lastPublishedAt": "2026-12-17T14:34:17Z",
+        "releaseHistoryCursor": null
       },
       "nvbn/thefuck": {
         "lastReleaseId": "RE_kwDOAgDp4M4DWs5A",
@@ -4332,8 +4421,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4c5JVF",
-        "lastPublishedAt": "2026-12-16T12:09:59Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4c-pMN",
+        "lastPublishedAt": "2026-12-17T10:22:22Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4359,16 +4448,17 @@
       },
       "reactive-futakotamagawa/isu-isu-h-13": {},
       "nvim-mini/mini.nvim": {
-        "lastReleaseId": "RE_kwDOFoksYM4Uan-H",
-        "lastPublishedAt": "2026-06-21T12:50:22Z"
+        "lastReleaseId": "RE_kwDOFoksYM4c_8ck",
+        "lastPublishedAt": "2026-12-17T14:43:03Z",
+        "releaseHistoryCursor": null
       },
       "nvim-telescope/telescope.nvim": {
         "lastReleaseId": "RE_kwDOEKzK9c4QTpht",
         "lastPublishedAt": "2025-12-31T12:07:55Z"
       },
       "aquaproj/aqua": {
-        "lastReleaseId": "RE_kwDOF9Sih84Z5237",
-        "lastPublishedAt": "2026-11-04T23:52:40Z",
+        "lastReleaseId": "RE_kwDOF9Sih84c9sF0",
+        "lastPublishedAt": "2026-12-17T06:34:15Z",
         "releaseHistoryCursor": null
       },
       "ikasam/yaml_cv": {},
@@ -4479,8 +4569,8 @@
       },
       "gtjamesa/obsidian-livesync": {},
       "Quorafind/Obsidian-Thino": {
-        "lastReleaseId": "RE_kwDOGkmMps4bjH77",
-        "lastPublishedAt": "2026-11-29T08:14:02Z",
+        "lastReleaseId": "RE_kwDOGkmMps4c-fSD",
+        "lastPublishedAt": "2026-12-17T09:49:54Z",
         "releaseHistoryCursor": null
       },
       "halostatue/fish-direnv": {},
