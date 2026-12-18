@@ -2,369 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "days": {
-      "2026-12-10": [
-        {
-          "id": "RE_kwDOJl1IZM4cdOg2",
-          "owner": "nikitabobko",
-          "repo": "AeroSpace",
-          "tag": "v0.22.1-Beta",
-          "url": "https://github.com/nikitabobko/AeroSpace/releases/tag/v0.22.1-Beta",
-          "publishedAt": "2026-12-10T22:47:18Z"
-        },
-        {
-          "id": "RE_kwDOPbFNk84cc6nc",
-          "owner": "earendil-works",
-          "repo": "pi",
-          "tag": "v1.9.1",
-          "url": "https://github.com/earendil-works/pi/releases/tag/v1.9.1",
-          "publishedAt": "2026-12-10T21:52:39Z",
-          "name": "v1.9.1"
-        },
-        {
-          "id": "RE_kwDOBdMHVM4cdB8k",
-          "owner": "yonaskolb",
-          "repo": "XcodeGen",
-          "tag": "2.49.1",
-          "url": "https://github.com/yonaskolb/XcodeGen/releases/tag/2.49.1",
-          "publishedAt": "2026-12-10T21:51:06Z",
-          "name": "2.49.1"
-        },
-        {
-          "id": "RE_kwDOQ63fjM4cc8_z",
-          "owner": "eugenioenko",
-          "repo": "ttt",
-          "tag": "v2.0.0",
-          "url": "https://github.com/eugenioenko/ttt/releases/tag/v2.0.0",
-          "publishedAt": "2026-12-10T21:31:56Z",
-          "name": "v2.0.0"
-        },
-        {
-          "id": "RE_kwDOO2B60c4cb7k_",
-          "owner": "anareaty",
-          "repo": "pretty-properties",
-          "tag": "2.3.6",
-          "url": "https://github.com/anareaty/pretty-properties/releases/tag/2.3.6",
-          "publishedAt": "2026-12-10T18:05:10Z",
-          "name": "2.3.6"
-        },
-        {
-          "id": "RE_kwDOJl1IZM4cbpgT",
-          "owner": "nikitabobko",
-          "repo": "AeroSpace",
-          "tag": "v0.22.0-Beta",
-          "url": "https://github.com/nikitabobko/AeroSpace/releases/tag/v0.22.0-Beta",
-          "publishedAt": "2026-12-10T16:58:53Z"
-        },
-        {
-          "id": "RE_kwDOHy0Bzc4cbfM0",
-          "owner": "astral-sh",
-          "repo": "ruff",
-          "tag": "0.17.7",
-          "url": "https://github.com/astral-sh/ruff/releases/tag/0.17.7",
-          "publishedAt": "2026-12-10T16:25:04Z",
-          "name": "0.17.7"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4cbR8h",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v0.40.1",
-          "url": "https://github.com/microsoft/apm/releases/tag/v0.40.1",
-          "publishedAt": "2026-12-10T15:44:42Z",
-          "name": "v0.40.1"
-        },
-        {
-          "id": "RE_kwDOOt6mSM4cbRhd",
-          "owner": "charmbracelet",
-          "repo": "crush",
-          "tag": "v1.0.0",
-          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-          "publishedAt": "2026-12-10T15:43:42Z",
-          "name": "v1.0.0"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4cbKF8",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.233",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.233",
-          "publishedAt": "2026-12-10T15:23:12Z",
-          "name": "v8.4.233 - Keep Ultralytics Platform training sync and ul:// loading working on httpx2 with ultralytics-platform 0.2.0 (#27669)"
-        },
-        {
-          "id": "RE_kwDOKbIFZc4cbHqo",
-          "owner": "astral-sh",
-          "repo": "uv",
-          "tag": "0.13.14",
-          "url": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
-          "publishedAt": "2026-12-10T15:16:26Z",
-          "name": "0.13.14"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEuE",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/webpack@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/webpack%402.7.0",
-          "publishedAt": "2026-12-10T15:08:11Z",
-          "name": "@pandacss/webpack@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEtE",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/vite@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/vite%402.7.0",
-          "publishedAt": "2026-12-10T15:08:08Z",
-          "name": "@pandacss/vite@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEsL",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/rollup@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/rollup%402.7.0",
-          "publishedAt": "2026-12-10T15:08:05Z",
-          "name": "@pandacss/rollup@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEq7",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/dev@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/dev%402.7.0",
-          "publishedAt": "2026-12-10T15:08:02Z",
-          "name": "@pandacss/dev@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEpw",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/bun@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/bun%402.7.0",
-          "publishedAt": "2026-12-10T15:07:59Z",
-          "name": "@pandacss/bun@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEoz",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/transformer@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/transformer%402.7.0",
-          "publishedAt": "2026-12-10T15:07:56Z",
-          "name": "@pandacss/transformer@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEnm",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/postcss@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/postcss%402.7.0",
-          "publishedAt": "2026-12-10T15:07:53Z",
-          "name": "@pandacss/postcss@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEme",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/mcp@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/mcp%402.7.0",
-          "publishedAt": "2026-12-10T15:07:50Z",
-          "name": "@pandacss/mcp@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbElS",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/eslint-plugin@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/eslint-plugin%402.7.0",
-          "publishedAt": "2026-12-10T15:07:47Z",
-          "name": "@pandacss/eslint-plugin@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEkG",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/cli@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/cli%402.7.0",
-          "publishedAt": "2026-12-10T15:07:44Z",
-          "name": "@pandacss/cli@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEi3",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/compiler@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/compiler%402.7.0",
-          "publishedAt": "2026-12-10T15:07:41Z",
-          "name": "@pandacss/compiler@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEhq",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/config@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/config%402.7.0",
-          "publishedAt": "2026-12-10T15:07:38Z",
-          "name": "@pandacss/config@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEgO",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/compiler-wasm@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/compiler-wasm%402.7.0",
-          "publishedAt": "2026-12-10T15:07:35Z",
-          "name": "@pandacss/compiler-wasm@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEfJ",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/preset-typography@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/preset-typography%402.7.0",
-          "publishedAt": "2026-12-10T15:07:32Z",
-          "name": "@pandacss/preset-typography@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEdy",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/preset-panda@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/preset-panda%402.7.0",
-          "publishedAt": "2026-12-10T15:07:29Z",
-          "name": "@pandacss/preset-panda@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEcp",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/preset-base@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/preset-base%402.7.0",
-          "publishedAt": "2026-12-10T15:07:26Z",
-          "name": "@pandacss/preset-base@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEbX",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/compiler-shared@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/compiler-shared%402.7.0",
-          "publishedAt": "2026-12-10T15:07:23Z",
-          "name": "@pandacss/compiler-shared@2.7.0"
-        },
-        {
-          "id": "RE_kwDOHuVHqM4cbEaH",
-          "owner": "chakra-ui",
-          "repo": "panda",
-          "tag": "@pandacss/types@2.7.0",
-          "url": "https://github.com/chakra-ui/panda/releases/tag/%40pandacss/types%402.7.0",
-          "publishedAt": "2026-12-10T15:07:20Z",
-          "name": "@pandacss/types@2.7.0"
-        },
-        {
-          "id": "RE_kwDOE4c3is4ca2LK",
-          "owner": "mantinedev",
-          "repo": "mantine",
-          "tag": "9.9.1",
-          "url": "https://github.com/mantinedev/mantine/releases/tag/9.9.1",
-          "publishedAt": "2026-12-10T14:30:19Z",
-          "name": "9.9.1"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4caRew",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.232",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.232",
-          "publishedAt": "2026-12-10T12:38:00Z",
-          "name": "v8.4.232 - ultralytics 8.4.232 Wait for Retry-After when a dataset image download is rate limited (#27664)"
-        },
-        {
-          "id": "RE_kwDORWiFDM4cZ9hi",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.12",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12",
-          "publishedAt": "2026-12-10T11:28:12Z",
-          "name": "v2.2.12"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cZk91",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.878.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.878.0",
-          "publishedAt": "2026-12-10T10:07:31Z"
-        },
-        {
-          "id": "RE_kwDOCh0R8c4cZc6r",
-          "owner": "vlang",
-          "repo": "v",
-          "tag": "weekly.2026.50",
-          "url": "https://github.com/vlang/v/releases/tag/weekly.2026.50",
-          "publishedAt": "2026-12-10T09:32:12Z",
-          "name": "weekly.2026.50"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cZOKf",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.877.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.877.0",
-          "publishedAt": "2026-12-10T08:43:30Z"
-        },
-        {
-          "id": "RE_kwDOPn2YWs4cZEdi",
-          "owner": "docker",
-          "repo": "docker-agent",
-          "tag": "v1.171.0",
-          "url": "https://github.com/docker/docker-agent/releases/tag/v1.171.0",
-          "publishedAt": "2026-12-10T07:58:03Z",
-          "name": "v1.171.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cYtiM",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.876.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.876.0",
-          "publishedAt": "2026-12-10T06:10:51Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cYLIS",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.875.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.875.0",
-          "publishedAt": "2026-12-10T02:49:42Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cX7ld",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.874.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.874.0",
-          "publishedAt": "2026-12-10T01:15:30Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cXwDN",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.873.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.873.0",
-          "publishedAt": "2026-12-10T00:12:55Z"
-        }
-      ],
       "2026-12-11": [
         {
           "id": "RE_kwDOQvjuaM4cjOyR",
@@ -2770,6 +2416,42 @@
       ],
       "2026-12-17": [
         {
+          "id": "RE_kwDOKbIFZc4dCT7R",
+          "owner": "astral-sh",
+          "repo": "uv",
+          "tag": "0.14.0",
+          "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
+          "publishedAt": "2026-12-17T22:59:47Z",
+          "name": "0.14.0"
+        },
+        {
+          "id": "RE_kwDOBk0IP84dCLKR",
+          "owner": "bufbuild",
+          "repo": "protoc-gen-validate",
+          "tag": "v1.3.4",
+          "url": "https://github.com/bufbuild/protoc-gen-validate/releases/tag/v1.3.4",
+          "publishedAt": "2026-12-17T22:25:44Z",
+          "name": "v1.3.4"
+        },
+        {
+          "id": "RE_kwDOObWEYM4dByYL",
+          "owner": "google-gemini",
+          "repo": "gemini-cli",
+          "tag": "v0.74.1",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+          "publishedAt": "2026-12-17T20:49:21Z",
+          "name": "Release v0.74.1"
+        },
+        {
+          "id": "RE_kwDOIvux3s4dBsHw",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.11",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.11",
+          "publishedAt": "2026-12-17T20:35:51Z",
+          "name": "v2026.12.11: mise status, experimental project dependency upgrades, and install verification against mise.lock"
+        },
+        {
           "id": "RE_kwDOH-jzvc4dBNwu",
           "owner": "ultralytics",
           "repo": "ultralytics",
@@ -2946,6 +2628,17 @@
           "url": "https://github.com/skiptools/skip/releases/tag/1.9.27",
           "publishedAt": "2026-12-17T01:15:56Z",
           "name": "1.9.27"
+        }
+      ],
+      "2026-12-18": [
+        {
+          "id": "RE_kwDOElf8_c4dCggx",
+          "owner": "Vinzent03",
+          "repo": "obsidian-git",
+          "tag": "2.45.0",
+          "url": "https://github.com/Vinzent03/obsidian-git/releases/tag/2.45.0",
+          "publishedAt": "2026-12-18T00:01:09Z",
+          "name": "2.45.0"
         }
       ]
     }
@@ -3649,8 +3342,8 @@
         "releaseHistoryCursor": null
       },
       "google-gemini/gemini-cli": {
-        "lastReleaseId": "RE_kwDOObWEYM4c17Fm",
-        "lastPublishedAt": "2026-12-15T21:16:30Z",
+        "lastReleaseId": "RE_kwDOObWEYM4dByYL",
+        "lastPublishedAt": "2026-12-17T20:49:21Z",
         "releaseHistoryCursor": null
       },
       "denoland/deno-esbuild-plugin": {
@@ -4060,8 +3753,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4c5JJY",
-        "lastPublishedAt": "2026-12-16T12:24:19Z",
+        "lastReleaseId": "RE_kwDOIvux3s4dBsHw",
+        "lastPublishedAt": "2026-12-17T20:35:51Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -4394,8 +4087,8 @@
         "lastPublishedAt": "2026-03-22T10:54:09Z"
       },
       "astral-sh/uv": {
-        "lastReleaseId": "RE_kwDOKbIFZc4c8BcK",
-        "lastPublishedAt": "2026-12-16T21:39:26Z",
+        "lastReleaseId": "RE_kwDOKbIFZc4dCT7R",
+        "lastPublishedAt": "2026-12-17T22:59:47Z",
         "releaseHistoryCursor": null
       },
       "snarfed/bridgy-fed": {},
@@ -4440,8 +4133,8 @@
         "releaseHistoryCursor": null
       },
       "Vinzent03/obsidian-git": {
-        "lastReleaseId": "RE_kwDOElf8_c4bJD-o",
-        "lastPublishedAt": "2026-11-23T11:58:00Z",
+        "lastReleaseId": "RE_kwDOElf8_c4dCggx",
+        "lastPublishedAt": "2026-12-18T00:01:09Z",
         "releaseHistoryCursor": null
       },
       "ish-app/ish": {
@@ -4703,8 +4396,9 @@
         "releaseHistoryCursor": null
       },
       "bufbuild/protoc-gen-validate": {
-        "lastReleaseId": "RE_kwDOBk0IP84RJvl-",
-        "lastPublishedAt": "2026-02-18T16:25:44Z"
+        "lastReleaseId": "RE_kwDOBk0IP84dCLKR",
+        "lastPublishedAt": "2026-12-17T22:25:44Z",
+        "releaseHistoryCursor": null
       },
       "NapoliN/py-master-application-generator": {},
       "di-sukharev/opencommit": {
