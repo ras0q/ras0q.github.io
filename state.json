@@ -2632,6 +2632,75 @@
       ],
       "2026-12-18": [
         {
+          "id": "RE_kwDOFOI1Cc4dEcwP",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.16.5",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.5",
+          "publishedAt": "2026-12-18T10:09:55Z",
+          "name": "4.16.5"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dENZR",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.919.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.919.0",
+          "publishedAt": "2026-12-18T09:22:38Z"
+        },
+        {
+          "id": "RE_kwDONQkKUc4dBa9s",
+          "owner": "xtool-org",
+          "repo": "xtool",
+          "tag": "1.25.1",
+          "url": "https://github.com/xtool-org/xtool/releases/tag/1.25.1",
+          "publishedAt": "2026-12-18T09:14:22Z",
+          "name": "v1.25.1"
+        },
+        {
+          "id": "RE_kwDOBlwsqc4dD_ur",
+          "owner": "air-verse",
+          "repo": "air",
+          "tag": "v1.68.0",
+          "url": "https://github.com/air-verse/air/releases/tag/v1.68.0",
+          "publishedAt": "2026-12-18T08:24:53Z",
+          "name": "v1.68.0"
+        },
+        {
+          "id": "RE_kwDOGkmMps4dDvyg",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.1.0",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.1.0",
+          "publishedAt": "2026-12-18T07:16:03Z",
+          "name": "4.1.0"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dDqSL",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.246",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.246",
+          "publishedAt": "2026-12-18T06:50:06Z",
+          "name": "v8.4.246 - Ultralytics 8.4.246 Read more text with faster YOLO-OCR on CPU and GPU (#27828)"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dDWgy",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.918.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.918.0",
+          "publishedAt": "2026-12-18T05:11:57Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dDKQX",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.917.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.917.0",
+          "publishedAt": "2026-12-18T03:59:13Z"
+        },
+        {
           "id": "RE_kwDOElf8_c4dCggx",
           "owner": "Vinzent03",
           "repo": "obsidian-git",
@@ -2879,8 +2948,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4c9jxi",
-        "lastPublishedAt": "2026-12-17T05:58:45Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dENZR",
+        "lastPublishedAt": "2026-12-18T09:22:38Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3411,8 +3480,8 @@
         "releaseHistoryCursor": null
       },
       "xtool-org/xtool": {
-        "lastReleaseId": "RE_kwDONQkKUc4dA6v2",
-        "lastPublishedAt": "2026-12-17T18:35:10Z",
+        "lastReleaseId": "RE_kwDONQkKUc4dBa9s",
+        "lastPublishedAt": "2026-12-18T09:14:22Z",
         "releaseHistoryCursor": null
       },
       "foliojs/pdfkit": {
@@ -4186,8 +4255,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4c-pMN",
-        "lastPublishedAt": "2026-12-17T10:22:22Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4dEcwP",
+        "lastPublishedAt": "2026-12-18T10:09:55Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4196,8 +4265,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dBNwu",
-        "lastPublishedAt": "2026-12-17T18:43:55Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dDqSL",
+        "lastPublishedAt": "2026-12-18T06:50:06Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4334,8 +4403,8 @@
       },
       "gtjamesa/obsidian-livesync": {},
       "Quorafind/Obsidian-Thino": {
-        "lastReleaseId": "RE_kwDOGkmMps4c-fSD",
-        "lastPublishedAt": "2026-12-17T09:49:54Z",
+        "lastReleaseId": "RE_kwDOGkmMps4dDvyg",
+        "lastPublishedAt": "2026-12-18T07:16:03Z",
         "releaseHistoryCursor": null
       },
       "halostatue/fish-direnv": {},
@@ -4940,8 +5009,8 @@
         "releaseHistoryCursor": null
       },
       "air-verse/air": {
-        "lastReleaseId": "RE_kwDOBlwsqc4c0x-N",
-        "lastPublishedAt": "2026-12-15T17:13:55Z",
+        "lastReleaseId": "RE_kwDOBlwsqc4dD_ur",
+        "lastPublishedAt": "2026-12-18T08:24:53Z",
         "releaseHistoryCursor": null
       },
       "AlecAivazis/survey": {
@@ -5104,6 +5173,16 @@
       "zenbu-labs/terminal-browser": {
         "lastReleaseId": "RE_kwDOTPb-Hc4dA9ZQ",
         "lastPublishedAt": "2026-12-17T17:50:19Z",
+        "releaseHistoryCursor": null
+      },
+      "patriciogonzalezvivo/glslViewer": {
+        "lastPublishedAt": "2026-02-07T12:55:32Z",
+        "lastReleaseId": "RE_kwDOAZ4OL84Q7exc",
+        "releaseHistoryCursor": null
+      },
+      "altsem/gitu": {
+        "lastPublishedAt": "2026-10-28T17:22:15Z",
+        "lastReleaseId": "RE_kwDOK9FUNM4ZcxSs",
         "releaseHistoryCursor": null
       }
     }
