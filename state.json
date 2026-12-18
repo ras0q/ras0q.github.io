@@ -2632,6 +2632,105 @@
       ],
       "2026-12-18": [
         {
+          "id": "RE_kwDOPn2YWs4dHvp8",
+          "owner": "docker",
+          "repo": "docker-agent",
+          "tag": "v1.172.0",
+          "url": "https://github.com/docker/docker-agent/releases/tag/v1.172.0",
+          "publishedAt": "2026-12-18T22:54:18Z",
+          "name": "v1.172.0"
+        },
+        {
+          "id": "RE_kwDORWiFDM4dHmut",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.22",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.22",
+          "publishedAt": "2026-12-18T22:09:26Z",
+          "name": "v2.2.22"
+        },
+        {
+          "id": "RE_kwDOFVKCyc4dE_VC",
+          "owner": "oven-sh",
+          "repo": "bun",
+          "tag": "bun-v1.5.0",
+          "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+          "publishedAt": "2026-12-18T22:02:22Z",
+          "name": "Bun v1.5"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dHJmo",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.248",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.248",
+          "publishedAt": "2026-12-18T20:03:16Z",
+          "name": "v8.4.248 - Ultralytics 8.4.248 Read text faster from images and dense PDFs with YOLO-OCR (#27840)"
+        },
+        {
+          "id": "RE_kwDOPyZEpc4dHCrc",
+          "owner": "microsoft",
+          "repo": "apm",
+          "tag": "v1.0.0",
+          "url": "https://github.com/microsoft/apm/releases/tag/v1.0.0",
+          "publishedAt": "2026-12-18T19:35:12Z",
+          "name": "v1.0.0"
+        },
+        {
+          "id": "RE_kwDOC4NVf84dG_Na",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "arkregex@0.0.27",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.27",
+          "publishedAt": "2026-12-18T19:22:03Z",
+          "name": "arkregex@0.0.27"
+        },
+        {
+          "id": "RE_kwDOC4NVf84dG_NJ",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fast-check@0.0.33",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.33",
+          "publishedAt": "2026-12-18T19:22:02Z",
+          "name": "@ark/fast-check@0.0.33"
+        },
+        {
+          "id": "RE_kwDOC4NVf84dG_M2",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/attest@0.59.12",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.12",
+          "publishedAt": "2026-12-18T19:22:01Z",
+          "name": "@ark/attest@0.59.12"
+        },
+        {
+          "id": "RE_kwDOC4NVf84dG_Mj",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/fs@0.57.11",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.11",
+          "publishedAt": "2026-12-18T19:22:00Z",
+          "name": "@ark/fs@0.57.11"
+        },
+        {
+          "id": "RE_kwDOC4NVf84dG_MM",
+          "owner": "arktypeio",
+          "repo": "arktype",
+          "tag": "@ark/aot@3.0.11",
+          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.11",
+          "publishedAt": "2026-12-18T19:21:59Z",
+          "name": "@ark/aot@3.0.11"
+        },
+        {
+          "id": "RE_kwDOAWRolM4dGrMV",
+          "owner": "protocolbuffers",
+          "repo": "protobuf",
+          "tag": "v37.1",
+          "url": "https://github.com/protocolbuffers/protobuf/releases/tag/v37.1",
+          "publishedAt": "2026-12-18T18:10:32Z",
+          "name": "Protocol Buffers v37.1"
+        },
+        {
           "id": "RE_kwDOH0TSTs4dGaQ8",
           "owner": "Songmu",
           "repo": "tagpr",
@@ -2890,8 +2989,8 @@
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
-        "lastReleaseId": "RE_kwDORWiFDM4c5YkX",
-        "lastPublishedAt": "2026-12-16T12:58:57Z",
+        "lastReleaseId": "RE_kwDORWiFDM4dHmut",
+        "lastPublishedAt": "2026-12-18T22:09:26Z",
         "releaseHistoryCursor": null
       },
       "Wansmer/symbol-usage.nvim": {},
@@ -2997,8 +3096,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/apm": {
-        "lastReleaseId": "RE_kwDOPyZEpc4c2Y3k",
-        "lastPublishedAt": "2026-12-15T23:15:29Z",
+        "lastReleaseId": "RE_kwDOPyZEpc4dHCrc",
+        "lastPublishedAt": "2026-12-18T19:35:12Z",
         "releaseHistoryCursor": null
       },
       "leochiu-a/slidev-workspace": {
@@ -3298,8 +3397,8 @@
         "releaseHistoryCursor": null
       },
       "docker/docker-agent": {
-        "lastReleaseId": "RE_kwDOPn2YWs4cZEdi",
-        "lastPublishedAt": "2026-12-10T07:58:03Z",
+        "lastReleaseId": "RE_kwDOPn2YWs4dHvp8",
+        "lastPublishedAt": "2026-12-18T22:54:18Z",
         "releaseHistoryCursor": null
       },
       "apple/swift-homomorphic-encryption": {
@@ -3402,8 +3501,8 @@
       },
       "agentsmd/agents.md": {},
       "arktypeio/arktype": {
-        "lastReleaseId": "RE_kwDOC4NVf84c18Bd",
-        "lastPublishedAt": "2026-12-15T21:19:29Z",
+        "lastReleaseId": "RE_kwDOC4NVf84dG_Na",
+        "lastPublishedAt": "2026-12-18T19:22:03Z",
         "releaseHistoryCursor": null
       },
       "ericc-ch/copilot-api": {
@@ -4373,8 +4472,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dFShU",
-        "lastPublishedAt": "2026-12-18T13:21:28Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dHJmo",
+        "lastPublishedAt": "2026-12-18T20:03:16Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4496,8 +4595,8 @@
       "meta-llama/llama": {},
       "bufbuild/buf-examples": {},
       "protocolbuffers/protobuf": {
-        "lastReleaseId": "RE_kwDOAWRolM4cVeVY",
-        "lastPublishedAt": "2026-12-09T15:29:24Z",
+        "lastReleaseId": "RE_kwDOAWRolM4dGrMV",
+        "lastPublishedAt": "2026-12-18T18:10:32Z",
         "releaseHistoryCursor": null
       },
       "hydescarf/Obsidian-Theme-Mado-Miniflow": {
@@ -4822,8 +4921,8 @@
       },
       "pointfreeco/isowords": {},
       "oven-sh/bun": {
-        "lastReleaseId": "RE_kwDOFVKCyc4a4jGL",
-        "lastPublishedAt": "2026-11-19T08:47:28Z",
+        "lastReleaseId": "RE_kwDOFVKCyc4dE_VC",
+        "lastPublishedAt": "2026-12-18T22:02:22Z",
         "releaseHistoryCursor": null
       },
       "YusukeHosonuma/SwiftUI-Simulator": {
