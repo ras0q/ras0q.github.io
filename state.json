@@ -2733,6 +2733,95 @@
       ],
       "2026-12-19": [
         {
+          "id": "RE_kwDOEE38qM4dKQ5C",
+          "owner": "foambubble",
+          "repo": "foam",
+          "tag": "vscode@0.53.0",
+          "url": "https://github.com/foambubble/foam/releases/tag/vscode%400.53.0",
+          "publishedAt": "2026-12-19T16:05:07Z",
+          "name": "vscode@0.53.0"
+        },
+        {
+          "id": "RE_kwDOEE38qM4dKQ4v",
+          "owner": "foambubble",
+          "repo": "foam",
+          "tag": "cli@0.49.1",
+          "url": "https://github.com/foambubble/foam/releases/tag/cli%400.49.1",
+          "publishedAt": "2026-12-19T16:05:06Z",
+          "name": "cli@0.49.1"
+        },
+        {
+          "id": "RE_kwDOEE38qM4dKQ4b",
+          "owner": "foambubble",
+          "repo": "foam",
+          "tag": "core@0.55.0",
+          "url": "https://github.com/foambubble/foam/releases/tag/core%400.55.0",
+          "publishedAt": "2026-12-19T16:05:05Z",
+          "name": "core@0.55.0"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dKNmH",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.250",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.250",
+          "publishedAt": "2026-12-19T15:48:07Z",
+          "name": "v8.4.250 - Ultralytics 8.4.250 Run Core AI models with val and predict on macOS 27.3 (#27852)"
+        },
+        {
+          "id": "RE_kwDOBLNzts4dKJgJ",
+          "owner": "heroiclabs",
+          "repo": "nakama",
+          "tag": "v3.43.1",
+          "url": "https://github.com/heroiclabs/nakama/releases/tag/v3.43.1",
+          "publishedAt": "2026-12-19T15:27:24Z",
+          "name": "v3.43.1"
+        },
+        {
+          "id": "RE_kwDOF9Sih84dJ_Ey",
+          "owner": "aquaproj",
+          "repo": "aqua",
+          "tag": "v2.66.6",
+          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.6",
+          "publishedAt": "2026-12-19T14:31:17Z"
+        },
+        {
+          "id": "RE_kwDOIIPL1M4dJxmp",
+          "owner": "webpro-nl",
+          "repo": "knip",
+          "tag": "knip@6.57.0",
+          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.57.0",
+          "publishedAt": "2026-12-19T13:15:43Z",
+          "name": "Release 6.57.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4dJtjD",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.13",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.13",
+          "publishedAt": "2026-12-19T13:00:03Z",
+          "name": "v2026.12.13: Grouped upgrade pull requests, a rebase box, and a prompt setting that fails instead of asking"
+        },
+        {
+          "id": "RE_kwDOGN5wJc4dJdaq",
+          "owner": "dlvhdr",
+          "repo": "gh-dash",
+          "tag": "v4.28.0",
+          "url": "https://github.com/dlvhdr/gh-dash/releases/tag/v4.28.0",
+          "publishedAt": "2026-12-19T11:15:36Z",
+          "name": "v4.28.0"
+        },
+        {
+          "id": "RE_kwDOKDDt4c4dJWEy",
+          "owner": "docmost",
+          "repo": "docmost",
+          "tag": "v0.98.2",
+          "url": "https://github.com/docmost/docmost/releases/tag/v0.98.2",
+          "publishedAt": "2026-12-19T10:34:08Z",
+          "name": "v0.98.2"
+        },
+        {
           "id": "RE_kwDOF9Sih84dJByj",
           "owner": "aquaproj",
           "repo": "aqua",
@@ -2820,8 +2909,8 @@
         "releaseHistoryCursor": null
       },
       "docmost/docmost": {
-        "lastReleaseId": "RE_kwDOKDDt4c4bzkdT",
-        "lastPublishedAt": "2026-12-02T18:35:14Z",
+        "lastReleaseId": "RE_kwDOKDDt4c4dJWEy",
+        "lastPublishedAt": "2026-12-19T10:34:08Z",
         "releaseHistoryCursor": null
       },
       "outline/outline": {
@@ -3299,8 +3388,8 @@
         "releaseHistoryCursor": null
       },
       "webpro-nl/knip": {
-        "lastReleaseId": "RE_kwDOIIPL1M4c4UO8",
-        "lastPublishedAt": "2026-12-16T09:14:20Z",
+        "lastReleaseId": "RE_kwDOIIPL1M4dJxmp",
+        "lastPublishedAt": "2026-12-19T13:15:43Z",
         "releaseHistoryCursor": null
       },
       "mmulet/term.everything": {},
@@ -3615,8 +3704,8 @@
         "lastPublishedAt": "2025-02-08T21:08:39Z"
       },
       "heroiclabs/nakama": {
-        "lastReleaseId": "RE_kwDOBLNzts4cuSh9",
-        "lastPublishedAt": "2026-12-14T15:50:35Z",
+        "lastReleaseId": "RE_kwDOBLNzts4dKJgJ",
+        "lastPublishedAt": "2026-12-19T15:27:24Z",
         "releaseHistoryCursor": null
       },
       "Spotifyd/spotifyd": {
@@ -3896,8 +3985,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4dGP8d",
-        "lastPublishedAt": "2026-12-18T16:58:24Z",
+        "lastReleaseId": "RE_kwDOIvux3s4dJtjD",
+        "lastPublishedAt": "2026-12-19T13:00:03Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -4101,8 +4190,8 @@
         "lastPublishedAt": "2025-04-05T13:50:09Z"
       },
       "dlvhdr/gh-dash": {
-        "lastReleaseId": "RE_kwDOGN5wJc4bpoeZ",
-        "lastPublishedAt": "2026-11-30T20:25:07Z",
+        "lastReleaseId": "RE_kwDOGN5wJc4dJdaq",
+        "lastPublishedAt": "2026-12-19T11:15:36Z",
         "releaseHistoryCursor": null
       },
       "zama-ai/concrete": {
@@ -4339,8 +4428,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dIScF",
-        "lastPublishedAt": "2026-12-19T02:38:31Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dKNmH",
+        "lastPublishedAt": "2026-12-19T15:48:07Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4365,8 +4454,8 @@
         "lastPublishedAt": "2025-12-31T12:07:55Z"
       },
       "aquaproj/aqua": {
-        "lastReleaseId": "RE_kwDOF9Sih84dJByj",
-        "lastPublishedAt": "2026-12-19T08:21:42Z",
+        "lastReleaseId": "RE_kwDOF9Sih84dJ_Ey",
+        "lastPublishedAt": "2026-12-19T14:31:17Z",
         "releaseHistoryCursor": null
       },
       "ikasam/yaml_cv": {},
@@ -4723,8 +4812,8 @@
         "lastPublishedAt": "2025-06-18T21:21:40Z"
       },
       "foambubble/foam": {
-        "lastReleaseId": "RE_kwDOEE38qM4dEjPR",
-        "lastPublishedAt": "2026-12-18T10:32:58Z",
+        "lastReleaseId": "RE_kwDOEE38qM4dKQ5C",
+        "lastPublishedAt": "2026-12-19T16:05:07Z",
         "releaseHistoryCursor": null
       },
       "maruel/panicparse": {
