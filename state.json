@@ -2,210 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "days": {
-      "2026-12-11": [
-        {
-          "id": "RE_kwDOQvjuaM4cjOyR",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.883.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.883.0",
-          "publishedAt": "2026-12-11T23:59:46Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cjBte",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.882.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.882.0",
-          "publishedAt": "2026-12-11T22:53:28Z"
-        },
-        {
-          "id": "RE_kwDOPYoUTM4cjCZE",
-          "owner": "Fission-AI",
-          "repo": "OpenSpec",
-          "tag": "v2.4.0",
-          "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.0",
-          "publishedAt": "2026-12-11T22:49:27Z",
-          "name": "v2.4.0 - Presets, dedicated store checkouts"
-        },
-        {
-          "id": "RE_kwDOPbFNk84ci-E3",
-          "owner": "earendil-works",
-          "repo": "pi",
-          "tag": "v1.10.0",
-          "url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
-          "publishedAt": "2026-12-11T22:48:19Z",
-          "name": "v1.10.0"
-        },
-        {
-          "id": "RE_kwDOBOOjGs4ciw97",
-          "owner": "j0k3r",
-          "repo": "banditore",
-          "tag": "6.3.0",
-          "url": "https://github.com/j0k3r/banditore/releases/tag/6.3.0",
-          "publishedAt": "2026-12-11T21:47:43Z",
-          "name": "6.3.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4ciiWz",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.881.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.881.0",
-          "publishedAt": "2026-12-11T20:51:37Z"
-        },
-        {
-          "id": "RE_kwDORWiFDM4cicUU",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.14",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.14",
-          "publishedAt": "2026-12-11T20:19:33Z",
-          "name": "v2.2.14"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4ciBv6",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.880.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.880.0",
-          "publishedAt": "2026-12-11T18:51:25Z"
-        },
-        {
-          "id": "RE_kwDOOIl6Q84ch2zF",
-          "owner": "k1LoW",
-          "repo": "deck",
-          "tag": "v1.24.8",
-          "url": "https://github.com/k1LoW/deck/releases/tag/v1.24.8",
-          "publishedAt": "2026-12-11T18:06:26Z",
-          "name": "v1.24.8"
-        },
-        {
-          "id": "RE_kwDOQ5Wxys4ch0eL",
-          "owner": "microsoft",
-          "repo": "copilot-sdk",
-          "tag": "v2.0.12",
-          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.12",
-          "publishedAt": "2026-12-11T17:58:09Z",
-          "name": "v2.0.12"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4chui3",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.879.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.879.0",
-          "publishedAt": "2026-12-11T17:47:03Z"
-        },
-        {
-          "id": "RE_kwDORWiFDM4chcnD",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.13",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.13",
-          "publishedAt": "2026-12-11T16:58:03Z",
-          "name": "v2.2.13"
-        },
-        {
-          "id": "RE_kwDOPAlvYM4chZaI",
-          "owner": "agentclientprotocol",
-          "repo": "agent-client-protocol",
-          "tag": "schema-v1.38.0",
-          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/schema-v1.38.0",
-          "publishedAt": "2026-12-11T16:46:58Z",
-          "name": "Schema v1.38.0"
-        },
-        {
-          "id": "RE_kwDOPAlvYM4chZZn",
-          "owner": "agentclientprotocol",
-          "repo": "agent-client-protocol",
-          "tag": "v1.25.0",
-          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.25.0",
-          "publishedAt": "2026-12-11T16:46:56Z",
-          "name": "Rust Crate v1.25.0"
-        },
-        {
-          "id": "RE_kwDOBLlNSM4cg9mB",
-          "owner": "lingui",
-          "repo": "js-lingui",
-          "tag": "v6.13.0",
-          "url": "https://github.com/lingui/js-lingui/releases/tag/v6.13.0",
-          "publishedAt": "2026-12-11T15:23:24Z",
-          "name": "v6.13.0"
-        },
-        {
-          "id": "RE_kwDOGvUVTs4cgmFV",
-          "owner": "nitrojs",
-          "repo": "nitro",
-          "tag": "v3.0.261211-rc",
-          "url": "https://github.com/nitrojs/nitro/releases/tag/v3.0.261211-rc",
-          "publishedAt": "2026-12-11T14:22:12Z",
-          "name": "v3.0.261211-rc"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4cgZag",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.234",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.234",
-          "publishedAt": "2026-12-11T13:42:16Z",
-          "name": "v8.4.234 - ultralytics 8.4.234 Track exported models with detector appearance features through embed=n (#27625)"
-        },
-        {
-          "id": "RE_kwDOJKcikM4cfobl",
-          "owner": "withastro",
-          "repo": "starlight",
-          "tag": "@astrojs/starlight@0.43.3",
-          "url": "https://github.com/withastro/starlight/releases/tag/%40astrojs/starlight%400.43.3",
-          "publishedAt": "2026-12-11T11:08:15Z",
-          "name": "@astrojs/starlight@0.43.3"
-        },
-        {
-          "id": "RE_kwDOOIl6Q84cehuj",
-          "owner": "k1LoW",
-          "repo": "deck",
-          "tag": "v1.24.7",
-          "url": "https://github.com/k1LoW/deck/releases/tag/v1.24.7",
-          "publishedAt": "2026-12-11T06:40:42Z",
-          "name": "v1.24.7"
-        },
-        {
-          "id": "RE_kwDODVAw7c4cegF7",
-          "owner": "traPtitech",
-          "repo": "traQ_S-UI",
-          "tag": "v3.34.12",
-          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.34.12",
-          "publishedAt": "2026-12-11T06:27:17Z",
-          "name": "v3.34.12"
-        },
-        {
-          "id": "RE_kwDORSib_s4ceSpk",
-          "owner": "openclaw",
-          "repo": "acpx",
-          "tag": "v0.24.0",
-          "url": "https://github.com/openclaw/acpx/releases/tag/v0.24.0",
-          "publishedAt": "2026-12-11T05:07:38Z",
-          "name": "v0.24.0"
-        },
-        {
-          "id": "RE_kwDOBhpcn84cd0DK",
-          "owner": "cel-expr",
-          "repo": "cel-spec",
-          "tag": "v0.27.0",
-          "url": "https://github.com/cel-expr/cel-spec/releases/tag/v0.27.0",
-          "publishedAt": "2026-12-11T02:11:50Z",
-          "name": "v0.27.0"
-        }
-      ],
       "2026-12-12": [
         {
           "id": "RE_kwDOTPb-Hc4cm0r1",
@@ -2632,6 +2437,15 @@
       ],
       "2026-12-18": [
         {
+          "id": "RE_kwDORsUayc4dH5z8",
+          "owner": "babarot",
+          "repo": "gh-infra",
+          "tag": "v0.24.0",
+          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.24.0",
+          "publishedAt": "2026-12-18T23:52:57Z",
+          "name": "v0.24.0"
+        },
+        {
           "id": "RE_kwDOPn2YWs4dHvp8",
           "owner": "docker",
           "repo": "docker-agent",
@@ -2916,6 +2730,17 @@
           "publishedAt": "2026-12-18T00:01:09Z",
           "name": "2.45.0"
         }
+      ],
+      "2026-12-19": [
+        {
+          "id": "RE_kwDOH-jzvc4dIScF",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.249",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.249",
+          "publishedAt": "2026-12-19T02:38:31Z",
+          "name": "v8.4.249 - Ultralytics 8.4.249 Export Core AI models at INT8 and W8A16 (#27841)"
+        }
       ]
     }
   },
@@ -3063,8 +2888,8 @@
         "releaseHistoryCursor": null
       },
       "babarot/gh-infra": {
-        "lastReleaseId": "RE_kwDORsUayc4cJV_P",
-        "lastPublishedAt": "2026-12-07T11:39:03Z",
+        "lastReleaseId": "RE_kwDORsUayc4dH5z8",
+        "lastPublishedAt": "2026-12-18T23:52:57Z",
         "releaseHistoryCursor": null
       },
       "ras0q/noy": {
@@ -4472,8 +4297,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dHJmo",
-        "lastPublishedAt": "2026-12-18T20:03:16Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dIScF",
+        "lastPublishedAt": "2026-12-19T02:38:31Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
