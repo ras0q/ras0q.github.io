@@ -2733,6 +2733,48 @@
       ],
       "2026-12-19": [
         {
+          "id": "RE_kwDOF9Sih84dJByj",
+          "owner": "aquaproj",
+          "repo": "aqua",
+          "tag": "v2.66.5",
+          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.5",
+          "publishedAt": "2026-12-19T08:21:42Z"
+        },
+        {
+          "id": "RE_kwDOF9Sih84dI4CM",
+          "owner": "aquaproj",
+          "repo": "aqua",
+          "tag": "v2.66.4",
+          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.4",
+          "publishedAt": "2026-12-19T07:12:57Z"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4dI0wE",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v7.26.0",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.26.0",
+          "publishedAt": "2026-12-19T06:50:07Z",
+          "name": "v7.26.0"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4dItwW",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.1",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.1",
+          "publishedAt": "2026-12-19T05:59:34Z",
+          "name": "v1.12.1"
+        },
+        {
+          "id": "RE_kwDOF9Sih84dIrq4",
+          "owner": "aquaproj",
+          "repo": "aqua",
+          "tag": "v2.66.3",
+          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.3",
+          "publishedAt": "2026-12-19T05:44:51Z"
+        },
+        {
           "id": "RE_kwDOH-jzvc4dIScF",
           "owner": "ultralytics",
           "repo": "ultralytics",
@@ -3557,8 +3599,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4cVoXC",
-        "lastPublishedAt": "2026-12-09T15:48:57Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4dItwW",
+        "lastPublishedAt": "2026-12-19T05:59:34Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -4323,8 +4365,8 @@
         "lastPublishedAt": "2025-12-31T12:07:55Z"
       },
       "aquaproj/aqua": {
-        "lastReleaseId": "RE_kwDOF9Sih84c9sF0",
-        "lastPublishedAt": "2026-12-17T06:34:15Z",
+        "lastReleaseId": "RE_kwDOF9Sih84dJByj",
+        "lastPublishedAt": "2026-12-19T08:21:42Z",
         "releaseHistoryCursor": null
       },
       "ikasam/yaml_cv": {},
@@ -4963,8 +5005,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4cTQVu",
-        "lastPublishedAt": "2026-12-09T07:18:40Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4dI0wE",
+        "lastPublishedAt": "2026-12-19T06:50:07Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
