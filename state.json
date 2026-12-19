@@ -2733,6 +2733,41 @@
       ],
       "2026-12-19": [
         {
+          "id": "RE_kwDOTPb-Hc4dLTwC",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.34",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.34",
+          "publishedAt": "2026-12-19T22:27:27Z",
+          "name": "pixel v0.4.34"
+        },
+        {
+          "id": "RE_kwDOIvux3s4dLJJ1",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.14",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.14",
+          "publishedAt": "2026-12-19T21:33:57Z",
+          "name": "v2026.12.14: Per-host HTTP credentials for private mirrors and PyPI indexes"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4dK6VH",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.33",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.33",
+          "publishedAt": "2026-12-19T19:54:08Z",
+          "name": "pixel v0.4.33"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dKWil",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.920.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.920.0",
+          "publishedAt": "2026-12-19T16:42:01Z"
+        },
+        {
           "id": "RE_kwDOEE38qM4dKQ5C",
           "owner": "foambubble",
           "repo": "foam",
@@ -3111,8 +3146,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dENZR",
-        "lastPublishedAt": "2026-12-18T09:22:38Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dKWil",
+        "lastPublishedAt": "2026-12-19T16:42:01Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3985,8 +4020,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4dJtjD",
-        "lastPublishedAt": "2026-12-19T13:00:03Z",
+        "lastReleaseId": "RE_kwDOIvux3s4dLJJ1",
+        "lastPublishedAt": "2026-12-19T21:33:57Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -5334,8 +5369,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dA9ZQ",
-        "lastPublishedAt": "2026-12-17T17:50:19Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dLTwC",
+        "lastPublishedAt": "2026-12-19T22:27:27Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
