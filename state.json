@@ -2465,6 +2465,33 @@
       ],
       "2026-12-20": [
         {
+          "id": "RE_kwDOTPb-Hc4dO6yJ",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.4.36",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.36",
+          "publishedAt": "2026-12-20T22:06:39Z",
+          "name": "pixel v0.4.36"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dOuSN",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.251",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.251",
+          "publishedAt": "2026-12-20T20:55:30Z",
+          "name": "v8.4.251 - Ultralytics 8.4.251 Run all seven YOLO26 tasks on Snapdragon and MediaTek NPUs with LiteRT INT8 (#27862)"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dOJkB",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "v1.31.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/v1.31.0",
+          "publishedAt": "2026-12-20T17:36:26Z",
+          "name": "v1.31.0"
+        },
+        {
           "id": "RE_kwDOEyYzbs4dN74Q",
           "owner": "cargo-bins",
           "repo": "cargo-binstall",
@@ -3686,8 +3713,8 @@
       },
       "ykwe/MNoto-Sans-alpha": {},
       "cargo-bins/cargo-binstall": {
-        "lastReleaseId": "RE_kwDOEyYzbs4dN74Q",
-        "lastPublishedAt": "2026-12-20T16:25:43Z",
+        "lastReleaseId": "RE_kwDOEyYzbs4dOJkB",
+        "lastPublishedAt": "2026-12-20T17:36:26Z",
         "releaseHistoryCursor": null
       },
       "jesseduffield/lazydocker": {
@@ -4242,8 +4269,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dKNmH",
-        "lastPublishedAt": "2026-12-19T15:48:07Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dOuSN",
+        "lastPublishedAt": "2026-12-20T20:55:30Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -5148,8 +5175,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dMacA",
-        "lastPublishedAt": "2026-12-20T07:18:26Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dO6yJ",
+        "lastPublishedAt": "2026-12-20T22:06:39Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
@@ -5163,8 +5190,8 @@
         "releaseHistoryCursor": null
       },
       "mehm8128/mehm8128-weblog": {
-        "lastPublishedAt": "2025-09-14T05:22:01Z",
         "lastReleaseId": "RE_kwDOHYbZyM4Oucwt",
+        "lastPublishedAt": "2025-09-14T05:22:01Z",
         "releaseHistoryCursor": null
       }
     }
