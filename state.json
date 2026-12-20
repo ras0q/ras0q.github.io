@@ -2465,6 +2465,165 @@
       ],
       "2026-12-20": [
         {
+          "id": "RE_kwDOEyYzbs4dN74Q",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-manifests-v0.20.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-manifests-v0.20.0",
+          "publishedAt": "2026-12-20T16:25:43Z",
+          "name": "binstalk-manifests-v0.20.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN72U",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-v0.34.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-v0.34.0",
+          "publishedAt": "2026-12-20T16:25:34Z",
+          "name": "binstalk-v0.34.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7k1",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "detect-targets-v0.1.101",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/detect-targets-v0.1.101",
+          "publishedAt": "2026-12-20T16:24:10Z",
+          "name": "detect-targets-v0.1.101"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7ib",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-registry-v0.16.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-registry-v0.16.0",
+          "publishedAt": "2026-12-20T16:24:00Z",
+          "name": "binstalk-registry-v0.16.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7fu",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "cargo-toml-workspace-v7.0.13",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/cargo-toml-workspace-v7.0.13",
+          "publishedAt": "2026-12-20T16:23:48Z",
+          "name": "cargo-toml-workspace-v7.0.13"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7dk",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-fetchers-v0.13.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-fetchers-v0.13.0",
+          "publishedAt": "2026-12-20T16:23:38Z",
+          "name": "binstalk-fetchers-v0.13.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7Pv",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-git-repo-api-v0.7.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-git-repo-api-v0.7.0",
+          "publishedAt": "2026-12-20T16:22:31Z",
+          "name": "binstalk-git-repo-api-v0.7.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7N1",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-downloader-v0.17.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-downloader-v0.17.0",
+          "publishedAt": "2026-12-20T16:22:22Z",
+          "name": "binstalk-downloader-v0.17.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7D7",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-bins-v0.11.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-bins-v0.11.0",
+          "publishedAt": "2026-12-20T16:21:33Z",
+          "name": "binstalk-bins-v0.11.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN7A4",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "binstalk-types-v0.14.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/binstalk-types-v0.14.0",
+          "publishedAt": "2026-12-20T16:21:20Z",
+          "name": "binstalk-types-v0.14.0"
+        },
+        {
+          "id": "RE_kwDOEyYzbs4dN6-e",
+          "owner": "cargo-bins",
+          "repo": "cargo-binstall",
+          "tag": "atomic-file-install-v2.0.0",
+          "url": "https://github.com/cargo-bins/cargo-binstall/releases/tag/atomic-file-install-v2.0.0",
+          "publishedAt": "2026-12-20T16:21:06Z",
+          "name": "atomic-file-install-v2.0.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dNxEw",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.924.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.924.0",
+          "publishedAt": "2026-12-20T15:37:53Z"
+        },
+        {
+          "id": "RE_kwDOVLaI-84dNvAL",
+          "owner": "petamoriken",
+          "repo": "yuzuko",
+          "tag": "v0.5.1",
+          "url": "https://github.com/petamoriken/yuzuko/releases/tag/v0.5.1",
+          "publishedAt": "2026-12-20T15:21:29Z",
+          "name": "v0.5.1"
+        },
+        {
+          "id": "RE_kwDOAZfQX84dNoN1",
+          "owner": "go-swagger",
+          "repo": "go-swagger",
+          "tag": "v0.38.0",
+          "url": "https://github.com/go-swagger/go-swagger/releases/tag/v0.38.0",
+          "publishedAt": "2026-12-20T14:47:51Z",
+          "name": "v0.38.0"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4dNdeO",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v7.26.1",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.26.1",
+          "publishedAt": "2026-12-20T13:53:16Z",
+          "name": "v7.26.1"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dNYny",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.923.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.923.0",
+          "publishedAt": "2026-12-20T13:34:13Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dNC2w",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.922.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.922.0",
+          "publishedAt": "2026-12-20T11:35:58Z"
+        },
+        {
+          "id": "RE_kwDORsUayc4dM_CT",
+          "owner": "babarot",
+          "repo": "gh-infra",
+          "tag": "v0.25.0",
+          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.25.0",
+          "publishedAt": "2026-12-20T11:09:29Z",
+          "name": "v0.25.0"
+        },
+        {
           "id": "RE_kwDOPG9juM4dMuyv",
           "owner": "him0",
           "repo": "gh-sync",
@@ -2673,8 +2832,8 @@
         "releaseHistoryCursor": null
       },
       "babarot/gh-infra": {
-        "lastReleaseId": "RE_kwDORsUayc4dH5z8",
-        "lastPublishedAt": "2026-12-18T23:52:57Z",
+        "lastReleaseId": "RE_kwDORsUayc4dM_CT",
+        "lastPublishedAt": "2026-12-20T11:09:29Z",
         "releaseHistoryCursor": null
       },
       "ras0q/noy": {
@@ -2765,8 +2924,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dMVae",
-        "lastPublishedAt": "2026-12-20T06:47:13Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dNxEw",
+        "lastPublishedAt": "2026-12-20T15:37:53Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3527,8 +3686,8 @@
       },
       "ykwe/MNoto-Sans-alpha": {},
       "cargo-bins/cargo-binstall": {
-        "lastReleaseId": "RE_kwDOEyYzbs4cloHH",
-        "lastPublishedAt": "2026-12-12T16:20:34Z",
+        "lastReleaseId": "RE_kwDOEyYzbs4dN74Q",
+        "lastPublishedAt": "2026-12-20T16:25:43Z",
         "releaseHistoryCursor": null
       },
       "jesseduffield/lazydocker": {
@@ -4749,8 +4908,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4dI0wE",
-        "lastPublishedAt": "2026-12-19T06:50:07Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4dNdeO",
+        "lastPublishedAt": "2026-12-20T13:53:16Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
@@ -4777,8 +4936,8 @@
       },
       "dave/jennifer": {},
       "go-swagger/go-swagger": {
-        "lastReleaseId": "RE_kwDOAZfQX84corpE",
-        "lastPublishedAt": "2026-12-13T13:11:03Z",
+        "lastReleaseId": "RE_kwDOAZfQX84dNoN1",
+        "lastPublishedAt": "2026-12-20T14:47:51Z",
         "releaseHistoryCursor": null
       },
       "oapi-codegen/oapi-codegen": {
@@ -4965,8 +5124,8 @@
         "releaseHistoryCursor": null
       },
       "petamoriken/yuzuko": {
-        "lastReleaseId": "RE_kwDOVLaI-84dMRQM",
-        "lastPublishedAt": "2026-12-20T06:08:25Z",
+        "lastReleaseId": "RE_kwDOVLaI-84dNvAL",
+        "lastPublishedAt": "2026-12-20T15:21:29Z",
         "releaseHistoryCursor": null
       },
       "nolabs-ai/nono": {
@@ -5001,6 +5160,11 @@
       "altsem/gitu": {
         "lastReleaseId": "RE_kwDOK9FUNM4ZcxSs",
         "lastPublishedAt": "2026-10-28T17:22:15Z",
+        "releaseHistoryCursor": null
+      },
+      "mehm8128/mehm8128-weblog": {
+        "lastPublishedAt": "2025-09-14T05:22:01Z",
+        "lastReleaseId": "RE_kwDOHYbZyM4Oucwt",
         "releaseHistoryCursor": null
       }
     }
