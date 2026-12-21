@@ -2,354 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "days": {
-      "2026-12-13": [
-        {
-          "id": "RE_kwDOQvjuaM4cqjBC",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.903.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.903.0",
-          "publishedAt": "2026-12-13T23:43:41Z"
-        },
-        {
-          "id": "RE_kwDOMtN2Z84cqeyK",
-          "owner": "eyemono-moe",
-          "repo": "streets",
-          "tag": "v1.26.0",
-          "url": "https://github.com/eyemono-moe/streets/releases/tag/v1.26.0",
-          "publishedAt": "2026-12-13T23:11:02Z",
-          "name": "v1.26.0"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4cqYF4",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.237",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237",
-          "publishedAt": "2026-12-13T22:29:54Z",
-          "name": "v8.4.237 - ultralytics 8.4.237 Honor lower new_track_thresh settings when confirming Ultralytics Tracker IDs (#27709)"
-        },
-        {
-          "id": "RE_kwDOTPb-Hc4cqT4t",
-          "owner": "zenbu-labs",
-          "repo": "terminal-browser",
-          "tag": "pixel-v0.4.23",
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.23",
-          "publishedAt": "2026-12-13T22:03:55Z",
-          "name": "pixel v0.4.23"
-        },
-        {
-          "id": "RE_kwDORWiFDM4cqOoo",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.20",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.20",
-          "publishedAt": "2026-12-13T21:39:42Z",
-          "name": "v2.2.20"
-        },
-        {
-          "id": "RE_kwDOTPb-Hc4cqOKO",
-          "owner": "zenbu-labs",
-          "repo": "terminal-browser",
-          "tag": "pixel-v0.4.22",
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.22",
-          "publishedAt": "2026-12-13T21:37:02Z",
-          "name": "pixel v0.4.22"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cqK-c",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.902.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.902.0",
-          "publishedAt": "2026-12-13T21:25:22Z"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4cqJwY",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.15.0",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.15.0",
-          "publishedAt": "2026-12-13T21:11:56Z",
-          "name": "4.15.0"
-        },
-        {
-          "id": "RE_kwDOKMzyM84cqERQ",
-          "owner": "OpenSwiftUIProject",
-          "repo": "OpenSwiftUI",
-          "tag": "0.27.0",
-          "url": "https://github.com/OpenSwiftUIProject/OpenSwiftUI/releases/tag/0.27.0",
-          "publishedAt": "2026-12-13T20:42:01Z",
-          "name": "0.27.0: Graphics and Rendering Expansion"
-        },
-        {
-          "id": "RE_kwDORWiFDM4cqAuO",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.19",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.19",
-          "publishedAt": "2026-12-13T20:21:48Z",
-          "name": "v2.2.19"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4cp_rY",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.14.0",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.14.0",
-          "publishedAt": "2026-12-13T20:16:01Z",
-          "name": "4.14.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cpxoF",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.901.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.901.0",
-          "publishedAt": "2026-12-13T19:06:40Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cpkCC",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.900.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.900.0",
-          "publishedAt": "2026-12-13T17:56:25Z"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4cpaQh",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v0.40.2",
-          "url": "https://github.com/microsoft/apm/releases/tag/v0.40.2",
-          "publishedAt": "2026-12-13T16:59:31Z",
-          "name": "v0.40.2"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cpXMJ",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.899.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.899.0",
-          "publishedAt": "2026-12-13T16:50:38Z"
-        },
-        {
-          "id": "RE_kwDODVAw7c4cpQ3H",
-          "owner": "traPtitech",
-          "repo": "traQ_S-UI",
-          "tag": "v3.35.0",
-          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.35.0",
-          "publishedAt": "2026-12-13T16:12:48Z",
-          "name": "v3.35.0"
-        },
-        {
-          "id": "RE_kwDOBlwsqc4cpI1G",
-          "owner": "air-verse",
-          "repo": "air",
-          "tag": "v1.67.6",
-          "url": "https://github.com/air-verse/air/releases/tag/v1.67.6",
-          "publishedAt": "2026-12-13T15:32:17Z",
-          "name": "v1.67.6"
-        },
-        {
-          "id": "RE_kwDOIIPL1M4cpId0",
-          "owner": "webpro-nl",
-          "repo": "knip",
-          "tag": "knip@6.56.1",
-          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.56.1",
-          "publishedAt": "2026-12-13T15:30:16Z",
-          "name": "Release 6.56.1"
-        },
-        {
-          "id": "RE_kwDOIIPL1M4cpHox",
-          "owner": "webpro-nl",
-          "repo": "knip",
-          "tag": "knip@6.56.0",
-          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.56.0",
-          "publishedAt": "2026-12-13T15:25:52Z",
-          "name": "Release 6.56.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4co9eK",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.898.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.898.0",
-          "publishedAt": "2026-12-13T14:40:01Z"
-        },
-        {
-          "id": "RE_kwDORWiFDM4co08w",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.18",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.18",
-          "publishedAt": "2026-12-13T13:53:56Z",
-          "name": "v2.2.18"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cov_3",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.897.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.897.0",
-          "publishedAt": "2026-12-13T13:34:47Z"
-        },
-        {
-          "id": "RE_kwDOAZfQX84corpE",
-          "owner": "go-swagger",
-          "repo": "go-swagger",
-          "tag": "v0.37.0",
-          "url": "https://github.com/go-swagger/go-swagger/releases/tag/v0.37.0",
-          "publishedAt": "2026-12-13T13:11:03Z",
-          "name": "v0.37.0"
-        },
-        {
-          "id": "RE_kwDOEPtVfM4coqmL",
-          "owner": "pamburus",
-          "repo": "hl",
-          "tag": "v0.36.7",
-          "url": "https://github.com/pamburus/hl/releases/tag/v0.36.7",
-          "publishedAt": "2026-12-13T13:07:58Z",
-          "name": "v0.36.7"
-        },
-        {
-          "id": "RE_kwDOFYUYQs4coiRG",
-          "owner": "slidevjs",
-          "repo": "slidev",
-          "tag": "v53.3.0",
-          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.3.0",
-          "publishedAt": "2026-12-13T12:34:09Z",
-          "name": "v53.3.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4coVVD",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.896.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.896.0",
-          "publishedAt": "2026-12-13T11:26:24Z"
-        },
-        {
-          "id": "RE_kwDON7Gnt84coMAU",
-          "owner": "whitphx",
-          "repo": "slidev-addon-fancy-arrow",
-          "tag": "slidev-addon-fancy-arrow@0.20.5",
-          "url": "https://github.com/whitphx/slidev-addon-fancy-arrow/releases/tag/slidev-addon-fancy-arrow%400.20.5",
-          "publishedAt": "2026-12-13T10:25:15Z",
-          "name": "slidev-addon-fancy-arrow@0.20.5"
-        },
-        {
-          "id": "RE_kwDOK-QCA84coEPx",
-          "owner": "olimorris",
-          "repo": "codecompanion.nvim",
-          "tag": "v20.6.0",
-          "url": "https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.6.0",
-          "publishedAt": "2026-12-13T09:37:52Z",
-          "name": "v20.6.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4coASI",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.895.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.895.0",
-          "publishedAt": "2026-12-13T09:19:38Z"
-        },
-        {
-          "id": "RE_kwDOJF8sTc4cn8ex",
-          "owner": "di-sukharev",
-          "repo": "opencommit",
-          "tag": "v4.0.1",
-          "url": "https://github.com/di-sukharev/opencommit/releases/tag/v4.0.1",
-          "publishedAt": "2026-12-13T08:48:52Z",
-          "name": "v4.0.1"
-        },
-        {
-          "id": "RE_kwDOPG9juM4cnxZi",
-          "owner": "him0",
-          "repo": "gh-sync",
-          "tag": "v0.9.0",
-          "url": "https://github.com/him0/gh-sync/releases/tag/v0.9.0",
-          "publishedAt": "2026-12-13T07:33:55Z",
-          "name": "gh-sync 0.9.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cnwV1",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.894.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.894.0",
-          "publishedAt": "2026-12-13T07:32:43Z"
-        },
-        {
-          "id": "RE_kwDOTPb-Hc4cnnJt",
-          "owner": "zenbu-labs",
-          "repo": "terminal-browser",
-          "tag": "pixel-v0.4.21",
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.21",
-          "publishedAt": "2026-12-13T06:19:19Z",
-          "name": "pixel v0.4.21"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cngpH",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.893.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.893.0",
-          "publishedAt": "2026-12-13T05:34:34Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cnTa_",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.892.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.892.0",
-          "publishedAt": "2026-12-13T03:51:26Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cnLUn",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.891.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.891.0",
-          "publishedAt": "2026-12-13T02:49:52Z"
-        },
-        {
-          "id": "RE_kwDONOlzK84cnFsT",
-          "owner": "ndc-stone",
-          "repo": "stone_engine",
-          "tag": "0.8.7",
-          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.7",
-          "publishedAt": "2026-12-13T01:59:36Z",
-          "name": "0.8.7"
-        },
-        {
-          "id": "RE_kwDOE386wc4cl2Bt",
-          "owner": "houseabsolute",
-          "repo": "ubi",
-          "tag": "v0.14.0",
-          "url": "https://github.com/houseabsolute/ubi/releases/tag/v0.14.0",
-          "publishedAt": "2026-12-13T00:13:34Z"
-        },
-        {
-          "id": "RE_kwDOTPb-Hc4cm2oN",
-          "owner": "zenbu-labs",
-          "repo": "terminal-browser",
-          "tag": "pixel-v0.4.20",
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.20",
-          "publishedAt": "2026-12-13T00:04:23Z",
-          "name": "pixel v0.4.20"
-        }
-      ],
       "2026-12-14": [
         {
           "id": "RE_kwDOTPb-Hc4cwc8n",
@@ -2712,6 +2373,34 @@
           "publishedAt": "2026-12-20T02:24:17Z",
           "name": "v1.27.0"
         }
+      ],
+      "2026-12-21": [
+        {
+          "id": "RE_kwDOQvjuaM4dProm",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.925.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.925.0",
+          "publishedAt": "2026-12-21T03:20:22Z"
+        },
+        {
+          "id": "RE_kwDOA4rpZM4dPnBM",
+          "owner": "outline",
+          "repo": "outline",
+          "tag": "v1.14.0",
+          "url": "https://github.com/outline/outline/releases/tag/v1.14.0",
+          "publishedAt": "2026-12-21T02:56:11Z",
+          "name": "v1.14.0"
+        },
+        {
+          "id": "RE_kwDOFYUYQs4dPZms",
+          "owner": "slidevjs",
+          "repo": "slidev",
+          "tag": "v53.5.2",
+          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.5.2",
+          "publishedAt": "2026-12-21T01:21:14Z",
+          "name": "v53.5.2"
+        }
       ]
     }
   },
@@ -2754,8 +2443,8 @@
         "releaseHistoryCursor": null
       },
       "outline/outline": {
-        "lastReleaseId": "RE_kwDOA4rpZM4al_uE",
-        "lastPublishedAt": "2026-11-15T15:56:39Z",
+        "lastReleaseId": "RE_kwDOA4rpZM4dPnBM",
+        "lastPublishedAt": "2026-12-21T02:56:11Z",
         "releaseHistoryCursor": null
       },
       "esmuellert/codediff.nvim": {
@@ -2951,8 +2640,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dNxEw",
-        "lastPublishedAt": "2026-12-20T15:37:53Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dProm",
+        "lastPublishedAt": "2026-12-21T03:20:22Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -4112,8 +3801,8 @@
       },
       "kyosu-1/passkey-go-example": {},
       "slidevjs/slidev": {
-        "lastReleaseId": "RE_kwDOFYUYQs4c82kN",
-        "lastPublishedAt": "2026-12-17T01:53:15Z",
+        "lastReleaseId": "RE_kwDOFYUYQs4dPZms",
+        "lastPublishedAt": "2026-12-21T01:21:14Z",
         "releaseHistoryCursor": null
       },
       "Striffly/mailspring-avatars": {
