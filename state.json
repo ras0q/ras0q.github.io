@@ -2376,6 +2376,59 @@
       ],
       "2026-12-21": [
         {
+          "id": "RE_kwDOGkmMps4dRKML",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.3.0",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.3.0",
+          "publishedAt": "2026-12-21T10:30:40Z",
+          "name": "4.3.0"
+        },
+        {
+          "id": "RE_kwDONQkKUc4dQso8",
+          "owner": "xtool-org",
+          "repo": "xtool",
+          "tag": "1.26.0",
+          "url": "https://github.com/xtool-org/xtool/releases/tag/1.26.0",
+          "publishedAt": "2026-12-21T10:09:08Z",
+          "name": "v1.26.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dQ2yz",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.926.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.926.0",
+          "publishedAt": "2026-12-21T09:28:15Z"
+        },
+        {
+          "id": "RE_kwDOEd6VoM4dQcva",
+          "owner": "traPtitech",
+          "repo": "NeoShowcase",
+          "tag": "v1.11.2",
+          "url": "https://github.com/traPtitech/NeoShowcase/releases/tag/v1.11.2",
+          "publishedAt": "2026-12-21T07:37:49Z",
+          "name": "v1.11.2"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4dQCrL",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.5.0",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.5.0",
+          "publishedAt": "2026-12-21T05:28:30Z",
+          "name": "pixel v0.5.0"
+        },
+        {
+          "id": "RE_kwDORWiFDM4dP9QK",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.23",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.23",
+          "publishedAt": "2026-12-21T04:56:30Z",
+          "name": "v2.2.23"
+        },
+        {
           "id": "RE_kwDOQvjuaM4dProm",
           "owner": "ubugeeei-prod",
           "repo": "vize",
@@ -2474,8 +2527,8 @@
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
-        "lastReleaseId": "RE_kwDORWiFDM4dHmut",
-        "lastPublishedAt": "2026-12-18T22:09:26Z",
+        "lastReleaseId": "RE_kwDORWiFDM4dP9QK",
+        "lastPublishedAt": "2026-12-21T04:56:30Z",
         "releaseHistoryCursor": null
       },
       "Wansmer/symbol-usage.nvim": {},
@@ -2640,8 +2693,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dProm",
-        "lastPublishedAt": "2026-12-21T03:20:22Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dQ2yz",
+        "lastPublishedAt": "2026-12-21T09:28:15Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -3172,8 +3225,8 @@
         "releaseHistoryCursor": null
       },
       "xtool-org/xtool": {
-        "lastReleaseId": "RE_kwDONQkKUc4dBa9s",
-        "lastPublishedAt": "2026-12-18T09:14:22Z",
+        "lastReleaseId": "RE_kwDONQkKUc4dQso8",
+        "lastPublishedAt": "2026-12-21T10:09:08Z",
         "releaseHistoryCursor": null
       },
       "foliojs/pdfkit": {
@@ -4096,8 +4149,8 @@
       },
       "gtjamesa/obsidian-livesync": {},
       "Quorafind/Obsidian-Thino": {
-        "lastReleaseId": "RE_kwDOGkmMps4dMYg2",
-        "lastPublishedAt": "2026-12-20T07:03:51Z",
+        "lastReleaseId": "RE_kwDOGkmMps4dRKML",
+        "lastPublishedAt": "2026-12-21T10:30:40Z",
         "releaseHistoryCursor": null
       },
       "halostatue/fish-direnv": {},
@@ -4200,8 +4253,8 @@
       },
       "SSlime-s/qtheme-v2": {},
       "traPtitech/NeoShowcase": {
-        "lastReleaseId": "RE_kwDOEd6VoM4ckVPF",
-        "lastPublishedAt": "2026-12-12T08:22:45Z",
+        "lastReleaseId": "RE_kwDOEd6VoM4dQcva",
+        "lastPublishedAt": "2026-12-21T07:37:49Z",
         "releaseHistoryCursor": null
       },
       "toshusai/one": {},
@@ -4864,8 +4917,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dO6yJ",
-        "lastPublishedAt": "2026-12-20T22:06:39Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dQCrL",
+        "lastPublishedAt": "2026-12-21T05:28:30Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
