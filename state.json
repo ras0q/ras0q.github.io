@@ -2354,6 +2354,131 @@
       ],
       "2026-12-22": [
         {
+          "id": "RE_kwDOM9WtiM4dYyno",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.2",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.2",
+          "publishedAt": "2026-12-22T15:04:55Z",
+          "name": "v1.12.2"
+        },
+        {
+          "id": "RE_kwDOB_QrUM4dYCU5",
+          "owner": "denoland",
+          "repo": "deno",
+          "tag": "v2.9.10",
+          "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
+          "publishedAt": "2026-12-22T15:00:04Z",
+          "name": "v2.9.10"
+        },
+        {
+          "id": "RE_kwDOCnR4Zc4dYkJ3",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.4.4",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.4.4",
+          "publishedAt": "2026-12-22T14:27:13Z",
+          "name": "v33.4.4"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4dYPCd",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.16.8",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.8",
+          "publishedAt": "2026-12-22T13:30:11Z",
+          "name": "4.16.8"
+        },
+        {
+          "id": "RE_kwDORSib_s4dYORn",
+          "owner": "openclaw",
+          "repo": "acpx",
+          "tag": "v0.27.2",
+          "url": "https://github.com/openclaw/acpx/releases/tag/v0.27.2",
+          "publishedAt": "2026-12-22T13:28:01Z",
+          "name": "v0.27.2"
+        },
+        {
+          "id": "RE_kwDOPAlvYM4dYNVG",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "schema-v1.39.1",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/schema-v1.39.1",
+          "publishedAt": "2026-12-22T13:25:21Z",
+          "name": "Schema v1.39.1"
+        },
+        {
+          "id": "RE_kwDOPAlvYM4dYNUU",
+          "owner": "agentclientprotocol",
+          "repo": "agent-client-protocol",
+          "tag": "v1.26.1",
+          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.26.1",
+          "publishedAt": "2026-12-22T13:25:19Z",
+          "name": "Rust Crate v1.26.1"
+        },
+        {
+          "id": "RE_kwDOVLaI-84dX0tp",
+          "owner": "petamoriken",
+          "repo": "yuzuko",
+          "tag": "v0.6.0",
+          "url": "https://github.com/petamoriken/yuzuko/releases/tag/v0.6.0",
+          "publishedAt": "2026-12-22T12:14:21Z",
+          "name": "v0.6.0"
+        },
+        {
+          "id": "RE_kwDONrCobc4dXjvE",
+          "owner": "made-in-common",
+          "repo": "node-modules-inspector",
+          "tag": "v2.8.0",
+          "url": "https://github.com/made-in-common/node-modules-inspector/releases/tag/v2.8.0",
+          "publishedAt": "2026-12-22T11:34:10Z",
+          "name": "v2.8.0"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4dWsjM",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.16.7",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.7",
+          "publishedAt": "2026-12-22T08:38:09Z",
+          "name": "4.16.7"
+        },
+        {
+          "id": "RE_kwDOCv6UO84ctVmY",
+          "owner": "microsoft",
+          "repo": "PowerToys",
+          "tag": "v0.103.3551",
+          "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551",
+          "publishedAt": "2026-12-22T08:01:18Z",
+          "name": "Release v0.103.3551"
+        },
+        {
+          "id": "RE_kwDOCnR4Zc4dWVwt",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.4.3",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.4.3",
+          "publishedAt": "2026-12-22T07:11:51Z",
+          "name": "v33.4.3"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dWGPq",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.928.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.928.0",
+          "publishedAt": "2026-12-22T06:10:58Z"
+        },
+        {
+          "id": "RE_kwDOA4rpZM4dV-B1",
+          "owner": "outline",
+          "repo": "outline",
+          "tag": "v1.14.1",
+          "url": "https://github.com/outline/outline/releases/tag/v1.14.1",
+          "publishedAt": "2026-12-22T05:28:44Z",
+          "name": "v1.14.1"
+        },
+        {
           "id": "RE_kwDOQvjuaM4dV4tL",
           "owner": "ubugeeei-prod",
           "repo": "vize",
@@ -2421,8 +2546,8 @@
         "releaseHistoryCursor": null
       },
       "outline/outline": {
-        "lastReleaseId": "RE_kwDOA4rpZM4dPnBM",
-        "lastPublishedAt": "2026-12-21T02:56:11Z",
+        "lastReleaseId": "RE_kwDOA4rpZM4dV-B1",
+        "lastPublishedAt": "2026-12-22T05:28:44Z",
         "releaseHistoryCursor": null
       },
       "esmuellert/codediff.nvim": {
@@ -2447,8 +2572,8 @@
         "releaseHistoryCursor": null
       },
       "openclaw/acpx": {
-        "lastReleaseId": "RE_kwDORSib_s4dFA8c",
-        "lastPublishedAt": "2026-12-18T12:21:56Z",
+        "lastReleaseId": "RE_kwDORSib_s4dYORn",
+        "lastPublishedAt": "2026-12-22T13:28:01Z",
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
@@ -2618,8 +2743,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dV4tL",
-        "lastPublishedAt": "2026-12-22T05:03:58Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dWGPq",
+        "lastPublishedAt": "2026-12-22T06:10:58Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2913,8 +3038,8 @@
       "yadm-dev/yadm": {},
       "dahlia/optique": {},
       "agentclientprotocol/agent-client-protocol": {
-        "lastReleaseId": "RE_kwDOPAlvYM4c5oIM",
-        "lastPublishedAt": "2026-12-16T13:44:46Z",
+        "lastReleaseId": "RE_kwDOPAlvYM4dYNVG",
+        "lastPublishedAt": "2026-12-22T13:25:21Z",
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
@@ -3195,8 +3320,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4dItwW",
-        "lastPublishedAt": "2026-12-19T05:59:34Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4dYyno",
+        "lastPublishedAt": "2026-12-22T15:04:55Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -3613,8 +3738,8 @@
         "lastPublishedAt": "2026-01-31T11:24:10Z"
       },
       "denoland/deno": {
-        "lastReleaseId": "RE_kwDOB_QrUM4cK61Q",
-        "lastPublishedAt": "2026-12-09T10:38:30Z",
+        "lastReleaseId": "RE_kwDOB_QrUM4dYCU5",
+        "lastPublishedAt": "2026-12-22T15:00:04Z",
         "releaseHistoryCursor": null
       },
       "go-michi/michi": {},
@@ -3760,8 +3885,8 @@
       },
       "H4kor/fedi-games": {},
       "microsoft/PowerToys": {
-        "lastReleaseId": "RE_kwDOCv6UO84bjIGc",
-        "lastPublishedAt": "2026-12-01T04:59:17Z",
+        "lastReleaseId": "RE_kwDOCv6UO84ctVmY",
+        "lastPublishedAt": "2026-12-22T08:01:18Z",
         "releaseHistoryCursor": null
       },
       "SSlime-s/authjs-traq-sample": {},
@@ -3926,8 +4051,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4dFCX0",
-        "lastPublishedAt": "2026-12-18T12:26:47Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4dYPCd",
+        "lastPublishedAt": "2026-12-22T13:30:11Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4555,8 +4680,8 @@
         "lastPublishedAt": "2026-04-01T15:16:33Z"
       },
       "JanDeDobbeleer/oh-my-posh": {
-        "lastReleaseId": "RE_kwDOCnR4Zc4bvSOC",
-        "lastPublishedAt": "2026-12-01T20:16:58Z",
+        "lastReleaseId": "RE_kwDOCnR4Zc4dYkJ3",
+        "lastPublishedAt": "2026-12-22T14:27:13Z",
         "releaseHistoryCursor": null
       },
       "alyssaxuu/omni": {},
@@ -4818,8 +4943,8 @@
         "releaseHistoryCursor": null
       },
       "petamoriken/yuzuko": {
-        "lastReleaseId": "RE_kwDOVLaI-84dNvAL",
-        "lastPublishedAt": "2026-12-20T15:21:29Z",
+        "lastReleaseId": "RE_kwDOVLaI-84dX0tp",
+        "lastPublishedAt": "2026-12-22T12:14:21Z",
         "releaseHistoryCursor": null
       },
       "nolabs-ai/nono": {
@@ -4859,6 +4984,11 @@
       "mehm8128/mehm8128-weblog": {
         "lastReleaseId": "RE_kwDOHYbZyM4Oucwt",
         "lastPublishedAt": "2025-09-14T05:22:01Z",
+        "releaseHistoryCursor": null
+      },
+      "made-in-common/node-modules-inspector": {
+        "lastPublishedAt": "2026-12-22T11:34:10Z",
+        "lastReleaseId": "RE_kwDONrCobc4dXjvE",
         "releaseHistoryCursor": null
       }
     }
