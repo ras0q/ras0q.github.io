@@ -2354,6 +2354,60 @@
       ],
       "2026-12-22": [
         {
+          "id": "RE_kwDOFOI1Cc4daYGm",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.16.9",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.9",
+          "publishedAt": "2026-12-22T20:02:00Z",
+          "name": "4.16.9"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4daKpW",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.254",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.254",
+          "publishedAt": "2026-12-22T19:21:39Z",
+          "name": "v8.4.254 - Ultralytics 8.4.254 Export YOLO models for Axelera Europa and fix RKNN INT8 accuracy (#27894)"
+        },
+        {
+          "id": "RE_kwDOUNMECc4c3c7n",
+          "owner": "jdx",
+          "repo": "packslip",
+          "tag": "v1.12.2",
+          "url": "https://github.com/jdx/packslip/releases/tag/v1.12.2",
+          "publishedAt": "2026-12-22T17:28:36Z",
+          "name": "v1.12.2: Warn when an install removes previously exported commands"
+        },
+        {
+          "id": "RE_kwDOMtN2Z84dZl1_",
+          "owner": "eyemono-moe",
+          "repo": "streets",
+          "tag": "v1.28.0",
+          "url": "https://github.com/eyemono-moe/streets/releases/tag/v1.28.0",
+          "publishedAt": "2026-12-22T17:26:51Z",
+          "name": "v1.28.0"
+        },
+        {
+          "id": "RE_kwDOH1-qgs4dZYvA",
+          "owner": "jetify-com",
+          "repo": "devbox",
+          "tag": "0.23.2",
+          "url": "https://github.com/jetify-com/devbox/releases/tag/0.23.2",
+          "publishedAt": "2026-12-22T17:20:29Z",
+          "name": "0.23.2"
+        },
+        {
+          "id": "RE_kwDORWiFDM4dZjgZ",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.24",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.24",
+          "publishedAt": "2026-12-22T17:20:02Z",
+          "name": "v2.2.24"
+        },
+        {
           "id": "RE_kwDOM9WtiM4dYyno",
           "owner": "tombi-toml",
           "repo": "tombi",
@@ -2577,8 +2631,8 @@
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
-        "lastReleaseId": "RE_kwDORWiFDM4dP9QK",
-        "lastPublishedAt": "2026-12-21T04:56:30Z",
+        "lastReleaseId": "RE_kwDORWiFDM4dZjgZ",
+        "lastPublishedAt": "2026-12-22T17:20:02Z",
         "releaseHistoryCursor": null
       },
       "Wansmer/symbol-usage.nvim": {},
@@ -3638,8 +3692,8 @@
         "releaseHistoryCursor": null
       },
       "eyemono-moe/streets": {
-        "lastReleaseId": "RE_kwDOMtN2Z84dL0j9",
-        "lastPublishedAt": "2026-12-20T02:24:17Z",
+        "lastReleaseId": "RE_kwDOMtN2Z84dZl1_",
+        "lastPublishedAt": "2026-12-22T17:26:51Z",
         "releaseHistoryCursor": null
       },
       "zama-ai/concrete-ml": {
@@ -4051,8 +4105,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4dYPCd",
-        "lastPublishedAt": "2026-12-22T13:30:11Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4daYGm",
+        "lastPublishedAt": "2026-12-22T20:02:00Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4061,8 +4115,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dVXpj",
-        "lastPublishedAt": "2026-12-22T02:10:10Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4daKpW",
+        "lastPublishedAt": "2026-12-22T19:21:39Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4432,8 +4486,8 @@
         "releaseHistoryCursor": null
       },
       "jetify-com/devbox": {
-        "lastReleaseId": "RE_kwDOH1-qgs4c0p32",
-        "lastPublishedAt": "2026-12-15T17:23:56Z",
+        "lastReleaseId": "RE_kwDOH1-qgs4dZYvA",
+        "lastPublishedAt": "2026-12-22T17:20:29Z",
         "releaseHistoryCursor": null
       },
       "fedibird/mastodon": {},
@@ -4871,8 +4925,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/packslip": {
-        "lastReleaseId": "RE_kwDOUNMECc4cR3_X",
-        "lastPublishedAt": "2026-12-15T07:28:37Z",
+        "lastReleaseId": "RE_kwDOUNMECc4c3c7n",
+        "lastPublishedAt": "2026-12-22T17:28:36Z",
         "releaseHistoryCursor": null
       },
       "getsentry/MobileBuildMCP": {
@@ -4987,8 +5041,8 @@
         "releaseHistoryCursor": null
       },
       "made-in-common/node-modules-inspector": {
-        "lastPublishedAt": "2026-12-22T11:34:10Z",
         "lastReleaseId": "RE_kwDONrCobc4dXjvE",
+        "lastPublishedAt": "2026-12-22T11:34:10Z",
         "releaseHistoryCursor": null
       }
     }
