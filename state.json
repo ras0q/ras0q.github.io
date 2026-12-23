@@ -2273,6 +2273,149 @@
       ],
       "2026-12-23": [
         {
+          "id": "RE_kwDOTPb-Hc4dhAi0",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.5.2",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.5.2",
+          "publishedAt": "2026-12-23T20:30:50Z",
+          "name": "pixel v0.5.2"
+        },
+        {
+          "id": "RE_kwDONvYw484dg8Cq",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/vite-plugin@1.0.0-rc.6",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/vite-plugin%401.0.0-rc.6",
+          "publishedAt": "2026-12-23T20:14:41Z",
+          "name": "@arkenv/vite-plugin@1.0.0-rc.6"
+        },
+        {
+          "id": "RE_kwDONvYw484dg8B9",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/rsbuild-plugin@1.0.0-rc.6",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/rsbuild-plugin%401.0.0-rc.6",
+          "publishedAt": "2026-12-23T20:14:38Z",
+          "name": "@arkenv/rsbuild-plugin@1.0.0-rc.6"
+        },
+        {
+          "id": "RE_kwDONvYw484dg8A-",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nuxt@1.0.0-rc.6",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nuxt%401.0.0-rc.6",
+          "publishedAt": "2026-12-23T20:14:35Z",
+          "name": "@arkenv/nuxt@1.0.0-rc.6"
+        },
+        {
+          "id": "RE_kwDONvYw484dg8AU",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nextjs@1.0.0-rc.6",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nextjs%401.0.0-rc.6",
+          "publishedAt": "2026-12-23T20:14:32Z",
+          "name": "@arkenv/nextjs@1.0.0-rc.6"
+        },
+        {
+          "id": "RE_kwDONvYw484dg7_m",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/fumadocs-ui@1.0.0-rc.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/fumadocs-ui%401.0.0-rc.2",
+          "publishedAt": "2026-12-23T20:14:29Z",
+          "name": "@arkenv/fumadocs-ui@1.0.0-rc.2"
+        },
+        {
+          "id": "RE_kwDONvYw484dg7-x",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/bun-plugin@1.0.0-rc.6",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/bun-plugin%401.0.0-rc.6",
+          "publishedAt": "2026-12-23T20:14:26Z",
+          "name": "@arkenv/bun-plugin@1.0.0-rc.6"
+        },
+        {
+          "id": "RE_kwDOC4Nl584dgjdN",
+          "owner": "sqlc-dev",
+          "repo": "sqlc",
+          "tag": "v1.32.0",
+          "url": "https://github.com/sqlc-dev/sqlc/releases/tag/v1.32.0",
+          "publishedAt": "2026-12-23T18:52:03Z",
+          "name": "v1.32.0"
+        },
+        {
+          "id": "RE_kwDOIIPL1M4dgXLs",
+          "owner": "webpro-nl",
+          "repo": "knip",
+          "tag": "knip@6.58.0",
+          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.58.0",
+          "publishedAt": "2026-12-23T18:13:35Z",
+          "name": "Release 6.58.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4dgTi7",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.16",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.16",
+          "publishedAt": "2026-12-23T18:13:07Z",
+          "name": "v2026.12.16: Task daemon lifecycle, project-only task tools, bootstrap skip/on_change, and distro-aware auto_env"
+        },
+        {
+          "id": "RE_kwDOPyZEpc4dgWQx",
+          "owner": "microsoft",
+          "repo": "apm",
+          "tag": "v1.0.1",
+          "url": "https://github.com/microsoft/apm/releases/tag/v1.0.1",
+          "publishedAt": "2026-12-23T18:11:00Z",
+          "name": "v1.0.1"
+        },
+        {
+          "id": "RE_kwDOGvUVTs4dgQzD",
+          "owner": "nitrojs",
+          "repo": "nitro",
+          "tag": "v3.0.26122300",
+          "url": "https://github.com/nitrojs/nitro/releases/tag/v3.0.26122300",
+          "publishedAt": "2026-12-23T17:53:29Z",
+          "name": "v3.0.26122300"
+        },
+        {
+          "id": "RE_kwDOFNWFc84df53r",
+          "owner": "obsidian-tasks-group",
+          "repo": "obsidian-tasks",
+          "tag": "8.8.0",
+          "url": "https://github.com/obsidian-tasks-group/obsidian-tasks/releases/tag/8.8.0",
+          "publishedAt": "2026-12-23T16:48:33Z",
+          "name": "8.8.0: Edit Task Modal supports links, tags and formatting - and add Date-editing commands"
+        },
+        {
+          "id": "RE_kwDOOfp6ts4df4V_",
+          "owner": "nickjvandyke",
+          "repo": "eslint-plugin-react-you-might-not-need-an-effect",
+          "tag": "v1.4.1",
+          "url": "https://github.com/nickjvandyke/eslint-plugin-react-you-might-not-need-an-effect/releases/tag/v1.4.1",
+          "publishedAt": "2026-12-23T16:36:46Z",
+          "name": "v1.4.1"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4dfsn0",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.17.0",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.17.0",
+          "publishedAt": "2026-12-23T16:01:23Z",
+          "name": "4.17.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dfkfn",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.932.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.932.0",
+          "publishedAt": "2026-12-23T15:44:37Z"
+        },
+        {
           "id": "RE_kwDOAcxRo84dfZ90",
           "owner": "maruel",
           "repo": "panicparse",
@@ -2521,8 +2664,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/apm": {
-        "lastReleaseId": "RE_kwDOPyZEpc4dHCrc",
-        "lastPublishedAt": "2026-12-18T19:35:12Z",
+        "lastReleaseId": "RE_kwDOPyZEpc4dgWQx",
+        "lastPublishedAt": "2026-12-23T18:11:00Z",
         "releaseHistoryCursor": null
       },
       "leochiu-a/slidev-workspace": {
@@ -2580,8 +2723,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dem2d",
-        "lastPublishedAt": "2026-12-23T12:45:31Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dfkfn",
+        "lastPublishedAt": "2026-12-23T15:44:37Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2647,8 +2790,8 @@
         "releaseHistoryCursor": null
       },
       "nitrojs/nitro": {
-        "lastReleaseId": "RE_kwDOGvUVTs4dSvpg",
-        "lastPublishedAt": "2026-12-21T15:49:22Z",
+        "lastReleaseId": "RE_kwDOGvUVTs4dgQzD",
+        "lastPublishedAt": "2026-12-23T17:53:29Z",
         "releaseHistoryCursor": null
       },
       "openresponses/openresponses": {},
@@ -2806,14 +2949,14 @@
       },
       "abap34/theke": {},
       "nickjvandyke/eslint-plugin-react-you-might-not-need-an-effect": {
-        "lastReleaseId": "RE_kwDOOfp6ts4b5My_",
-        "lastPublishedAt": "2026-12-03T15:52:01Z",
+        "lastReleaseId": "RE_kwDOOfp6ts4df4V_",
+        "lastPublishedAt": "2026-12-23T16:36:46Z",
         "releaseHistoryCursor": null
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484dUt06",
-        "lastPublishedAt": "2026-12-21T22:48:51Z",
+        "lastReleaseId": "RE_kwDONvYw484dg8Cq",
+        "lastPublishedAt": "2026-12-23T20:14:41Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -2857,8 +3000,8 @@
         "releaseHistoryCursor": null
       },
       "webpro-nl/knip": {
-        "lastReleaseId": "RE_kwDOIIPL1M4dJxmp",
-        "lastPublishedAt": "2026-12-19T13:15:43Z",
+        "lastReleaseId": "RE_kwDOIIPL1M4dgXLs",
+        "lastPublishedAt": "2026-12-23T18:13:35Z",
         "releaseHistoryCursor": null
       },
       "mmulet/term.everything": {},
@@ -3455,8 +3598,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4dURgw",
-        "lastPublishedAt": "2026-12-21T21:12:11Z",
+        "lastReleaseId": "RE_kwDOIvux3s4dgTi7",
+        "lastPublishedAt": "2026-12-23T18:13:07Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3759,8 +3902,9 @@
         "lastPublishedAt": "2025-12-24T09:14:13Z"
       },
       "sqlc-dev/sqlc": {
-        "lastReleaseId": "RE_kwDOC4Nl584SnQnN",
-        "lastPublishedAt": "2026-04-22T14:55:41Z"
+        "lastReleaseId": "RE_kwDOC4Nl584dgjdN",
+        "lastPublishedAt": "2026-12-23T18:52:03Z",
+        "releaseHistoryCursor": null
       },
       "m-mizutani/goerr": {
         "lastReleaseId": "RE_kwDOFT6bHs4QzuhK",
@@ -3805,8 +3949,8 @@
       "egonelbre/gophers": {},
       "golang/proposal": {},
       "obsidian-tasks-group/obsidian-tasks": {
-        "lastReleaseId": "RE_kwDOFNWFc84bU1iT",
-        "lastPublishedAt": "2026-11-25T17:57:02Z",
+        "lastReleaseId": "RE_kwDOFNWFc84df53r",
+        "lastPublishedAt": "2026-12-23T16:48:33Z",
         "releaseHistoryCursor": null
       },
       "utterance/utterances": {},
@@ -3888,8 +4032,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4dbAig",
-        "lastPublishedAt": "2026-12-22T22:18:33Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4dfsn0",
+        "lastPublishedAt": "2026-12-23T16:01:23Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4805,8 +4949,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dUuAV",
-        "lastPublishedAt": "2026-12-21T22:49:39Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dhAi0",
+        "lastPublishedAt": "2026-12-23T20:30:50Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
