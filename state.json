@@ -2273,6 +2273,66 @@
       ],
       "2026-12-23": [
         {
+          "id": "RE_kwDOAcxRo84dfZ90",
+          "owner": "maruel",
+          "repo": "panicparse",
+          "tag": "v2.6.0",
+          "url": "https://github.com/maruel/panicparse/releases/tag/v2.6.0",
+          "publishedAt": "2026-12-23T15:07:35Z",
+          "name": "v2.6.0"
+        },
+        {
+          "id": "RE_kwDOGNEXps4dfEbb",
+          "owner": "vrtmrz",
+          "repo": "obsidian-livesync",
+          "tag": "1.0.58",
+          "url": "https://github.com/vrtmrz/obsidian-livesync/releases/tag/1.0.58",
+          "publishedAt": "2026-12-23T14:18:20Z",
+          "name": "1.0.58"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4dewMj",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.3",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.3",
+          "publishedAt": "2026-12-23T13:07:21Z",
+          "name": "v1.12.3"
+        },
+        {
+          "id": "RE_kwDOPn2YWs4deq2H",
+          "owner": "docker",
+          "repo": "docker-agent",
+          "tag": "v1.174.0",
+          "url": "https://github.com/docker/docker-agent/releases/tag/v1.174.0",
+          "publishedAt": "2026-12-23T12:51:18Z",
+          "name": "v1.174.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dem2d",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.931.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.931.0",
+          "publishedAt": "2026-12-23T12:45:31Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4ddhli",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.930.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.930.0",
+          "publishedAt": "2026-12-23T09:02:15Z"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dc1Oy",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.929.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.929.0",
+          "publishedAt": "2026-12-23T06:16:37Z"
+        },
+        {
           "id": "RE_kwDOMRmaUs4dblud",
           "owner": "amnweb",
           "repo": "yasb",
@@ -2520,8 +2580,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dWGPq",
-        "lastPublishedAt": "2026-12-22T06:10:58Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dem2d",
+        "lastPublishedAt": "2026-12-23T12:45:31Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2762,8 +2822,8 @@
         "releaseHistoryCursor": null
       },
       "docker/docker-agent": {
-        "lastReleaseId": "RE_kwDOPn2YWs4dHvp8",
-        "lastPublishedAt": "2026-12-18T22:54:18Z",
+        "lastReleaseId": "RE_kwDOPn2YWs4deq2H",
+        "lastPublishedAt": "2026-12-23T12:51:18Z",
         "releaseHistoryCursor": null
       },
       "apple/swift-homomorphic-encryption": {
@@ -3097,8 +3157,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4dYyno",
-        "lastPublishedAt": "2026-12-22T15:04:55Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4dewMj",
+        "lastPublishedAt": "2026-12-23T13:07:21Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -3970,8 +4030,8 @@
         "lastPublishedAt": "2024-03-07T07:09:53Z"
       },
       "vrtmrz/obsidian-livesync": {
-        "lastReleaseId": "RE_kwDOGNEXps4dEx13",
-        "lastPublishedAt": "2026-12-18T12:47:40Z",
+        "lastReleaseId": "RE_kwDOGNEXps4dfEbb",
+        "lastPublishedAt": "2026-12-23T14:18:20Z",
         "releaseHistoryCursor": null
       },
       "gtjamesa/obsidian-livesync": {},
@@ -4227,8 +4287,9 @@
         "releaseHistoryCursor": null
       },
       "maruel/panicparse": {
-        "lastReleaseId": "RE_kwDOAcxRo84LNm_6",
-        "lastPublishedAt": "2024-11-29T00:33:13Z"
+        "lastReleaseId": "RE_kwDOAcxRo84dfZ90",
+        "lastPublishedAt": "2026-12-23T15:07:35Z",
+        "releaseHistoryCursor": null
       },
       "marp-team/marp": {},
       "go-rel/rel": {
