@@ -2,347 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "days": {
-      "2026-12-15": [
-        {
-          "id": "RE_kwDOOzc9Ss4c2a7k",
-          "owner": "apple",
-          "repo": "container",
-          "tag": "1.8.0",
-          "url": "https://github.com/apple/container/releases/tag/1.8.0",
-          "publishedAt": "2026-12-15T23:47:36Z",
-          "name": "1.8.0"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4c2Y3k",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v0.42.0",
-          "url": "https://github.com/microsoft/apm/releases/tag/v0.42.0",
-          "publishedAt": "2026-12-15T23:15:29Z",
-          "name": "v0.42.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84c18Bd",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arkregex@0.0.26",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.26",
-          "publishedAt": "2026-12-15T21:19:29Z",
-          "name": "arkregex@0.0.26"
-        },
-        {
-          "id": "RE_kwDOC4NVf84c18BH",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fast-check@0.0.32",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.32",
-          "publishedAt": "2026-12-15T21:19:28Z",
-          "name": "@ark/fast-check@0.0.32"
-        },
-        {
-          "id": "RE_kwDOC4NVf84c18A4",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/attest@0.59.11",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.11",
-          "publishedAt": "2026-12-15T21:19:27Z",
-          "name": "@ark/attest@0.59.11"
-        },
-        {
-          "id": "RE_kwDOC4NVf84c18Ak",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fs@0.57.10",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.10",
-          "publishedAt": "2026-12-15T21:19:26Z",
-          "name": "@ark/fs@0.57.10"
-        },
-        {
-          "id": "RE_kwDOC4NVf84c18AU",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/aot@3.0.10",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.10",
-          "publishedAt": "2026-12-15T21:19:25Z",
-          "name": "@ark/aot@3.0.10"
-        },
-        {
-          "id": "RE_kwDOObWEYM4c17Fm",
-          "owner": "google-gemini",
-          "repo": "gemini-cli",
-          "tag": "v0.74.0",
-          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
-          "publishedAt": "2026-12-15T21:16:30Z",
-          "name": "Release v0.74.0"
-        },
-        {
-          "id": "RE_kwDOTPb-Hc4c1jcz",
-          "owner": "zenbu-labs",
-          "repo": "terminal-browser",
-          "tag": "pixel-v0.4.28",
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.28",
-          "publishedAt": "2026-12-15T19:55:52Z",
-          "name": "pixel v0.4.28"
-        },
-        {
-          "id": "RE_kwDOD48kk84c1hI2",
-          "owner": "pointfreeco",
-          "repo": "swift-composable-architecture",
-          "tag": "1.27.0",
-          "url": "https://github.com/pointfreeco/swift-composable-architecture/releases/tag/1.27.0",
-          "publishedAt": "2026-12-15T19:47:45Z",
-          "name": "1.27.0"
-        },
-        {
-          "id": "RE_kwDOEPtVfM4cweYD",
-          "owner": "pamburus",
-          "repo": "hl",
-          "tag": "v0.36.8",
-          "url": "https://github.com/pamburus/hl/releases/tag/v0.36.8",
-          "publishedAt": "2026-12-15T19:20:16Z",
-          "name": "v0.36.8"
-        },
-        {
-          "id": "RE_kwDOO2B60c4c0-a2",
-          "owner": "anareaty",
-          "repo": "pretty-properties",
-          "tag": "2.3.7",
-          "url": "https://github.com/anareaty/pretty-properties/releases/tag/2.3.7",
-          "publishedAt": "2026-12-15T17:52:59Z",
-          "name": "2.3.7"
-        },
-        {
-          "id": "RE_kwDOH1-qgs4c0p32",
-          "owner": "jetify-com",
-          "repo": "devbox",
-          "tag": "0.23.1",
-          "url": "https://github.com/jetify-com/devbox/releases/tag/0.23.1",
-          "publishedAt": "2026-12-15T17:23:56Z",
-          "name": "0.23.1"
-        },
-        {
-          "id": "RE_kwDOBDf5XM4c0zHk",
-          "owner": "Foundry376",
-          "repo": "Mailspring",
-          "tag": "2.0.2",
-          "url": "https://github.com/Foundry376/Mailspring/releases/tag/2.0.2",
-          "publishedAt": "2026-12-15T17:20:18Z",
-          "name": "2.0.2"
-        },
-        {
-          "id": "RE_kwDOBlwsqc4c0x-N",
-          "owner": "air-verse",
-          "repo": "air",
-          "tag": "v1.67.7",
-          "url": "https://github.com/air-verse/air/releases/tag/v1.67.7",
-          "publishedAt": "2026-12-15T17:13:55Z",
-          "name": "v1.67.7"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4c0iIY",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.2",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.2",
-          "publishedAt": "2026-12-15T16:26:35Z",
-          "name": "4.16.2"
-        },
-        {
-          "id": "RE_kwDOCd2s284cz3MG",
-          "owner": "emilk",
-          "repo": "egui",
-          "tag": "0.38.1",
-          "url": "https://github.com/emilk/egui/releases/tag/0.38.1",
-          "publishedAt": "2026-12-15T14:28:48Z",
-          "name": "0.38.1 - wgpu screenshot fixes"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4czr5C",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.912.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.912.0",
-          "publishedAt": "2026-12-15T14:02:46Z"
-        },
-        {
-          "id": "RE_kwDOQ5Wxys4czfAH",
-          "owner": "microsoft",
-          "repo": "copilot-sdk",
-          "tag": "v2.0.14",
-          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.14",
-          "publishedAt": "2026-12-15T13:18:18Z",
-          "name": "v2.0.14"
-        },
-        {
-          "id": "RE_kwDOJl1IZM4czWjN",
-          "owner": "nikitabobko",
-          "repo": "AeroSpace",
-          "tag": "v0.22.2-Beta",
-          "url": "https://github.com/nikitabobko/AeroSpace/releases/tag/v0.22.2-Beta",
-          "publishedAt": "2026-12-15T12:53:14Z"
-        },
-        {
-          "id": "RE_kwDOIvux3s4cy6fC",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.9",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.9",
-          "publishedAt": "2026-12-15T11:30:45Z",
-          "name": "v2026.12.9: Task retries and matrix runs, `mise sbom`, `mise upgrade --pr`, and completions for any tool"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4cyhHm",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.1",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.1",
-          "publishedAt": "2026-12-15T10:03:27Z",
-          "name": "4.16.1"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cyUyH",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arkregex@0.0.25",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.25",
-          "publishedAt": "2026-12-15T09:26:40Z",
-          "name": "arkregex@0.0.25"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cyUx1",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fast-check@0.0.31",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.31",
-          "publishedAt": "2026-12-15T09:26:39Z",
-          "name": "@ark/fast-check@0.0.31"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cyUxd",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/attest@0.59.10",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.10",
-          "publishedAt": "2026-12-15T09:26:38Z",
-          "name": "@ark/attest@0.59.10"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cyUxQ",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fs@0.57.9",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.9",
-          "publishedAt": "2026-12-15T09:26:37Z",
-          "name": "@ark/fs@0.57.9"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cyUwz",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/aot@3.0.9",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.9",
-          "publishedAt": "2026-12-15T09:26:36Z",
-          "name": "@ark/aot@3.0.9"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4cyCTt",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v0.41.0",
-          "url": "https://github.com/microsoft/apm/releases/tag/v0.41.0",
-          "publishedAt": "2026-12-15T08:20:40Z",
-          "name": "v0.41.0"
-        },
-        {
-          "id": "RE_kwDOUNMECc4cR3_X",
-          "owner": "jdx",
-          "repo": "packslip",
-          "tag": "v1.12.1",
-          "url": "https://github.com/jdx/packslip/releases/tag/v1.12.1",
-          "publishedAt": "2026-12-15T07:28:37Z",
-          "name": "v1.12.1: Shell completion picks up usage-rs 7.6.0 path fixes"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4cxaFR",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.911.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.911.0",
-          "publishedAt": "2026-12-15T05:24:00Z"
-        },
-        {
-          "id": "RE_kwDOFYUYQs4cxXQV",
-          "owner": "slidevjs",
-          "repo": "slidev",
-          "tag": "v53.4.0",
-          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.4.0",
-          "publishedAt": "2026-12-15T05:01:51Z",
-          "name": "v53.4.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cxReu",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arkregex@0.0.24",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.24",
-          "publishedAt": "2026-12-15T04:29:21Z",
-          "name": "arkregex@0.0.24"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cxRei",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fast-check@0.0.30",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.30",
-          "publishedAt": "2026-12-15T04:29:20Z",
-          "name": "@ark/fast-check@0.0.30"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cxReb",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/attest@0.59.9",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.9",
-          "publishedAt": "2026-12-15T04:29:19Z",
-          "name": "@ark/attest@0.59.9"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cxReP",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fs@0.57.8",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.8",
-          "publishedAt": "2026-12-15T04:29:18Z",
-          "name": "@ark/fs@0.57.8"
-        },
-        {
-          "id": "RE_kwDOC4NVf84cxReB",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/aot@3.0.8",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.8",
-          "publishedAt": "2026-12-15T04:29:17Z",
-          "name": "@ark/aot@3.0.8"
-        },
-        {
-          "id": "RE_kwDOAcjBfM4cw8if",
-          "owner": "fluent",
-          "repo": "fluent-bit",
-          "tag": "v5.2.2",
-          "url": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.2",
-          "publishedAt": "2026-12-15T02:38:27Z",
-          "name": "Fluent Bit 5.2.2"
-        }
-      ],
       "2026-12-16": [
         {
           "id": "RE_kwDOKn_9Y84c8g7P",
@@ -2354,6 +2022,50 @@
       ],
       "2026-12-22": [
         {
+          "id": "RE_kwDOGkmMps4dbexm",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.3.1",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.3.1",
+          "publishedAt": "2026-12-22T23:45:10Z",
+          "name": "4.3.1"
+        },
+        {
+          "id": "RE_kwDOF9Sih84dbXTt",
+          "owner": "aquaproj",
+          "repo": "aqua",
+          "tag": "v2.66.7",
+          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.7",
+          "publishedAt": "2026-12-22T23:19:53Z"
+        },
+        {
+          "id": "RE_kwDOK-QCA84dbR5I",
+          "owner": "olimorris",
+          "repo": "codecompanion.nvim",
+          "tag": "v20.7.0",
+          "url": "https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.7.0",
+          "publishedAt": "2026-12-22T23:02:38Z",
+          "name": "v20.7.0"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4dbAig",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.16.10",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.10",
+          "publishedAt": "2026-12-22T22:18:33Z",
+          "name": "4.16.10"
+        },
+        {
+          "id": "RE_kwDOD6MHws4dZMeT",
+          "owner": "obsidianmd",
+          "repo": "obsidian-releases",
+          "tag": "v1.16.2",
+          "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
+          "publishedAt": "2026-12-22T21:52:36Z",
+          "name": "1.16.2"
+        },
+        {
           "id": "RE_kwDOFOI1Cc4daYGm",
           "owner": "vslinko",
           "repo": "obsidian-outliner",
@@ -2557,6 +2269,17 @@
           "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.253",
           "publishedAt": "2026-12-22T02:10:10Z",
           "name": "v8.4.253 - ultralytics 8.4.253 Native YOLO26-OCR and hybrid PDF support (#27863)"
+        }
+      ],
+      "2026-12-23": [
+        {
+          "id": "RE_kwDOMRmaUs4dblud",
+          "owner": "amnweb",
+          "repo": "yasb",
+          "tag": "v2.1.0",
+          "url": "https://github.com/amnweb/yasb/releases/tag/v2.1.0",
+          "publishedAt": "2026-12-23T00:13:19Z",
+          "name": "v2.1.0"
         }
       ]
     }
@@ -3137,8 +2860,8 @@
         "lastPublishedAt": "2026-04-02T16:28:05Z"
       },
       "olimorris/codecompanion.nvim": {
-        "lastReleaseId": "RE_kwDOK-QCA84coEPx",
-        "lastPublishedAt": "2026-12-13T09:37:52Z",
+        "lastReleaseId": "RE_kwDOK-QCA84dbR5I",
+        "lastPublishedAt": "2026-12-22T23:02:38Z",
         "releaseHistoryCursor": null
       },
       "agentsmd/agents.md": {},
@@ -3754,8 +3477,8 @@
       },
       "WinterTC55/proposal-minimum-common-api": {},
       "amnweb/yasb": {
-        "lastReleaseId": "RE_kwDOMRmaUs4ba-dm",
-        "lastPublishedAt": "2026-11-27T01:26:21Z",
+        "lastReleaseId": "RE_kwDOMRmaUs4dblud",
+        "lastPublishedAt": "2026-12-23T00:13:19Z",
         "releaseHistoryCursor": null
       },
       "3b1b/manim": {
@@ -4030,8 +3753,8 @@
       "hijiki51/thesis": {},
       "sheepla/sheepla": {},
       "obsidianmd/obsidian-releases": {
-        "lastReleaseId": "RE_kwDOD6MHws4aaOms",
-        "lastPublishedAt": "2026-11-12T15:43:18Z",
+        "lastReleaseId": "RE_kwDOD6MHws4dZMeT",
+        "lastPublishedAt": "2026-12-22T21:52:36Z",
         "releaseHistoryCursor": null
       },
       "j0k3r/banditore": {
@@ -4105,8 +3828,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4daYGm",
-        "lastPublishedAt": "2026-12-22T20:02:00Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4dbAig",
+        "lastPublishedAt": "2026-12-22T22:18:33Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -4141,8 +3864,8 @@
         "lastPublishedAt": "2025-12-31T12:07:55Z"
       },
       "aquaproj/aqua": {
-        "lastReleaseId": "RE_kwDOF9Sih84dJ_Ey",
-        "lastPublishedAt": "2026-12-19T14:31:17Z",
+        "lastReleaseId": "RE_kwDOF9Sih84dbXTt",
+        "lastPublishedAt": "2026-12-22T23:19:53Z",
         "releaseHistoryCursor": null
       },
       "ikasam/yaml_cv": {},
@@ -4253,8 +3976,8 @@
       },
       "gtjamesa/obsidian-livesync": {},
       "Quorafind/Obsidian-Thino": {
-        "lastReleaseId": "RE_kwDOGkmMps4dRKML",
-        "lastPublishedAt": "2026-12-21T10:30:40Z",
+        "lastReleaseId": "RE_kwDOGkmMps4dbexm",
+        "lastPublishedAt": "2026-12-22T23:45:10Z",
         "releaseHistoryCursor": null
       },
       "halostatue/fish-direnv": {},
