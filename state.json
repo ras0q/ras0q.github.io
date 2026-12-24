@@ -1849,6 +1849,120 @@
       ],
       "2026-12-24": [
         {
+          "id": "RE_kwDOAaBvc84dlE_5",
+          "owner": "asdf-vm",
+          "repo": "asdf",
+          "tag": "v0.20.3",
+          "url": "https://github.com/asdf-vm/asdf/releases/tag/v0.20.3",
+          "publishedAt": "2026-12-24T15:02:39Z",
+          "name": "v0.20.3"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dkuhA",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.935.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.935.0",
+          "publishedAt": "2026-12-24T14:00:22Z"
+        },
+        {
+          "id": "RE_kwDOOt6mSM4dkmSf",
+          "owner": "charmbracelet",
+          "repo": "crush",
+          "tag": "v1.2.0",
+          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.0",
+          "publishedAt": "2026-12-24T13:12:28Z",
+          "name": "v1.2.0"
+        },
+        {
+          "id": "RE_kwDOJCIvuc4dkkUP",
+          "owner": "skiptools",
+          "repo": "skip",
+          "tag": "1.9.28",
+          "url": "https://github.com/skiptools/skip/releases/tag/1.9.28",
+          "publishedAt": "2026-12-24T13:04:37Z",
+          "name": "1.9.28"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dkMYj",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.934.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.934.0",
+          "publishedAt": "2026-12-24T11:50:34Z"
+        },
+        {
+          "id": "RE_kwDOE4ox_c4dkJgY",
+          "owner": "hummingbird-project",
+          "repo": "hummingbird",
+          "tag": "2.30.0",
+          "url": "https://github.com/hummingbird-project/hummingbird/releases/tag/2.30.0",
+          "publishedAt": "2026-12-24T11:22:01Z",
+          "name": "v2.30.0"
+        },
+        {
+          "id": "RE_kwDOE4c3is4dkFgK",
+          "owner": "mantinedev",
+          "repo": "mantine",
+          "tag": "9.9.2",
+          "url": "https://github.com/mantinedev/mantine/releases/tag/9.9.2",
+          "publishedAt": "2026-12-24T11:07:16Z",
+          "name": "9.9.2"
+        },
+        {
+          "id": "RE_kwDOGkmMps4djlC7",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.3.2",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.3.2",
+          "publishedAt": "2026-12-24T09:06:16Z",
+          "name": "4.3.2"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4djbcL",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v7.27.0",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.27.0",
+          "publishedAt": "2026-12-24T08:27:39Z",
+          "name": "v7.27.0"
+        },
+        {
+          "id": "RE_kwDOHG9FN84djM_K",
+          "owner": "motoki317",
+          "repo": "sc",
+          "tag": "v1.8.3",
+          "url": "https://github.com/motoki317/sc/releases/tag/v1.8.3",
+          "publishedAt": "2026-12-24T07:26:22Z",
+          "name": "v1.8.3"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4djE8k",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v0.933.0",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.933.0",
+          "publishedAt": "2026-12-24T06:57:04Z"
+        },
+        {
+          "id": "RE_kwDOI2v4zc4djBsB",
+          "owner": "pionxzh",
+          "repo": "wakaru",
+          "tag": "v1.19.0",
+          "url": "https://github.com/pionxzh/wakaru/releases/tag/v1.19.0",
+          "publishedAt": "2026-12-24T06:33:35Z",
+          "name": "v1.19.0"
+        },
+        {
+          "id": "RE_kwDOIeNf4s4di8gZ",
+          "owner": "folke",
+          "repo": "lazy.nvim",
+          "tag": "v11.17.6",
+          "url": "https://github.com/folke/lazy.nvim/releases/tag/v11.17.6",
+          "publishedAt": "2026-12-24T06:08:32Z",
+          "name": "v11.17.6"
+        },
+        {
           "id": "RE_kwDORSib_s4dimMR",
           "owner": "openclaw",
           "repo": "acpx",
@@ -1986,8 +2100,8 @@
         "releaseHistoryCursor": null
       },
       "pionxzh/wakaru": {
-        "lastReleaseId": "RE_kwDOI2v4zc4b-JO7",
-        "lastPublishedAt": "2026-12-04T14:32:23Z",
+        "lastReleaseId": "RE_kwDOI2v4zc4djBsB",
+        "lastPublishedAt": "2026-12-24T06:33:35Z",
         "releaseHistoryCursor": null
       },
       "Akifyss/obsidian-border": {
@@ -2132,8 +2246,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dfkfn",
-        "lastPublishedAt": "2026-12-23T15:44:37Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dkuhA",
+        "lastPublishedAt": "2026-12-24T14:00:22Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2278,8 +2392,8 @@
       "nostr-protocol/nips": {},
       "t3tra-dev/MoZuku": {},
       "charmbracelet/crush": {
-        "lastReleaseId": "RE_kwDOOt6mSM4dAquj",
-        "lastPublishedAt": "2026-12-17T16:55:50Z",
+        "lastReleaseId": "RE_kwDOOt6mSM4dkmSf",
+        "lastPublishedAt": "2026-12-24T13:12:28Z",
         "releaseHistoryCursor": null
       },
       "mrjones2014/smart-splits.nvim": {
@@ -3162,8 +3276,8 @@
       },
       "nerdsupremacist/memes": {},
       "hummingbird-project/hummingbird": {
-        "lastReleaseId": "RE_kwDOE4ox_c4a4_Ef",
-        "lastPublishedAt": "2026-11-19T09:51:24Z",
+        "lastReleaseId": "RE_kwDOE4ox_c4dkJgY",
+        "lastPublishedAt": "2026-12-24T11:22:01Z",
         "releaseHistoryCursor": null
       },
       "darlinghq/darling": {
@@ -3268,8 +3382,8 @@
       "cp-20/dotfiles": {},
       "pikachu0310/metamorphic-mastery-server": {},
       "skiptools/skip": {
-        "lastReleaseId": "RE_kwDOJCIvuc4c8vt1",
-        "lastPublishedAt": "2026-12-17T01:15:56Z",
+        "lastReleaseId": "RE_kwDOJCIvuc4dkkUP",
+        "lastPublishedAt": "2026-12-24T13:04:37Z",
         "releaseHistoryCursor": null
       },
       "H4kor/fedi-games": {},
@@ -3537,8 +3651,9 @@
       "SerialLain3170/AwesomeAnimeResearch": {},
       "nvim-treesitter/nvim-treesitter": {},
       "folke/lazy.nvim": {
-        "lastReleaseId": "RE_kwDOIeNf4s4Pgj-S",
-        "lastPublishedAt": "2025-11-06T09:27:15Z"
+        "lastReleaseId": "RE_kwDOIeNf4s4di8gZ",
+        "lastPublishedAt": "2026-12-24T06:08:32Z",
+        "releaseHistoryCursor": null
       },
       "ralish/PSWinGlue": {},
       "pixiv/ios-tutorial": {},
@@ -3589,8 +3704,8 @@
       },
       "gtjamesa/obsidian-livesync": {},
       "Quorafind/Obsidian-Thino": {
-        "lastReleaseId": "RE_kwDOGkmMps4dbexm",
-        "lastPublishedAt": "2026-12-22T23:45:10Z",
+        "lastReleaseId": "RE_kwDOGkmMps4djlC7",
+        "lastPublishedAt": "2026-12-24T09:06:16Z",
         "releaseHistoryCursor": null
       },
       "halostatue/fish-direnv": {},
@@ -3700,8 +3815,8 @@
       "toshusai/one": {},
       "twitter/the-algorithm": {},
       "mantinedev/mantine": {
-        "lastReleaseId": "RE_kwDOE4c3is4ca2LK",
-        "lastPublishedAt": "2026-12-10T14:30:19Z",
+        "lastReleaseId": "RE_kwDOE4c3is4dkFgK",
+        "lastPublishedAt": "2026-12-24T11:07:16Z",
         "releaseHistoryCursor": null
       },
       "mgechev/revive": {
@@ -4042,8 +4157,9 @@
         "lastPublishedAt": "2022-03-31T03:08:55Z"
       },
       "motoki317/sc": {
-        "lastReleaseId": "RE_kwDOHG9FN84MRUk-",
-        "lastPublishedAt": "2025-03-14T14:38:07Z"
+        "lastReleaseId": "RE_kwDOHG9FN84djM_K",
+        "lastPublishedAt": "2026-12-24T07:26:22Z",
+        "releaseHistoryCursor": null
       },
       "OpenWonderLabs/homebridge-switchbot": {
         "lastReleaseId": "RE_kwDOF0rAvc4bfnNa",
@@ -4118,8 +4234,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4dNdeO",
-        "lastPublishedAt": "2026-12-20T13:53:16Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4djbcL",
+        "lastPublishedAt": "2026-12-24T08:27:39Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
@@ -4205,8 +4321,8 @@
         "lastPublishedAt": "2023-06-13T08:58:08Z"
       },
       "asdf-vm/asdf": {
-        "lastReleaseId": "RE_kwDOAaBvc84XeSYZ",
-        "lastPublishedAt": "2026-09-22T14:28:32Z",
+        "lastReleaseId": "RE_kwDOAaBvc84dlE_5",
+        "lastPublishedAt": "2026-12-24T15:02:39Z",
         "releaseHistoryCursor": null
       },
       "danielgtaylor/apisprout": {
