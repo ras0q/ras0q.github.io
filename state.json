@@ -1874,6 +1874,94 @@
       ],
       "2026-12-25": [
         {
+          "id": "RE_kwDOL0IZ084dpmZO",
+          "owner": "glanceapp",
+          "repo": "glance",
+          "tag": "v0.8.9",
+          "url": "https://github.com/glanceapp/glance/releases/tag/v0.8.9",
+          "publishedAt": "2026-12-25T15:17:34Z",
+          "name": "v0.8.9"
+        },
+        {
+          "id": "RE_kwDOI2v4zc4dpbc-",
+          "owner": "pionxzh",
+          "repo": "wakaru",
+          "tag": "v1.20.0",
+          "url": "https://github.com/pionxzh/wakaru/releases/tag/v1.20.0",
+          "publishedAt": "2026-12-25T14:24:37Z",
+          "name": "v1.20.0"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dpWAi",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.256",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.256",
+          "publishedAt": "2026-12-25T13:58:15Z",
+          "name": "v8.4.256 - Ultralytics 8.4.256: Deduplicate core modules, speed up SAM3 & ConfusionMatrix, bump deps (#27961)"
+        },
+        {
+          "id": "RE_kwDODH8YWs4dpOs1",
+          "owner": "directvt",
+          "repo": "vtm",
+          "tag": "v2026.12.25",
+          "url": "https://github.com/directvt/vtm/releases/tag/v2026.12.25",
+          "publishedAt": "2026-12-25T13:58:04Z",
+          "name": "v2026.12.25"
+        },
+        {
+          "id": "RE_kwDOBoRDs84dpJtw",
+          "owner": "traPtitech",
+          "repo": "traQ",
+          "tag": "v3.34.0",
+          "url": "https://github.com/traPtitech/traQ/releases/tag/v3.34.0",
+          "publishedAt": "2026-12-25T12:58:28Z",
+          "name": "v3.34.0"
+        },
+        {
+          "id": "RE_kwDOGkmMps4dpFbW",
+          "owner": "Quorafind",
+          "repo": "Obsidian-Thino",
+          "tag": "4.3.3",
+          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.3.3",
+          "publishedAt": "2026-12-25T12:37:00Z",
+          "name": "4.3.3"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dpA4r",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v1.0.0-alpha.2",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v1.0.0-alpha.2",
+          "publishedAt": "2026-12-25T12:32:04Z"
+        },
+        {
+          "id": "RE_kwDOBMN_y84dpBIA",
+          "owner": "chromedp",
+          "repo": "chromedp",
+          "tag": "v0.25.0",
+          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.25.0",
+          "publishedAt": "2026-12-25T12:15:38Z",
+          "name": "v0.25.0"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4dovQc",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v1.0.0-alpha.1",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v1.0.0-alpha.1",
+          "publishedAt": "2026-12-25T11:01:26Z"
+        },
+        {
+          "id": "RE_kwDOIvux3s4dot0o",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.18",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.18",
+          "publishedAt": "2026-12-25T10:46:39Z",
+          "name": "v2026.12.18: Self-configuring update pull requests, mise nix lock, and a Claude Code plugin"
+        },
+        {
           "id": "RE_kwDORsUayc4dnVxJ",
           "owner": "babarot",
           "repo": "gh-infra",
@@ -1993,8 +2081,8 @@
         "releaseHistoryCursor": null
       },
       "pionxzh/wakaru": {
-        "lastReleaseId": "RE_kwDOI2v4zc4djBsB",
-        "lastPublishedAt": "2026-12-24T06:33:35Z",
+        "lastReleaseId": "RE_kwDOI2v4zc4dpbc-",
+        "lastPublishedAt": "2026-12-25T14:24:37Z",
         "releaseHistoryCursor": null
       },
       "Akifyss/obsidian-border": {
@@ -2139,8 +2227,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dkuhA",
-        "lastPublishedAt": "2026-12-24T14:00:22Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4dpA4r",
+        "lastPublishedAt": "2026-12-25T12:32:04Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2885,8 +2973,8 @@
         "lastPublishedAt": "2026-02-20T01:51:07Z"
       },
       "directvt/vtm": {
-        "lastReleaseId": "RE_kwDODH8YWs4YxMwu",
-        "lastPublishedAt": "2026-10-17T03:08:21Z",
+        "lastReleaseId": "RE_kwDODH8YWs4dpOs1",
+        "lastPublishedAt": "2026-12-25T13:58:04Z",
         "releaseHistoryCursor": null
       },
       "ikura-hamu/c3": {
@@ -3014,8 +3102,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4dmqCv",
-        "lastPublishedAt": "2026-12-24T22:37:48Z",
+        "lastReleaseId": "RE_kwDOIvux3s4dot0o",
+        "lastPublishedAt": "2026-12-25T10:46:39Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3268,8 +3356,8 @@
         "releaseHistoryCursor": null
       },
       "glanceapp/glance": {
-        "lastReleaseId": "RE_kwDOL0IZ084aFmqX",
-        "lastPublishedAt": "2026-11-07T15:59:45Z",
+        "lastReleaseId": "RE_kwDOL0IZ084dpmZO",
+        "lastPublishedAt": "2026-12-25T15:17:34Z",
         "releaseHistoryCursor": null
       },
       "cp-20/dotfiles": {},
@@ -3458,8 +3546,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dlNKV",
-        "lastPublishedAt": "2026-12-24T15:32:09Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dpWAi",
+        "lastPublishedAt": "2026-12-25T13:58:15Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -3597,8 +3685,8 @@
       },
       "gtjamesa/obsidian-livesync": {},
       "Quorafind/Obsidian-Thino": {
-        "lastReleaseId": "RE_kwDOGkmMps4djlC7",
-        "lastPublishedAt": "2026-12-24T09:06:16Z",
+        "lastReleaseId": "RE_kwDOGkmMps4dpFbW",
+        "lastPublishedAt": "2026-12-25T12:37:00Z",
         "releaseHistoryCursor": null
       },
       "halostatue/fish-direnv": {},
@@ -3942,8 +4030,8 @@
         "releaseHistoryCursor": null
       },
       "chromedp/chromedp": {
-        "lastReleaseId": "RE_kwDOBMN_y84dnBQl",
-        "lastPublishedAt": "2026-12-25T00:39:54Z",
+        "lastReleaseId": "RE_kwDOBMN_y84dpBIA",
+        "lastPublishedAt": "2026-12-25T12:15:38Z",
         "releaseHistoryCursor": null
       },
       "tkuchiki/slp": {
@@ -4092,8 +4180,8 @@
       },
       "olahol/melody": {},
       "traPtitech/traQ": {
-        "lastReleaseId": "RE_kwDOBoRDs84b9fiQ",
-        "lastPublishedAt": "2026-12-04T12:02:23Z",
+        "lastReleaseId": "RE_kwDOBoRDs84dpJtw",
+        "lastPublishedAt": "2026-12-25T12:58:28Z",
         "releaseHistoryCursor": null
       },
       "ryanoasis/nerd-fonts": {
