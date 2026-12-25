@@ -1874,6 +1874,78 @@
       ],
       "2026-12-25": [
         {
+          "id": "RE_kwDOLFvGAc4dqnKK",
+          "owner": "sweetpad-dev",
+          "repo": "sweetpad",
+          "tag": "cli-v0.1.37",
+          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.37",
+          "publishedAt": "2026-12-25T20:45:28Z",
+          "name": "cli-v0.1.37"
+        },
+        {
+          "id": "RE_kwDOPbFNk84dqN8E",
+          "owner": "earendil-works",
+          "repo": "pi",
+          "tag": "v1.12.0",
+          "url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
+          "publishedAt": "2026-12-25T18:51:28Z",
+          "name": "v1.12.0"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dqQRW",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.258",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.258",
+          "publishedAt": "2026-12-25T18:42:02Z",
+          "name": "v8.4.258 - Ultralytics 8.4.258: Read HEIC images with pillow-heif (#27968)"
+        },
+        {
+          "id": "RE_kwDOE7TOLM4dqE1U",
+          "owner": "evrone",
+          "repo": "go-clean-template",
+          "tag": "v1.19.5",
+          "url": "https://github.com/evrone/go-clean-template/releases/tag/v1.19.5",
+          "publishedAt": "2026-12-25T17:45:40Z",
+          "name": "v1.19.5"
+        },
+        {
+          "id": "RE_kwDOMtN2Z84dqCAz",
+          "owner": "eyemono-moe",
+          "repo": "streets",
+          "tag": "v1.28.1",
+          "url": "https://github.com/eyemono-moe/streets/releases/tag/v1.28.1",
+          "publishedAt": "2026-12-25T17:30:55Z",
+          "name": "v1.28.1"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4dpv2-",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "4.17.1",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.17.1",
+          "publishedAt": "2026-12-25T16:02:17Z",
+          "name": "4.17.1"
+        },
+        {
+          "id": "RE_kwDORWiFDM4dpq-R",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.25",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.25",
+          "publishedAt": "2026-12-25T15:39:14Z",
+          "name": "v2.2.25"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dpofo",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.257",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.257",
+          "publishedAt": "2026-12-25T15:27:21Z",
+          "name": "v8.4.257 - Ultralytics 8.4.257: Faster TensorRT engines with optimize=True and OBB boundary clipping fix (#27965)"
+        },
+        {
           "id": "RE_kwDOL0IZ084dpmZO",
           "owner": "glanceapp",
           "repo": "glance",
@@ -2061,8 +2133,8 @@
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
-        "lastReleaseId": "RE_kwDORWiFDM4dZjgZ",
-        "lastPublishedAt": "2026-12-22T17:20:02Z",
+        "lastReleaseId": "RE_kwDORWiFDM4dpq-R",
+        "lastPublishedAt": "2026-12-25T15:39:14Z",
         "releaseHistoryCursor": null
       },
       "Wansmer/symbol-usage.nvim": {},
@@ -3122,8 +3194,8 @@
         "releaseHistoryCursor": null
       },
       "eyemono-moe/streets": {
-        "lastReleaseId": "RE_kwDOMtN2Z84dZl1_",
-        "lastPublishedAt": "2026-12-22T17:26:51Z",
+        "lastReleaseId": "RE_kwDOMtN2Z84dqCAz",
+        "lastPublishedAt": "2026-12-25T17:30:55Z",
         "releaseHistoryCursor": null
       },
       "zama-ai/concrete-ml": {
@@ -3160,8 +3232,8 @@
         "lastPublishedAt": "2026-02-17T15:41:47Z"
       },
       "sweetpad-dev/sweetpad": {
-        "lastReleaseId": "RE_kwDOLFvGAc4b7fXs",
-        "lastPublishedAt": "2026-12-04T01:49:10Z",
+        "lastReleaseId": "RE_kwDOLFvGAc4dqnKK",
+        "lastPublishedAt": "2026-12-25T20:45:28Z",
         "releaseHistoryCursor": null
       },
       "glzr-io/glazewm": {
@@ -3536,8 +3608,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4dfsn0",
-        "lastPublishedAt": "2026-12-23T16:01:23Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4dpv2-",
+        "lastPublishedAt": "2026-12-25T16:02:17Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -3546,8 +3618,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dpWAi",
-        "lastPublishedAt": "2026-12-25T13:58:15Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dqQRW",
+        "lastPublishedAt": "2026-12-25T18:42:02Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4076,8 +4148,8 @@
         "releaseHistoryCursor": null
       },
       "evrone/go-clean-template": {
-        "lastReleaseId": "RE_kwDOE7TOLM4cCE_h",
-        "lastPublishedAt": "2026-12-05T12:31:36Z",
+        "lastReleaseId": "RE_kwDOE7TOLM4dqE1U",
+        "lastPublishedAt": "2026-12-25T17:45:40Z",
         "releaseHistoryCursor": null
       },
       "uber-go/guide": {
@@ -4389,8 +4461,8 @@
         "releaseHistoryCursor": null
       },
       "earendil-works/pi": {
-        "lastReleaseId": "RE_kwDOPbFNk84dUgvN",
-        "lastPublishedAt": "2026-12-21T22:24:09Z",
+        "lastReleaseId": "RE_kwDOPbFNk84dqN8E",
+        "lastPublishedAt": "2026-12-25T18:51:28Z",
         "releaseHistoryCursor": null
       },
       "go-fynx/deadcode": {},
