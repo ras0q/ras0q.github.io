@@ -2,231 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "days": {
-      "2026-12-17": [
-        {
-          "id": "RE_kwDOKbIFZc4dCT7R",
-          "owner": "astral-sh",
-          "repo": "uv",
-          "tag": "0.14.0",
-          "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
-          "publishedAt": "2026-12-17T22:59:47Z",
-          "name": "0.14.0"
-        },
-        {
-          "id": "RE_kwDOBk0IP84dCLKR",
-          "owner": "bufbuild",
-          "repo": "protoc-gen-validate",
-          "tag": "v1.3.4",
-          "url": "https://github.com/bufbuild/protoc-gen-validate/releases/tag/v1.3.4",
-          "publishedAt": "2026-12-17T22:25:44Z",
-          "name": "v1.3.4"
-        },
-        {
-          "id": "RE_kwDOObWEYM4dByYL",
-          "owner": "google-gemini",
-          "repo": "gemini-cli",
-          "tag": "v0.74.1",
-          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
-          "publishedAt": "2026-12-17T20:49:21Z",
-          "name": "Release v0.74.1"
-        },
-        {
-          "id": "RE_kwDOIvux3s4dBsHw",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.11",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.11",
-          "publishedAt": "2026-12-17T20:35:51Z",
-          "name": "v2026.12.11: mise status, experimental project dependency upgrades, and install verification against mise.lock"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dBNwu",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.245",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.245",
-          "publishedAt": "2026-12-17T18:43:55Z",
-          "name": "v8.4.245 - ultralytics 8.4.245 Unify GFLOPs profiling and skip quiet model summaries (#27824)"
-        },
-        {
-          "id": "RE_kwDONQkKUc4dA6v2",
-          "owner": "xtool-org",
-          "repo": "xtool",
-          "tag": "1.25.0",
-          "url": "https://github.com/xtool-org/xtool/releases/tag/1.25.0",
-          "publishedAt": "2026-12-17T18:35:10Z",
-          "name": "v1.25.0"
-        },
-        {
-          "id": "RE_kwDOTPb-Hc4dA9ZQ",
-          "owner": "zenbu-labs",
-          "repo": "terminal-browser",
-          "tag": "pixel-v0.4.32",
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.4.32",
-          "publishedAt": "2026-12-17T17:50:19Z",
-          "name": "pixel v0.4.32"
-        },
-        {
-          "id": "RE_kwDOJcq7QM4dA7eE",
-          "owner": "modular",
-          "repo": "modular",
-          "tag": "max/v26.8.0",
-          "url": "https://github.com/modular/modular/releases/tag/max/v26.8.0",
-          "publishedAt": "2026-12-17T17:44:06Z",
-          "name": "MAX 26.8 / Mojo 1.3.0"
-        },
-        {
-          "id": "RE_kwDOHy0Bzc4dAv8n",
-          "owner": "astral-sh",
-          "repo": "ruff",
-          "tag": "0.17.8",
-          "url": "https://github.com/astral-sh/ruff/releases/tag/0.17.8",
-          "publishedAt": "2026-12-17T17:08:56Z",
-          "name": "0.17.8"
-        },
-        {
-          "id": "RE_kwDOOt6mSM4dAquj",
-          "owner": "charmbracelet",
-          "repo": "crush",
-          "tag": "v1.1.0",
-          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.1.0",
-          "publishedAt": "2026-12-17T16:55:50Z",
-          "name": "v1.1.0"
-        },
-        {
-          "id": "RE_kwDOMKikt84c5GqJ",
-          "owner": "apple",
-          "repo": "swift-homomorphic-encryption",
-          "tag": "1.2.0",
-          "url": "https://github.com/apple/swift-homomorphic-encryption/releases/tag/1.2.0",
-          "publishedAt": "2026-12-17T15:04:15Z",
-          "name": "Swift Homomorphic Encryption 1.2.0"
-        },
-        {
-          "id": "RE_kwDOJFqMhs4c__HD",
-          "owner": "mattn",
-          "repo": "bsky",
-          "tag": "v0.0.83",
-          "url": "https://github.com/mattn/bsky/releases/tag/v0.0.83",
-          "publishedAt": "2026-12-17T14:50:15Z",
-          "name": "bsky v0.0.83"
-        },
-        {
-          "id": "RE_kwDOFoksYM4c_8ck",
-          "owner": "nvim-mini",
-          "repo": "mini.nvim",
-          "tag": "v0.19.0",
-          "url": "https://github.com/nvim-mini/mini.nvim/releases/tag/v0.19.0",
-          "publishedAt": "2026-12-17T14:43:03Z",
-          "name": "Version 0.19.0"
-        },
-        {
-          "id": "RE_kwDON8rJ9M4c_5PJ",
-          "owner": "ravitemer",
-          "repo": "mcp-hub",
-          "tag": "v5.1.0",
-          "url": "https://github.com/ravitemer/mcp-hub/releases/tag/v5.1.0",
-          "publishedAt": "2026-12-17T14:34:17Z",
-          "name": "v5.1.0"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4c-pMN",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.4",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.4",
-          "publishedAt": "2026-12-17T10:22:22Z",
-          "name": "4.16.4"
-        },
-        {
-          "id": "RE_kwDOGkmMps4c-fSD",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "4.0.2",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.0.2",
-          "publishedAt": "2026-12-17T09:49:54Z",
-          "name": "4.0.2"
-        },
-        {
-          "id": "RE_kwDOGkmMps4c-DPn",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "4.0.1",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.0.1",
-          "publishedAt": "2026-12-17T08:12:57Z",
-          "name": "4.0.1"
-        },
-        {
-          "id": "RE_kwDOGkmMps4c914g",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "4.0.0",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.0.0",
-          "publishedAt": "2026-12-17T07:17:16Z",
-          "name": "4.0.0"
-        },
-        {
-          "id": "RE_kwDOF9Sih84c9sF0",
-          "owner": "aquaproj",
-          "repo": "aqua",
-          "tag": "v2.66.2",
-          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.2",
-          "publishedAt": "2026-12-17T06:34:15Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4c9jxi",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.916.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.916.0",
-          "publishedAt": "2026-12-17T05:58:45Z"
-        },
-        {
-          "id": "RE_kwDOO2B60c4c9kV4",
-          "owner": "anareaty",
-          "repo": "pretty-properties",
-          "tag": "2.3.8",
-          "url": "https://github.com/anareaty/pretty-properties/releases/tag/2.3.8",
-          "publishedAt": "2026-12-17T05:55:32Z",
-          "name": "2.3.8"
-        },
-        {
-          "id": "RE_kwDON8rJ9M4c9gtx",
-          "owner": "ravitemer",
-          "repo": "mcp-hub",
-          "tag": "v5.0.0",
-          "url": "https://github.com/ravitemer/mcp-hub/releases/tag/v5.0.0",
-          "publishedAt": "2026-12-17T05:35:38Z",
-          "name": "v5.0.0"
-        },
-        {
-          "id": "RE_kwDOFYUYQs4c82kN",
-          "owner": "slidevjs",
-          "repo": "slidev",
-          "tag": "v53.5.1",
-          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.5.1",
-          "publishedAt": "2026-12-17T01:53:15Z",
-          "name": "v53.5.1"
-        },
-        {
-          "id": "RE_kwDOJCIvuc4c8vt1",
-          "owner": "skiptools",
-          "repo": "skip",
-          "tag": "1.9.27",
-          "url": "https://github.com/skiptools/skip/releases/tag/1.9.27",
-          "publishedAt": "2026-12-17T01:15:56Z",
-          "name": "1.9.27"
-        }
-      ],
       "2026-12-18": [
         {
           "id": "RE_kwDORsUayc4dH5z8",
@@ -1849,6 +1633,32 @@
       ],
       "2026-12-24": [
         {
+          "id": "RE_kwDOIvux3s4dmqCv",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.17",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.17",
+          "publishedAt": "2026-12-24T22:37:48Z",
+          "name": "v2026.12.17: GitHub Actions artifact installs, per-task mise_env, and tighter project trust"
+        },
+        {
+          "id": "RE_kwDOOt6mSM4dmhY5",
+          "owner": "charmbracelet",
+          "repo": "crush",
+          "tag": "v1.2.1",
+          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.1",
+          "publishedAt": "2026-12-24T21:42:20Z",
+          "name": "v1.2.1"
+        },
+        {
+          "id": "RE_kwDOJl1IZM4dmbcq",
+          "owner": "nikitabobko",
+          "repo": "AeroSpace",
+          "tag": "v0.23.0-Beta",
+          "url": "https://github.com/nikitabobko/AeroSpace/releases/tag/v0.23.0-Beta",
+          "publishedAt": "2026-12-24T21:12:40Z"
+        },
+        {
           "id": "RE_kwDOVLaI-84dl2Zn",
           "owner": "petamoriken",
           "repo": "yuzuko",
@@ -2061,6 +1871,35 @@
           "publishedAt": "2026-12-24T00:21:41Z",
           "name": "2.0.3"
         }
+      ],
+      "2026-12-25": [
+        {
+          "id": "RE_kwDORsUayc4dnVxJ",
+          "owner": "babarot",
+          "repo": "gh-infra",
+          "tag": "v0.26.0",
+          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.26.0",
+          "publishedAt": "2026-12-25T02:40:52Z",
+          "name": "v0.26.0"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4dnCzp",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.6",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.6",
+          "publishedAt": "2026-12-25T00:49:50Z",
+          "name": "v1.12.6"
+        },
+        {
+          "id": "RE_kwDOBMN_y84dnBQl",
+          "owner": "chromedp",
+          "repo": "chromedp",
+          "tag": "v0.24.9",
+          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.9",
+          "publishedAt": "2026-12-25T00:39:54Z",
+          "name": "v0.24.9"
+        }
       ]
     }
   },
@@ -2088,8 +1927,8 @@
         "lastPublishedAt": "2026-06-27T17:59:11Z"
       },
       "nikitabobko/AeroSpace": {
-        "lastReleaseId": "RE_kwDOJl1IZM4czWjN",
-        "lastPublishedAt": "2026-12-15T12:53:14Z",
+        "lastReleaseId": "RE_kwDOJl1IZM4dmbcq",
+        "lastPublishedAt": "2026-12-24T21:12:40Z",
         "releaseHistoryCursor": null
       },
       "lingui/js-lingui": {
@@ -2208,8 +2047,8 @@
         "releaseHistoryCursor": null
       },
       "babarot/gh-infra": {
-        "lastReleaseId": "RE_kwDORsUayc4dM_CT",
-        "lastPublishedAt": "2026-12-20T11:09:29Z",
+        "lastReleaseId": "RE_kwDORsUayc4dnVxJ",
+        "lastPublishedAt": "2026-12-25T02:40:52Z",
         "releaseHistoryCursor": null
       },
       "ras0q/noy": {
@@ -2446,8 +2285,8 @@
       "nostr-protocol/nips": {},
       "t3tra-dev/MoZuku": {},
       "charmbracelet/crush": {
-        "lastReleaseId": "RE_kwDOOt6mSM4dkmSf",
-        "lastPublishedAt": "2026-12-24T13:12:28Z",
+        "lastReleaseId": "RE_kwDOOt6mSM4dmhY5",
+        "lastPublishedAt": "2026-12-24T21:42:20Z",
         "releaseHistoryCursor": null
       },
       "mrjones2014/smart-splits.nvim": {
@@ -2877,8 +2716,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4dlL4f",
-        "lastPublishedAt": "2026-12-24T15:27:52Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4dnCzp",
+        "lastPublishedAt": "2026-12-25T00:49:50Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -3175,8 +3014,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4dgTi7",
-        "lastPublishedAt": "2026-12-23T18:13:07Z",
+        "lastReleaseId": "RE_kwDOIvux3s4dmqCv",
+        "lastPublishedAt": "2026-12-24T22:37:48Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -4103,8 +3942,8 @@
         "releaseHistoryCursor": null
       },
       "chromedp/chromedp": {
-        "lastReleaseId": "RE_kwDOBMN_y84cSA6N",
-        "lastPublishedAt": "2026-12-08T23:49:18Z",
+        "lastReleaseId": "RE_kwDOBMN_y84dnBQl",
+        "lastPublishedAt": "2026-12-25T00:39:54Z",
         "releaseHistoryCursor": null
       },
       "tkuchiki/slp": {
