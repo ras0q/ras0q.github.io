@@ -1785,6 +1785,87 @@
       ],
       "2026-12-26": [
         {
+          "id": "RE_kwDOVLaI-84dtprR",
+          "owner": "petamoriken",
+          "repo": "yuzuko",
+          "tag": "v0.9.0",
+          "url": "https://github.com/petamoriken/yuzuko/releases/tag/v0.9.0",
+          "publishedAt": "2026-12-26T14:35:04Z",
+          "name": "v0.9.0"
+        },
+        {
+          "id": "RE_kwDONvYw484dtggh",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/tanstack-addon@1.0.0-rc.4",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/tanstack-addon%401.0.0-rc.4",
+          "publishedAt": "2026-12-26T13:55:28Z",
+          "name": "@arkenv/tanstack-addon@1.0.0-rc.4"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4dteY-",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.0",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.0",
+          "publishedAt": "2026-12-26T13:46:02Z",
+          "name": "pixel v0.6.0"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4dtQ8C",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.8",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.8",
+          "publishedAt": "2026-12-26T12:46:43Z",
+          "name": "v1.12.8"
+        },
+        {
+          "id": "RE_kwDOII1H084dtJjZ",
+          "owner": "raphamorim",
+          "repo": "rio",
+          "tag": "v0.6.0",
+          "url": "https://github.com/raphamorim/rio/releases/tag/v0.6.0",
+          "publishedAt": "2026-12-26T12:12:18Z",
+          "name": "v0.6.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4ds2gQ",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.19",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.19",
+          "publishedAt": "2026-12-26T10:46:17Z",
+          "name": "v2026.12.19: Flake dev shells from mise.toml, dotfile includes and prune, and mise audit --inactive"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4dsOHZ",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.7",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.7",
+          "publishedAt": "2026-12-26T06:52:19Z",
+          "name": "v1.12.7"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dr9oT",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.260",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.260",
+          "publishedAt": "2026-12-26T05:07:25Z",
+          "name": "v8.4.260 - Ultralytics 8.4.260: Improve UltralyticsTracker low-FPS resting stability and occlusion recovery (#27982)"
+        },
+        {
+          "id": "RE_kwDOVLaI-84dr8GP",
+          "owner": "petamoriken",
+          "repo": "yuzuko",
+          "tag": "v0.8.0",
+          "url": "https://github.com/petamoriken/yuzuko/releases/tag/v0.8.0",
+          "publishedAt": "2026-12-26T04:58:20Z",
+          "name": "v0.8.0"
+        },
+        {
           "id": "RE_kwDOH-jzvc4drRFZ",
           "owner": "ultralytics",
           "repo": "ultralytics",
@@ -2273,8 +2354,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484dg8Cq",
-        "lastPublishedAt": "2026-12-23T20:14:41Z",
+        "lastReleaseId": "RE_kwDONvYw484dtggh",
+        "lastPublishedAt": "2026-12-26T13:55:28Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -2465,8 +2546,8 @@
         "lastPublishedAt": "2025-01-24T05:45:27Z"
       },
       "raphamorim/rio": {
-        "lastReleaseId": "RE_kwDOII1H084akNbO",
-        "lastPublishedAt": "2026-11-15T00:24:19Z",
+        "lastReleaseId": "RE_kwDOII1H084dtJjZ",
+        "lastPublishedAt": "2026-12-26T12:12:18Z",
         "releaseHistoryCursor": null
       },
       "him0/gh-sync": {
@@ -2618,8 +2699,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4dnCzp",
-        "lastPublishedAt": "2026-12-25T00:49:50Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4dtQ8C",
+        "lastPublishedAt": "2026-12-26T12:46:43Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -2916,8 +2997,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4dot0o",
-        "lastPublishedAt": "2026-12-25T10:46:39Z",
+        "lastReleaseId": "RE_kwDOIvux3s4ds2gQ",
+        "lastPublishedAt": "2026-12-26T10:46:17Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3360,8 +3441,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4drRFZ",
-        "lastPublishedAt": "2026-12-26T00:43:10Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dr9oT",
+        "lastPublishedAt": "2026-12-26T05:07:25Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4245,8 +4326,8 @@
         "releaseHistoryCursor": null
       },
       "petamoriken/yuzuko": {
-        "lastReleaseId": "RE_kwDOVLaI-84dl2Zn",
-        "lastPublishedAt": "2026-12-24T18:14:56Z",
+        "lastReleaseId": "RE_kwDOVLaI-84dtprR",
+        "lastPublishedAt": "2026-12-26T14:35:04Z",
         "releaseHistoryCursor": null
       },
       "nolabs-ai/nono": {
@@ -4269,8 +4350,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dhiW7",
-        "lastPublishedAt": "2026-12-23T22:42:02Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dteY-",
+        "lastPublishedAt": "2026-12-26T13:46:02Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
