@@ -1785,6 +1785,186 @@
       ],
       "2026-12-26": [
         {
+          "id": "RE_kwDONvYw484duuNw",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/vite-plugin@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/vite-plugin%401.0.0",
+          "publishedAt": "2026-12-26T19:39:30Z",
+          "name": "@arkenv/vite-plugin@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuNP",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/tanstack-addon@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/tanstack-addon%401.0.0",
+          "publishedAt": "2026-12-26T19:39:27Z",
+          "name": "@arkenv/tanstack-addon@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuMb",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/standard@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/standard%401.0.0",
+          "publishedAt": "2026-12-26T19:39:24Z",
+          "name": "@arkenv/standard@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuLm",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/rsbuild-plugin@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/rsbuild-plugin%401.0.0",
+          "publishedAt": "2026-12-26T19:39:21Z",
+          "name": "@arkenv/rsbuild-plugin@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuK8",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nuxt@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nuxt%401.0.0",
+          "publishedAt": "2026-12-26T19:39:18Z",
+          "name": "@arkenv/nuxt@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuKV",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nextjs@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nextjs%401.0.0",
+          "publishedAt": "2026-12-26T19:39:14Z",
+          "name": "@arkenv/nextjs@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuJr",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/fumadocs-ui@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/fumadocs-ui%401.0.0",
+          "publishedAt": "2026-12-26T19:39:12Z",
+          "name": "@arkenv/fumadocs-ui@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuI9",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/core@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/core%401.0.0",
+          "publishedAt": "2026-12-26T19:39:09Z",
+          "name": "@arkenv/core@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuIT",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/bun-plugin@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/bun-plugin%401.0.0",
+          "publishedAt": "2026-12-26T19:39:06Z",
+          "name": "@arkenv/bun-plugin@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuHm",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/build@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/build%401.0.0",
+          "publishedAt": "2026-12-26T19:39:02Z",
+          "name": "@arkenv/build@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuHI",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.0",
+          "publishedAt": "2026-12-26T19:39:00Z",
+          "name": "arkenv@1.0.0"
+        },
+        {
+          "id": "RE_kwDONvYw484duuGc",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/agent-plugin@1.0.0",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/agent-plugin%401.0.0",
+          "publishedAt": "2026-12-26T19:38:57Z",
+          "name": "@arkenv/agent-plugin@1.0.0"
+        },
+        {
+          "id": "RE_kwDOCN71Oc4duomk",
+          "owner": "o2sh",
+          "repo": "onefetch",
+          "tag": "3.6.0",
+          "url": "https://github.com/o2sh/onefetch/releases/tag/3.6.0",
+          "publishedAt": "2026-12-26T19:12:19Z",
+          "name": "3.6.0"
+        },
+        {
+          "id": "RE_kwDODH8YWs4duUDs",
+          "owner": "directvt",
+          "repo": "vtm",
+          "tag": "v2026.12.26",
+          "url": "https://github.com/directvt/vtm/releases/tag/v2026.12.26",
+          "publishedAt": "2026-12-26T17:40:04Z",
+          "name": "v2026.12.26"
+        },
+        {
+          "id": "RE_kwDOOtJPAM4duQSc",
+          "owner": "intellectronica",
+          "repo": "ruler",
+          "tag": "v0.3.47",
+          "url": "https://github.com/intellectronica/ruler/releases/tag/v0.3.47",
+          "publishedAt": "2026-12-26T17:19:00Z",
+          "name": "v0.3.47"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4duH7L",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.261",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.261",
+          "publishedAt": "2026-12-26T16:42:00Z",
+          "name": "v8.4.261 - Ultralytics 8.4.261: Faster TensorRT 11 INT8 exports without NVIDIA ModelOpt (#27991)"
+        },
+        {
+          "id": "RE_kwDOMtN2Z84dt8E-",
+          "owner": "eyemono-moe",
+          "repo": "streets",
+          "tag": "v1.29.0",
+          "url": "https://github.com/eyemono-moe/streets/releases/tag/v1.29.0",
+          "publishedAt": "2026-12-26T15:52:03Z",
+          "name": "v1.29.0"
+        },
+        {
+          "id": "RE_kwDOLFvGAc4dty1e",
+          "owner": "sweetpad-dev",
+          "repo": "sweetpad",
+          "tag": "cli-v0.1.38",
+          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.38",
+          "publishedAt": "2026-12-26T15:13:09Z",
+          "name": "cli-v0.1.38"
+        },
+        {
+          "id": "RE_kwDOCnR4Zc4dtxYG",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.6.1",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.6.1",
+          "publishedAt": "2026-12-26T15:07:02Z",
+          "name": "v33.6.1"
+        },
+        {
+          "id": "RE_kwDOCnR4Zc4dttXW",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.6.0",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.6.0",
+          "publishedAt": "2026-12-26T14:50:47Z",
+          "name": "v33.6.0"
+        },
+        {
           "id": "RE_kwDOVLaI-84dtprR",
           "owner": "petamoriken",
           "repo": "yuzuko",
@@ -2354,8 +2534,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484dtggh",
-        "lastPublishedAt": "2026-12-26T13:55:28Z",
+        "lastReleaseId": "RE_kwDONvYw484duuNw",
+        "lastPublishedAt": "2026-12-26T19:39:30Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -2478,8 +2658,8 @@
       },
       "agent-rules/agent-rules": {},
       "intellectronica/ruler": {
-        "lastReleaseId": "RE_kwDOOtJPAM4ZFmLk",
-        "lastPublishedAt": "2026-10-22T15:36:36Z",
+        "lastReleaseId": "RE_kwDOOtJPAM4duQSc",
+        "lastPublishedAt": "2026-12-26T17:19:00Z",
         "releaseHistoryCursor": null
       },
       "Deep-ai-inc/ch.at": {},
@@ -2868,8 +3048,8 @@
         "lastPublishedAt": "2026-02-20T01:51:07Z"
       },
       "directvt/vtm": {
-        "lastReleaseId": "RE_kwDODH8YWs4dpOs1",
-        "lastPublishedAt": "2026-12-25T13:58:04Z",
+        "lastReleaseId": "RE_kwDODH8YWs4duUDs",
+        "lastPublishedAt": "2026-12-26T17:40:04Z",
         "releaseHistoryCursor": null
       },
       "ikura-hamu/c3": {
@@ -3017,8 +3197,8 @@
         "releaseHistoryCursor": null
       },
       "eyemono-moe/streets": {
-        "lastReleaseId": "RE_kwDOMtN2Z84dqCAz",
-        "lastPublishedAt": "2026-12-25T17:30:55Z",
+        "lastReleaseId": "RE_kwDOMtN2Z84dt8E-",
+        "lastPublishedAt": "2026-12-26T15:52:03Z",
         "releaseHistoryCursor": null
       },
       "zama-ai/concrete-ml": {
@@ -3055,8 +3235,8 @@
         "lastPublishedAt": "2026-02-17T15:41:47Z"
       },
       "sweetpad-dev/sweetpad": {
-        "lastReleaseId": "RE_kwDOLFvGAc4dqnKK",
-        "lastPublishedAt": "2026-12-25T20:45:28Z",
+        "lastReleaseId": "RE_kwDOLFvGAc4dty1e",
+        "lastPublishedAt": "2026-12-26T15:13:09Z",
         "releaseHistoryCursor": null
       },
       "glzr-io/glazewm": {
@@ -3441,8 +3621,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dr9oT",
-        "lastPublishedAt": "2026-12-26T05:07:25Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4duH7L",
+        "lastPublishedAt": "2026-12-26T16:42:00Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4063,8 +4243,8 @@
         "lastPublishedAt": "2026-04-01T15:16:33Z"
       },
       "JanDeDobbeleer/oh-my-posh": {
-        "lastReleaseId": "RE_kwDOCnR4Zc4dqzib",
-        "lastPublishedAt": "2026-12-25T21:54:19Z",
+        "lastReleaseId": "RE_kwDOCnR4Zc4dtxYG",
+        "lastPublishedAt": "2026-12-26T15:07:02Z",
         "releaseHistoryCursor": null
       },
       "alyssaxuu/omni": {},
@@ -4171,8 +4351,8 @@
       "dersvenhesse/awesome-scriptable": {},
       "SSlime-s/afk-animation": {},
       "o2sh/onefetch": {
-        "lastReleaseId": "RE_kwDOCN71Oc4dLclp",
-        "lastPublishedAt": "2026-12-19T23:24:37Z",
+        "lastReleaseId": "RE_kwDOCN71Oc4duomk",
+        "lastPublishedAt": "2026-12-26T19:12:19Z",
         "releaseHistoryCursor": null
       },
       "tesso57/WinterHack2020": {},
