@@ -2,311 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-18",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "days": {
-      "2026-12-18": [
-        {
-          "id": "RE_kwDORsUayc4dH5z8",
-          "owner": "babarot",
-          "repo": "gh-infra",
-          "tag": "v0.24.0",
-          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.24.0",
-          "publishedAt": "2026-12-18T23:52:57Z",
-          "name": "v0.24.0"
-        },
-        {
-          "id": "RE_kwDOPn2YWs4dHvp8",
-          "owner": "docker",
-          "repo": "docker-agent",
-          "tag": "v1.172.0",
-          "url": "https://github.com/docker/docker-agent/releases/tag/v1.172.0",
-          "publishedAt": "2026-12-18T22:54:18Z",
-          "name": "v1.172.0"
-        },
-        {
-          "id": "RE_kwDORWiFDM4dHmut",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.22",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.22",
-          "publishedAt": "2026-12-18T22:09:26Z",
-          "name": "v2.2.22"
-        },
-        {
-          "id": "RE_kwDOFVKCyc4dE_VC",
-          "owner": "oven-sh",
-          "repo": "bun",
-          "tag": "bun-v1.5.0",
-          "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
-          "publishedAt": "2026-12-18T22:02:22Z",
-          "name": "Bun v1.5"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dHJmo",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.248",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.248",
-          "publishedAt": "2026-12-18T20:03:16Z",
-          "name": "v8.4.248 - Ultralytics 8.4.248 Read text faster from images and dense PDFs with YOLO-OCR (#27840)"
-        },
-        {
-          "id": "RE_kwDOPyZEpc4dHCrc",
-          "owner": "microsoft",
-          "repo": "apm",
-          "tag": "v1.0.0",
-          "url": "https://github.com/microsoft/apm/releases/tag/v1.0.0",
-          "publishedAt": "2026-12-18T19:35:12Z",
-          "name": "v1.0.0"
-        },
-        {
-          "id": "RE_kwDOC4NVf84dG_Na",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "arkregex@0.0.27",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/arkregex%400.0.27",
-          "publishedAt": "2026-12-18T19:22:03Z",
-          "name": "arkregex@0.0.27"
-        },
-        {
-          "id": "RE_kwDOC4NVf84dG_NJ",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fast-check@0.0.33",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fast-check%400.0.33",
-          "publishedAt": "2026-12-18T19:22:02Z",
-          "name": "@ark/fast-check@0.0.33"
-        },
-        {
-          "id": "RE_kwDOC4NVf84dG_M2",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/attest@0.59.12",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/attest%400.59.12",
-          "publishedAt": "2026-12-18T19:22:01Z",
-          "name": "@ark/attest@0.59.12"
-        },
-        {
-          "id": "RE_kwDOC4NVf84dG_Mj",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/fs@0.57.11",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/fs%400.57.11",
-          "publishedAt": "2026-12-18T19:22:00Z",
-          "name": "@ark/fs@0.57.11"
-        },
-        {
-          "id": "RE_kwDOC4NVf84dG_MM",
-          "owner": "arktypeio",
-          "repo": "arktype",
-          "tag": "@ark/aot@3.0.11",
-          "url": "https://github.com/arktypeio/arktype/releases/tag/%40ark/aot%403.0.11",
-          "publishedAt": "2026-12-18T19:21:59Z",
-          "name": "@ark/aot@3.0.11"
-        },
-        {
-          "id": "RE_kwDOAWRolM4dGrMV",
-          "owner": "protocolbuffers",
-          "repo": "protobuf",
-          "tag": "v37.1",
-          "url": "https://github.com/protocolbuffers/protobuf/releases/tag/v37.1",
-          "publishedAt": "2026-12-18T18:10:32Z",
-          "name": "Protocol Buffers v37.1"
-        },
-        {
-          "id": "RE_kwDOH0TSTs4dGaQ8",
-          "owner": "Songmu",
-          "repo": "tagpr",
-          "tag": "v1.22.1",
-          "url": "https://github.com/Songmu/tagpr/releases/tag/v1.22.1",
-          "publishedAt": "2026-12-18T17:11:28Z",
-          "name": "v1.22.1"
-        },
-        {
-          "id": "RE_kwDOIvux3s4dGP8d",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.12",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.12",
-          "publishedAt": "2026-12-18T16:58:24Z",
-          "name": "v2026.12.12: `mise doctor` checks installs against mise.lock, and `--bump` now updates skills"
-        },
-        {
-          "id": "RE_kwDOQ5Wxys4dGSg8",
-          "owner": "microsoft",
-          "repo": "copilot-sdk",
-          "tag": "v2.0.16",
-          "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.16",
-          "publishedAt": "2026-12-18T16:43:08Z",
-          "name": "v2.0.16"
-        },
-        {
-          "id": "RE_kwDODVAw7c4dFe6N",
-          "owner": "traPtitech",
-          "repo": "traQ_S-UI",
-          "tag": "v3.35.3",
-          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.35.3",
-          "publishedAt": "2026-12-18T13:59:23Z",
-          "name": "v3.35.3"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dFShU",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.247",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.247",
-          "publishedAt": "2026-12-18T13:21:28Z",
-          "name": "v8.4.247 - Ultralytics 8.4.247 Export and run YOLO models on AXERA NPUs (#27347)"
-        },
-        {
-          "id": "RE_kwDOGNEXps4dEx13",
-          "owner": "vrtmrz",
-          "repo": "obsidian-livesync",
-          "tag": "1.0.57",
-          "url": "https://github.com/vrtmrz/obsidian-livesync/releases/tag/1.0.57",
-          "publishedAt": "2026-12-18T12:47:40Z",
-          "name": "1.0.57"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4dFCX0",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.6",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.6",
-          "publishedAt": "2026-12-18T12:26:47Z",
-          "name": "4.16.6"
-        },
-        {
-          "id": "RE_kwDORSib_s4dFA8c",
-          "owner": "openclaw",
-          "repo": "acpx",
-          "tag": "v0.27.1",
-          "url": "https://github.com/openclaw/acpx/releases/tag/v0.27.1",
-          "publishedAt": "2026-12-18T12:21:56Z",
-          "name": "v0.27.1"
-        },
-        {
-          "id": "RE_kwDOOELNJM4dEurg",
-          "owner": "voidzero-dev",
-          "repo": "vite-plus",
-          "tag": "v1.11.1",
-          "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.11.1",
-          "publishedAt": "2026-12-18T11:14:58Z",
-          "name": "vite-plus v1.11.1"
-        },
-        {
-          "id": "RE_kwDOEE38qM4dEjPR",
-          "owner": "foambubble",
-          "repo": "foam",
-          "tag": "vscode@0.52.0",
-          "url": "https://github.com/foambubble/foam/releases/tag/vscode%400.52.0",
-          "publishedAt": "2026-12-18T10:32:58Z",
-          "name": "vscode@0.52.0"
-        },
-        {
-          "id": "RE_kwDOEE38qM4dEjOa",
-          "owner": "foambubble",
-          "repo": "foam",
-          "tag": "cli@0.49.0",
-          "url": "https://github.com/foambubble/foam/releases/tag/cli%400.49.0",
-          "publishedAt": "2026-12-18T10:32:55Z",
-          "name": "cli@0.49.0"
-        },
-        {
-          "id": "RE_kwDOEE38qM4dEjOA",
-          "owner": "foambubble",
-          "repo": "foam",
-          "tag": "core@0.54.0",
-          "url": "https://github.com/foambubble/foam/releases/tag/core%400.54.0",
-          "publishedAt": "2026-12-18T10:32:54Z",
-          "name": "core@0.54.0"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4dEcwP",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.5",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.5",
-          "publishedAt": "2026-12-18T10:09:55Z",
-          "name": "4.16.5"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dENZR",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.919.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.919.0",
-          "publishedAt": "2026-12-18T09:22:38Z"
-        },
-        {
-          "id": "RE_kwDONQkKUc4dBa9s",
-          "owner": "xtool-org",
-          "repo": "xtool",
-          "tag": "1.25.1",
-          "url": "https://github.com/xtool-org/xtool/releases/tag/1.25.1",
-          "publishedAt": "2026-12-18T09:14:22Z",
-          "name": "v1.25.1"
-        },
-        {
-          "id": "RE_kwDOBlwsqc4dD_ur",
-          "owner": "air-verse",
-          "repo": "air",
-          "tag": "v1.68.0",
-          "url": "https://github.com/air-verse/air/releases/tag/v1.68.0",
-          "publishedAt": "2026-12-18T08:24:53Z",
-          "name": "v1.68.0"
-        },
-        {
-          "id": "RE_kwDOGkmMps4dDvyg",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "4.1.0",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.1.0",
-          "publishedAt": "2026-12-18T07:16:03Z",
-          "name": "4.1.0"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dDqSL",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.246",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.246",
-          "publishedAt": "2026-12-18T06:50:06Z",
-          "name": "v8.4.246 - Ultralytics 8.4.246 Read more text with faster YOLO-OCR on CPU and GPU (#27828)"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dDWgy",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.918.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.918.0",
-          "publishedAt": "2026-12-18T05:11:57Z"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dDKQX",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.917.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.917.0",
-          "publishedAt": "2026-12-18T03:59:13Z"
-        },
-        {
-          "id": "RE_kwDOElf8_c4dCggx",
-          "owner": "Vinzent03",
-          "repo": "obsidian-git",
-          "tag": "2.45.0",
-          "url": "https://github.com/Vinzent03/obsidian-git/releases/tag/2.45.0",
-          "publishedAt": "2026-12-18T00:01:09Z",
-          "name": "2.45.0"
-        }
-      ],
       "2026-12-19": [
         {
           "id": "RE_kwDOCN71Oc4dLclp",
@@ -1874,6 +1578,24 @@
       ],
       "2026-12-25": [
         {
+          "id": "RE_kwDOCnR4Zc4dqzib",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.5.1",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.5.1",
+          "publishedAt": "2026-12-25T21:54:19Z",
+          "name": "v33.5.1"
+        },
+        {
+          "id": "RE_kwDOCnR4Zc4dqwQN",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.5.0",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.5.0",
+          "publishedAt": "2026-12-25T21:36:00Z",
+          "name": "v33.5.0"
+        },
+        {
           "id": "RE_kwDOLFvGAc4dqnKK",
           "owner": "sweetpad-dev",
           "repo": "sweetpad",
@@ -2059,6 +1781,26 @@
           "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.9",
           "publishedAt": "2026-12-25T00:39:54Z",
           "name": "v0.24.9"
+        }
+      ],
+      "2026-12-26": [
+        {
+          "id": "RE_kwDOH-jzvc4drRFZ",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.259",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.259",
+          "publishedAt": "2026-12-26T00:43:10Z",
+          "name": "v8.4.259 - Ultralytics 8.4.259: Improve UltralyticsTracker with HSV color appearance, ProbIoU OBB, and low-FPS stability (#27977)"
+        },
+        {
+          "id": "RE_kwDOUNMECc4dq_pv",
+          "owner": "jdx",
+          "repo": "packslip",
+          "tag": "v1.13.0",
+          "url": "https://github.com/jdx/packslip/releases/tag/v1.13.0",
+          "publishedAt": "2026-12-26T00:22:03Z",
+          "name": "v1.13.0: Signed digests for repository skill files"
         }
       ]
     }
@@ -3618,8 +3360,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4dqQRW",
-        "lastPublishedAt": "2026-12-25T18:42:02Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4drRFZ",
+        "lastPublishedAt": "2026-12-26T00:43:10Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4240,8 +3982,8 @@
         "lastPublishedAt": "2026-04-01T15:16:33Z"
       },
       "JanDeDobbeleer/oh-my-posh": {
-        "lastReleaseId": "RE_kwDOCnR4Zc4dYkJ3",
-        "lastPublishedAt": "2026-12-22T14:27:13Z",
+        "lastReleaseId": "RE_kwDOCnR4Zc4dqzib",
+        "lastPublishedAt": "2026-12-25T21:54:19Z",
         "releaseHistoryCursor": null
       },
       "alyssaxuu/omni": {},
@@ -4431,8 +4173,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/packslip": {
-        "lastReleaseId": "RE_kwDOUNMECc4c3c7n",
-        "lastPublishedAt": "2026-12-22T17:28:36Z",
+        "lastReleaseId": "RE_kwDOUNMECc4dq_pv",
+        "lastPublishedAt": "2026-12-26T00:22:03Z",
         "releaseHistoryCursor": null
       },
       "getsentry/MobileBuildMCP": {
