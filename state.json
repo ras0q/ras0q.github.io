@@ -1785,6 +1785,78 @@
       ],
       "2026-12-26": [
         {
+          "id": "RE_kwDONvYw484dvF3k",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/tanstack-addon@1.0.1",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/tanstack-addon%401.0.1",
+          "publishedAt": "2026-12-26T21:35:53Z",
+          "name": "@arkenv/tanstack-addon@1.0.1"
+        },
+        {
+          "id": "RE_kwDONvYw484dvF2w",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/standard@1.0.1",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/standard%401.0.1",
+          "publishedAt": "2026-12-26T21:35:50Z",
+          "name": "@arkenv/standard@1.0.1"
+        },
+        {
+          "id": "RE_kwDONvYw484dvF2X",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nuxt@1.0.1",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nuxt%401.0.1",
+          "publishedAt": "2026-12-26T21:35:47Z",
+          "name": "@arkenv/nuxt@1.0.1"
+        },
+        {
+          "id": "RE_kwDONvYw484dvF12",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/core@1.0.1",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/core%401.0.1",
+          "publishedAt": "2026-12-26T21:35:44Z",
+          "name": "@arkenv/core@1.0.1"
+        },
+        {
+          "id": "RE_kwDONvYw484dvF1F",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.1",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.1",
+          "publishedAt": "2026-12-26T21:35:41Z",
+          "name": "arkenv@1.0.1"
+        },
+        {
+          "id": "RE_kwDONvYw484dvF0X",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/agent-plugin@1.0.1",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/agent-plugin%401.0.1",
+          "publishedAt": "2026-12-26T21:35:38Z",
+          "name": "@arkenv/agent-plugin@1.0.1"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4du-x4",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.262",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.262",
+          "publishedAt": "2026-12-26T21:00:47Z",
+          "name": "v8.4.262 - Ultralytics 8.4.262: Allow TensorRT 11 on JetPack 7 (#27989)"
+        },
+        {
+          "id": "RE_kwDOPyZEpc4du42f",
+          "owner": "microsoft",
+          "repo": "apm",
+          "tag": "v1.0.2",
+          "url": "https://github.com/microsoft/apm/releases/tag/v1.0.2",
+          "publishedAt": "2026-12-26T20:31:40Z",
+          "name": "v1.0.2"
+        },
+        {
           "id": "RE_kwDONvYw484duuNw",
           "owner": "yamcodes",
           "repo": "arkenv",
@@ -2243,8 +2315,8 @@
         "releaseHistoryCursor": null
       },
       "microsoft/apm": {
-        "lastReleaseId": "RE_kwDOPyZEpc4dgWQx",
-        "lastPublishedAt": "2026-12-23T18:11:00Z",
+        "lastReleaseId": "RE_kwDOPyZEpc4du42f",
+        "lastPublishedAt": "2026-12-26T20:31:40Z",
         "releaseHistoryCursor": null
       },
       "leochiu-a/slidev-workspace": {
@@ -2534,8 +2606,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484duuNw",
-        "lastPublishedAt": "2026-12-26T19:39:30Z",
+        "lastReleaseId": "RE_kwDONvYw484dvF3k",
+        "lastPublishedAt": "2026-12-26T21:35:53Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -3621,8 +3693,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4duH7L",
-        "lastPublishedAt": "2026-12-26T16:42:00Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4du-x4",
+        "lastPublishedAt": "2026-12-26T21:00:47Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
