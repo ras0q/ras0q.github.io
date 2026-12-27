@@ -1952,6 +1952,15 @@
       ],
       "2026-12-27": [
         {
+          "id": "RE_kwDODH8YWs4dztr6",
+          "owner": "directvt",
+          "repo": "vtm",
+          "tag": "v2026.12.27",
+          "url": "https://github.com/directvt/vtm/releases/tag/v2026.12.27",
+          "publishedAt": "2026-12-27T23:09:29Z",
+          "name": "v2026.12.27"
+        },
+        {
           "id": "RE_kwDOO2B60c4dygiD",
           "owner": "anareaty",
           "repo": "pretty-properties",
@@ -3179,8 +3188,8 @@
         "lastPublishedAt": "2026-02-20T01:51:07Z"
       },
       "directvt/vtm": {
-        "lastReleaseId": "RE_kwDODH8YWs4duUDs",
-        "lastPublishedAt": "2026-12-26T17:40:04Z",
+        "lastReleaseId": "RE_kwDODH8YWs4dztr6",
+        "lastPublishedAt": "2026-12-27T23:09:29Z",
         "releaseHistoryCursor": null
       },
       "ikura-hamu/c3": {
