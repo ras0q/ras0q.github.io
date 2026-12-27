@@ -1952,6 +1952,132 @@
       ],
       "2026-12-27": [
         {
+          "id": "RE_kwDOO2B60c4dygiD",
+          "owner": "anareaty",
+          "repo": "pretty-properties",
+          "tag": "2.3.10",
+          "url": "https://github.com/anareaty/pretty-properties/releases/tag/2.3.10",
+          "publishedAt": "2026-12-27T16:52:58Z",
+          "name": "2.3.10"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4dyNwG",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.3",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.3",
+          "publishedAt": "2026-12-27T15:33:21Z",
+          "name": "pixel v0.6.3"
+        },
+        {
+          "id": "RE_kwDONvYw484dyHjD",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/standard@1.0.4",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/standard%401.0.4",
+          "publishedAt": "2026-12-27T15:07:11Z",
+          "name": "@arkenv/standard@1.0.4"
+        },
+        {
+          "id": "RE_kwDONvYw484dyHiT",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/core@1.0.4",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/core%401.0.4",
+          "publishedAt": "2026-12-27T15:07:08Z",
+          "name": "@arkenv/core@1.0.4"
+        },
+        {
+          "id": "RE_kwDONvYw484dyHhd",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.4",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.4",
+          "publishedAt": "2026-12-27T15:07:05Z",
+          "name": "arkenv@1.0.4"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4dyDwd",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.263",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.263",
+          "publishedAt": "2026-12-27T14:51:30Z",
+          "name": "v8.4.263 - Ultralytics 8.4.263: Speed up UltralyticsTracker and integrated inference/tracking pipeline (#28010)"
+        },
+        {
+          "id": "RE_kwDOIIPL1M4dyBIV",
+          "owner": "webpro-nl",
+          "repo": "knip",
+          "tag": "knip@6.59.0",
+          "url": "https://github.com/webpro-nl/knip/releases/tag/knip%406.59.0",
+          "publishedAt": "2026-12-27T14:40:34Z",
+          "name": "Release 6.59.0"
+        },
+        {
+          "id": "RE_kwDONQkKUc4dxxUl",
+          "owner": "xtool-org",
+          "repo": "xtool",
+          "tag": "1.27.0",
+          "url": "https://github.com/xtool-org/xtool/releases/tag/1.27.0",
+          "publishedAt": "2026-12-27T14:40:18Z",
+          "name": "v1.27.0"
+        },
+        {
+          "id": "RE_kwDOBoRDs84dx50g",
+          "owner": "traPtitech",
+          "repo": "traQ",
+          "tag": "v3.34.1",
+          "url": "https://github.com/traPtitech/traQ/releases/tag/v3.34.1",
+          "publishedAt": "2026-12-27T14:09:16Z",
+          "name": "v3.34.1"
+        },
+        {
+          "id": "RE_kwDOFNWFc84dx3LF",
+          "owner": "obsidian-tasks-group",
+          "repo": "obsidian-tasks",
+          "tag": "8.8.1",
+          "url": "https://github.com/obsidian-tasks-group/obsidian-tasks/releases/tag/8.8.1",
+          "publishedAt": "2026-12-27T14:00:39Z",
+          "name": "8.8.1: fix 'checkbox of completed recurring task could appear unchecked in Live Preview'"
+        },
+        {
+          "id": "RE_kwDOIvux3s4dxqWd",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.20",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.20",
+          "publishedAt": "2026-12-27T13:11:00Z",
+          "name": "v2026.12.20: Coding agent plugins, tool-shipped completion files, and safer deferred pruning"
+        },
+        {
+          "id": "RE_kwDOA6cUY84dxqzf",
+          "owner": "jpki",
+          "repo": "myna",
+          "tag": "mpa-v0.8.2",
+          "url": "https://github.com/jpki/myna/releases/tag/mpa-v0.8.2",
+          "publishedAt": "2026-12-27T13:03:26Z",
+          "name": "mpa-v0.8.2"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4dxbq1",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v7.28.0",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.28.0",
+          "publishedAt": "2026-12-27T11:54:07Z",
+          "name": "v7.28.0"
+        },
+        {
+          "id": "RE_kwDOLFvGAc4dxX7C",
+          "owner": "sweetpad-dev",
+          "repo": "sweetpad",
+          "tag": "cli-v0.1.39",
+          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.39",
+          "publishedAt": "2026-12-27T11:35:35Z",
+          "name": "cli-v0.1.39"
+        },
+        {
           "id": "RE_kwDONvYw484dxLLo",
           "owner": "yamcodes",
           "repo": "arkenv",
@@ -2484,8 +2610,8 @@
       },
       "traP-jp/go-proposal-minutes-subscriber": {},
       "anareaty/pretty-properties": {
-        "lastReleaseId": "RE_kwDOO2B60c4dS6k_",
-        "lastPublishedAt": "2026-12-21T16:25:50Z",
+        "lastReleaseId": "RE_kwDOO2B60c4dygiD",
+        "lastPublishedAt": "2026-12-27T16:52:58Z",
         "releaseHistoryCursor": null
       },
       "mehm8128/rehype-toc": {
@@ -2539,8 +2665,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484dxLLo",
-        "lastPublishedAt": "2026-12-27T10:32:07Z",
+        "lastReleaseId": "RE_kwDONvYw484dyHjD",
+        "lastPublishedAt": "2026-12-27T15:07:11Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -2584,8 +2710,8 @@
         "releaseHistoryCursor": null
       },
       "webpro-nl/knip": {
-        "lastReleaseId": "RE_kwDOIIPL1M4dgXLs",
-        "lastPublishedAt": "2026-12-23T18:13:35Z",
+        "lastReleaseId": "RE_kwDOIIPL1M4dyBIV",
+        "lastPublishedAt": "2026-12-27T14:40:34Z",
         "releaseHistoryCursor": null
       },
       "mmulet/term.everything": {},
@@ -2839,8 +2965,8 @@
         "releaseHistoryCursor": null
       },
       "xtool-org/xtool": {
-        "lastReleaseId": "RE_kwDONQkKUc4dQso8",
-        "lastPublishedAt": "2026-12-21T10:09:08Z",
+        "lastReleaseId": "RE_kwDONQkKUc4dxxUl",
+        "lastPublishedAt": "2026-12-27T14:40:18Z",
         "releaseHistoryCursor": null
       },
       "foliojs/pdfkit": {
@@ -3182,8 +3308,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4ds2gQ",
-        "lastPublishedAt": "2026-12-26T10:46:17Z",
+        "lastReleaseId": "RE_kwDOIvux3s4dxqWd",
+        "lastPublishedAt": "2026-12-27T13:11:00Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3240,8 +3366,8 @@
         "lastPublishedAt": "2026-02-17T15:41:47Z"
       },
       "sweetpad-dev/sweetpad": {
-        "lastReleaseId": "RE_kwDOLFvGAc4dty1e",
-        "lastPublishedAt": "2026-12-26T15:13:09Z",
+        "lastReleaseId": "RE_kwDOLFvGAc4dxX7C",
+        "lastPublishedAt": "2026-12-27T11:35:35Z",
         "releaseHistoryCursor": null
       },
       "glzr-io/glazewm": {
@@ -3533,8 +3659,8 @@
       "egonelbre/gophers": {},
       "golang/proposal": {},
       "obsidian-tasks-group/obsidian-tasks": {
-        "lastReleaseId": "RE_kwDOFNWFc84df53r",
-        "lastPublishedAt": "2026-12-23T16:48:33Z",
+        "lastReleaseId": "RE_kwDOFNWFc84dx3LF",
+        "lastPublishedAt": "2026-12-27T14:00:39Z",
         "releaseHistoryCursor": null
       },
       "utterance/utterances": {},
@@ -3626,8 +3752,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4du-x4",
-        "lastPublishedAt": "2026-12-26T21:00:47Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4dyDwd",
+        "lastPublishedAt": "2026-12-27T14:51:30Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -3909,8 +4035,8 @@
         "releaseHistoryCursor": null
       },
       "jpki/myna": {
-        "lastReleaseId": "RE_kwDOA6cUY84W3K5L",
-        "lastPublishedAt": "2026-09-06T11:34:48Z",
+        "lastReleaseId": "RE_kwDOA6cUY84dxqzf",
+        "lastPublishedAt": "2026-12-27T13:03:26Z",
         "releaseHistoryCursor": null
       },
       "SvenTiigi/WhatsNewKit": {
@@ -4260,8 +4386,8 @@
       },
       "olahol/melody": {},
       "traPtitech/traQ": {
-        "lastReleaseId": "RE_kwDOBoRDs84dpJtw",
-        "lastPublishedAt": "2026-12-25T12:58:28Z",
+        "lastReleaseId": "RE_kwDOBoRDs84dx50g",
+        "lastPublishedAt": "2026-12-27T14:09:16Z",
         "releaseHistoryCursor": null
       },
       "ryanoasis/nerd-fonts": {
@@ -4295,8 +4421,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4djbcL",
-        "lastPublishedAt": "2026-12-24T08:27:39Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4dxbq1",
+        "lastPublishedAt": "2026-12-27T11:54:07Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
@@ -4535,8 +4661,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dwj1D",
-        "lastPublishedAt": "2026-12-27T06:57:27Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dyNwG",
+        "lastPublishedAt": "2026-12-27T15:33:21Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
