@@ -1952,6 +1952,114 @@
       ],
       "2026-12-27": [
         {
+          "id": "RE_kwDONvYw484dxLLo",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/standard@1.0.3",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/standard%401.0.3",
+          "publishedAt": "2026-12-27T10:32:07Z",
+          "name": "@arkenv/standard@1.0.3"
+        },
+        {
+          "id": "RE_kwDONvYw484dxLK9",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nuxt@1.0.3",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nuxt%401.0.3",
+          "publishedAt": "2026-12-27T10:32:04Z",
+          "name": "@arkenv/nuxt@1.0.3"
+        },
+        {
+          "id": "RE_kwDONvYw484dxLKb",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nextjs@1.0.1",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nextjs%401.0.1",
+          "publishedAt": "2026-12-27T10:32:01Z",
+          "name": "@arkenv/nextjs@1.0.1"
+        },
+        {
+          "id": "RE_kwDONvYw484dxLJ1",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/core@1.0.3",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/core%401.0.3",
+          "publishedAt": "2026-12-27T10:31:58Z",
+          "name": "@arkenv/core@1.0.3"
+        },
+        {
+          "id": "RE_kwDONvYw484dxLJM",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.3",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.3",
+          "publishedAt": "2026-12-27T10:31:55Z",
+          "name": "arkenv@1.0.3"
+        },
+        {
+          "id": "RE_kwDORKDUAs4dxHa4",
+          "owner": "alberti42",
+          "repo": "zsh-appearance-control",
+          "tag": "v2.3.3",
+          "url": "https://github.com/alberti42/zsh-appearance-control/releases/tag/v2.3.3",
+          "publishedAt": "2026-12-27T10:14:11Z",
+          "name": "v2.3.3"
+        },
+        {
+          "id": "RE_kwDONvYw484dw3Dy",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/standard@1.0.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/standard%401.0.2",
+          "publishedAt": "2026-12-27T08:48:18Z",
+          "name": "@arkenv/standard@1.0.2"
+        },
+        {
+          "id": "RE_kwDONvYw484dw3DH",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nuxt@1.0.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nuxt%401.0.2",
+          "publishedAt": "2026-12-27T08:48:15Z",
+          "name": "@arkenv/nuxt@1.0.2"
+        },
+        {
+          "id": "RE_kwDONvYw484dw3Ce",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/core@1.0.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/core%401.0.2",
+          "publishedAt": "2026-12-27T08:48:12Z",
+          "name": "@arkenv/core@1.0.2"
+        },
+        {
+          "id": "RE_kwDONvYw484dw3Bz",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.2",
+          "publishedAt": "2026-12-27T08:48:09Z",
+          "name": "arkenv@1.0.2"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4dwj1D",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.2",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.2",
+          "publishedAt": "2026-12-27T06:57:27Z",
+          "name": "pixel v0.6.2"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4dwXf5",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.1",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.1",
+          "publishedAt": "2026-12-27T05:38:56Z",
+          "name": "pixel v0.6.1"
+        },
+        {
           "id": "RE_kwDOHJPY_c4dv-6-",
           "owner": "subframe7536",
           "repo": "maple-font",
@@ -2250,8 +2358,8 @@
         "releaseHistoryCursor": null
       },
       "alberti42/zsh-appearance-control": {
-        "lastReleaseId": "RE_kwDORKDUAs4cDBga",
-        "lastPublishedAt": "2026-12-05T18:19:23Z",
+        "lastReleaseId": "RE_kwDORKDUAs4dxHa4",
+        "lastPublishedAt": "2026-12-27T10:14:11Z",
         "releaseHistoryCursor": null
       },
       "DaltonSW/prism": {
@@ -2431,8 +2539,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484dvF3k",
-        "lastPublishedAt": "2026-12-26T21:35:53Z",
+        "lastReleaseId": "RE_kwDONvYw484dxLLo",
+        "lastPublishedAt": "2026-12-27T10:32:07Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -4427,8 +4535,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dteY-",
-        "lastPublishedAt": "2026-12-26T13:46:02Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4dwj1D",
+        "lastPublishedAt": "2026-12-27T06:57:27Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
