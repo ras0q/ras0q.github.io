@@ -1956,6 +1956,121 @@
       ],
       "2026-12-28": [
         {
+          "id": "RE_kwDOHojuL84d3ccE",
+          "owner": "dsherret",
+          "repo": "dax",
+          "tag": "0.50.3",
+          "url": "https://github.com/dsherret/dax/releases/tag/0.50.3",
+          "publishedAt": "2026-12-28T15:30:24Z",
+          "name": "0.50.3"
+        },
+        {
+          "id": "RE_kwDOG-K8R84d25r9",
+          "owner": "windingwind",
+          "repo": "zotero-pdf-translate",
+          "tag": "v2.5.2",
+          "url": "https://github.com/windingwind/zotero-pdf-translate/releases/tag/v2.5.2",
+          "publishedAt": "2026-12-28T13:40:38Z",
+          "name": "Release v2.5.2"
+        },
+        {
+          "id": "RE_kwDODH8YWs4d23Vp",
+          "owner": "directvt",
+          "repo": "vtm",
+          "tag": "v2026.12.28",
+          "url": "https://github.com/directvt/vtm/releases/tag/v2026.12.28",
+          "publishedAt": "2026-12-28T13:35:06Z",
+          "name": "v2026.12.28"
+        },
+        {
+          "id": "RE_kwDOG-K8R84d2z6Z",
+          "owner": "windingwind",
+          "repo": "zotero-pdf-translate",
+          "tag": "v2.5.1",
+          "url": "https://github.com/windingwind/zotero-pdf-translate/releases/tag/v2.5.1",
+          "publishedAt": "2026-12-28T13:21:40Z",
+          "name": "Release v2.5.1"
+        },
+        {
+          "id": "RE_kwDOIvux3s4d2QXw",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.21",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.21",
+          "publishedAt": "2026-12-28T11:33:57Z",
+          "name": "v2026.12.21: Nix on Linux arm64, safe-mode includes, and new update providers for Compose, submodules and flakes"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4d2L0r",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v1.0.0-alpha.4",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v1.0.0-alpha.4",
+          "publishedAt": "2026-12-28T11:24:09Z"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4d2Nq_",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.10",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.10",
+          "publishedAt": "2026-12-28T11:18:36Z",
+          "name": "v1.12.10"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4d2KIY",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.5",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.5",
+          "publishedAt": "2026-12-28T11:08:01Z",
+          "name": "pixel v0.6.5"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4d1524",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.4",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.4",
+          "publishedAt": "2026-12-28T10:09:01Z",
+          "name": "pixel v0.6.4"
+        },
+        {
+          "id": "RE_kwDONvYw484d1wM5",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.5",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.5",
+          "publishedAt": "2026-12-28T09:33:10Z",
+          "name": "arkenv@1.0.5"
+        },
+        {
+          "id": "RE_kwDOGNEXps4d1aNa",
+          "owner": "vrtmrz",
+          "repo": "obsidian-livesync",
+          "tag": "1.0.59",
+          "url": "https://github.com/vrtmrz/obsidian-livesync/releases/tag/1.0.59",
+          "publishedAt": "2026-12-28T08:18:04Z",
+          "name": "1.0.59"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4d1G6y",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v7.28.1",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.28.1",
+          "publishedAt": "2026-12-28T06:45:21Z",
+          "name": "v7.28.1"
+        },
+        {
+          "id": "RE_kwDOQvjuaM4d1B8G",
+          "owner": "ubugeeei-prod",
+          "repo": "vize",
+          "tag": "v1.0.0-alpha.3",
+          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v1.0.0-alpha.3",
+          "publishedAt": "2026-12-28T06:42:54Z"
+        },
+        {
           "id": "RE_kwDOH-jzvc4d0oY6",
           "owner": "ultralytics",
           "repo": "ultralytics",
@@ -2212,8 +2327,8 @@
       },
       "UsUsStudios/manimvim.nvim": {},
       "ubugeeei-prod/vize": {
-        "lastReleaseId": "RE_kwDOQvjuaM4dpA4r",
-        "lastPublishedAt": "2026-12-25T12:32:04Z",
+        "lastReleaseId": "RE_kwDOQvjuaM4d2L0r",
+        "lastPublishedAt": "2026-12-28T11:24:09Z",
         "releaseHistoryCursor": null
       },
       "suin/opx": {
@@ -2444,8 +2559,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484dyHjD",
-        "lastPublishedAt": "2026-12-27T15:07:11Z",
+        "lastReleaseId": "RE_kwDONvYw484d1wM5",
+        "lastPublishedAt": "2026-12-28T09:33:10Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -2789,8 +2904,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4dz_LT",
-        "lastPublishedAt": "2026-12-28T00:29:41Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4d2Nq_",
+        "lastPublishedAt": "2026-12-28T11:18:36Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -2958,8 +3073,8 @@
         "lastPublishedAt": "2026-02-20T01:51:07Z"
       },
       "directvt/vtm": {
-        "lastReleaseId": "RE_kwDODH8YWs4dztr6",
-        "lastPublishedAt": "2026-12-27T23:09:29Z",
+        "lastReleaseId": "RE_kwDODH8YWs4d23Vp",
+        "lastPublishedAt": "2026-12-28T13:35:06Z",
         "releaseHistoryCursor": null
       },
       "ikura-hamu/c3": {
@@ -3087,8 +3202,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4dxqWd",
-        "lastPublishedAt": "2026-12-27T13:11:00Z",
+        "lastReleaseId": "RE_kwDOIvux3s4d2QXw",
+        "lastPublishedAt": "2026-12-28T11:33:57Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3400,8 +3515,8 @@
         "lastPublishedAt": "2026-02-01T23:34:22Z"
       },
       "windingwind/zotero-pdf-translate": {
-        "lastReleaseId": "RE_kwDOG-K8R84X_YBh",
-        "lastPublishedAt": "2026-10-03T11:50:39Z",
+        "lastReleaseId": "RE_kwDOG-K8R84d25r9",
+        "lastPublishedAt": "2026-12-28T13:40:38Z",
         "releaseHistoryCursor": null
       },
       "charmbracelet/freeze": {
@@ -3597,8 +3712,8 @@
         "lastPublishedAt": "2025-02-26T23:56:38Z"
       },
       "dsherret/dax": {
-        "lastReleaseId": "RE_kwDOHojuL84ZvEoU",
-        "lastPublishedAt": "2026-11-02T17:37:45Z",
+        "lastReleaseId": "RE_kwDOHojuL84d3ccE",
+        "lastPublishedAt": "2026-12-28T15:30:24Z",
         "releaseHistoryCursor": null
       },
       "kaityo256/yaml_cv": {},
@@ -3664,8 +3779,8 @@
         "lastPublishedAt": "2024-03-07T07:09:53Z"
       },
       "vrtmrz/obsidian-livesync": {
-        "lastReleaseId": "RE_kwDOGNEXps4dfEbb",
-        "lastPublishedAt": "2026-12-23T14:18:20Z",
+        "lastReleaseId": "RE_kwDOGNEXps4d1aNa",
+        "lastPublishedAt": "2026-12-28T08:18:04Z",
         "releaseHistoryCursor": null
       },
       "gtjamesa/obsidian-livesync": {},
@@ -4200,8 +4315,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4dxbq1",
-        "lastPublishedAt": "2026-12-27T11:54:07Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4d1G6y",
+        "lastPublishedAt": "2026-12-28T06:45:21Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
@@ -4440,8 +4555,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4dyNwG",
-        "lastPublishedAt": "2026-12-27T15:33:21Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4d2KIY",
+        "lastPublishedAt": "2026-12-28T11:08:01Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
