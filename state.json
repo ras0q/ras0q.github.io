@@ -1722,6 +1722,168 @@
       ],
       "2026-12-29": [
         {
+          "id": "RE_kwDODVAw7c4d8Dxl",
+          "owner": "traPtitech",
+          "repo": "traQ_S-UI",
+          "tag": "v3.36.0",
+          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.36.0",
+          "publishedAt": "2026-12-29T11:25:14Z",
+          "name": "v3.36.0"
+        },
+        {
+          "id": "RE_kwDOAvnWV84d7nOa",
+          "owner": "cweill",
+          "repo": "gotests",
+          "tag": "v1.10.2",
+          "url": "https://github.com/cweill/gotests/releases/tag/v1.10.2",
+          "publishedAt": "2026-12-29T09:44:16Z",
+          "name": "v1.10.2"
+        },
+        {
+          "id": "RE_kwDOFYUYQs4d7jBm",
+          "owner": "slidevjs",
+          "repo": "slidev",
+          "tag": "v54.0.0",
+          "url": "https://github.com/slidevjs/slidev/releases/tag/v54.0.0",
+          "publishedAt": "2026-12-29T09:29:20Z",
+          "name": "v54.0.0"
+        },
+        {
+          "id": "RE_kwDOFYUYQs4d7Yfz",
+          "owner": "slidevjs",
+          "repo": "slidev",
+          "tag": "v53.7.0",
+          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.7.0",
+          "publishedAt": "2026-12-29T08:51:22Z",
+          "name": "v53.7.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4d7YML",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.6",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.6",
+          "publishedAt": "2026-12-29T08:50:14Z",
+          "name": "pixel v0.6.6"
+        },
+        {
+          "id": "RE_kwDOCv6UO84d65zJ",
+          "owner": "microsoft",
+          "repo": "PowerToys",
+          "tag": "v0.103.3622",
+          "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622",
+          "publishedAt": "2026-12-29T08:26:51Z",
+          "name": "Release v0.103.3622.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4d7Ceb",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "electron-v45.8.2",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/electron-v45.8.2",
+          "publishedAt": "2026-12-29T07:26:47Z",
+          "name": "electron v45.8.2 (patched)"
+        },
+        {
+          "id": "RE_kwDONOlzK84d62Xd",
+          "owner": "ndc-stone",
+          "repo": "stone_engine",
+          "tag": "0.8.8",
+          "url": "https://github.com/ndc-stone/stone_engine/releases/tag/0.8.8",
+          "publishedAt": "2026-12-29T06:32:01Z",
+          "name": "0.8.8"
+        },
+        {
+          "id": "RE_kwDOM9WtiM4d6ssQ",
+          "owner": "tombi-toml",
+          "repo": "tombi",
+          "tag": "v1.12.11",
+          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.11",
+          "publishedAt": "2026-12-29T05:45:38Z",
+          "name": "v1.12.11"
+        },
+        {
+          "id": "RE_kwDOEXrCM84d6hdZ",
+          "owner": "esm-dev",
+          "repo": "esm.sh",
+          "tag": "v0.3.0",
+          "url": "https://github.com/esm-dev/esm.sh/releases/tag/v0.3.0",
+          "publishedAt": "2026-12-29T04:49:23Z",
+          "name": "CLI v0.3.0"
+        },
+        {
+          "id": "RE_kwDOEXrCM84d6g4_",
+          "owner": "esm-dev",
+          "repo": "esm.sh",
+          "tag": "v150",
+          "url": "https://github.com/esm-dev/esm.sh/releases/tag/v150",
+          "publishedAt": "2026-12-29T04:46:28Z",
+          "name": "Server v150"
+        },
+        {
+          "id": "RE_kwDOPYoUTM4d6cHT",
+          "owner": "Fission-AI",
+          "repo": "OpenSpec",
+          "tag": "v2.5.0",
+          "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.5.0",
+          "publishedAt": "2026-12-29T04:22:35Z",
+          "name": "v2.5.0"
+        },
+        {
+          "id": "RE_kwDOSU62XM4d6b-q",
+          "owner": "pkgdeps",
+          "repo": "automerge-gate",
+          "tag": "v5.2.1",
+          "url": "https://github.com/pkgdeps/automerge-gate/releases/tag/v5.2.1",
+          "publishedAt": "2026-12-29T04:21:56Z",
+          "name": "v5.2.1"
+        },
+        {
+          "id": "RE_kwDOFYUYQs4d6aXF",
+          "owner": "slidevjs",
+          "repo": "slidev",
+          "tag": "v53.6.0",
+          "url": "https://github.com/slidevjs/slidev/releases/tag/v53.6.0",
+          "publishedAt": "2026-12-29T04:13:43Z",
+          "name": "v53.6.0"
+        },
+        {
+          "id": "RE_kwDOFHnna84d6X9A",
+          "owner": "charmbracelet",
+          "repo": "lipgloss",
+          "tag": "v2.1.2",
+          "url": "https://github.com/charmbracelet/lipgloss/releases/tag/v2.1.2",
+          "publishedAt": "2026-12-29T04:01:12Z",
+          "name": "v2.1.2"
+        },
+        {
+          "id": "RE_kwDODeVIac4d6X8s",
+          "owner": "charmbracelet",
+          "repo": "bubbletea",
+          "tag": "v2.4.2",
+          "url": "https://github.com/charmbracelet/bubbletea/releases/tag/v2.4.2",
+          "publishedAt": "2026-12-29T04:01:11Z",
+          "name": "v2.4.2"
+        },
+        {
+          "id": "RE_kwDONvYw484d6Thx",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.7",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.7",
+          "publishedAt": "2026-12-29T03:38:34Z",
+          "name": "arkenv@1.0.7"
+        },
+        {
+          "id": "RE_kwDODRcWac4d6Pyt",
+          "owner": "charmbracelet",
+          "repo": "glow",
+          "tag": "v3.1.1",
+          "url": "https://github.com/charmbracelet/glow/releases/tag/v3.1.1",
+          "publishedAt": "2026-12-29T03:20:50Z",
+          "name": "v3.1.1"
+        },
+        {
           "id": "RE_kwDOSU62XM4d507L",
           "owner": "pkgdeps",
           "repo": "automerge-gate",
@@ -1864,8 +2026,8 @@
         "releaseHistoryCursor": null
       },
       "pkgdeps/automerge-gate": {
-        "lastReleaseId": "RE_kwDOSU62XM4d507L",
-        "lastPublishedAt": "2026-12-29T01:09:19Z",
+        "lastReleaseId": "RE_kwDOSU62XM4d6b-q",
+        "lastPublishedAt": "2026-12-29T04:21:56Z",
         "releaseHistoryCursor": null
       },
       "ikura-hamu/ooo": {},
@@ -2024,8 +2186,8 @@
         "releaseHistoryCursor": null
       },
       "Fission-AI/OpenSpec": {
-        "lastReleaseId": "RE_kwDOPYoUTM4dTjha",
-        "lastPublishedAt": "2026-12-21T18:36:01Z",
+        "lastReleaseId": "RE_kwDOPYoUTM4d6cHT",
+        "lastPublishedAt": "2026-12-29T04:22:35Z",
         "releaseHistoryCursor": null
       },
       "alberti42/zsh-appearance-control": {
@@ -2210,8 +2372,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484d4pj8",
-        "lastPublishedAt": "2026-12-28T19:50:38Z",
+        "lastReleaseId": "RE_kwDONvYw484d6Thx",
+        "lastPublishedAt": "2026-12-29T03:38:34Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -2266,8 +2428,8 @@
         "releaseHistoryCursor": null
       },
       "traPtitech/traQ_S-UI": {
-        "lastReleaseId": "RE_kwDODVAw7c4dFe6N",
-        "lastPublishedAt": "2026-12-18T13:59:23Z",
+        "lastReleaseId": "RE_kwDODVAw7c4d8Dxl",
+        "lastPublishedAt": "2026-12-29T11:25:14Z",
         "releaseHistoryCursor": null
       },
       "yadm-dev/yadm": {},
@@ -2436,8 +2598,8 @@
         "releaseHistoryCursor": null
       },
       "charmbracelet/glow": {
-        "lastReleaseId": "RE_kwDODRcWac4bryZ4",
-        "lastPublishedAt": "2026-12-01T08:21:37Z",
+        "lastReleaseId": "RE_kwDODRcWac4d6Pyt",
+        "lastPublishedAt": "2026-12-29T03:20:50Z",
         "releaseHistoryCursor": null
       },
       "google-gemini/gemini-cli": {
@@ -2555,8 +2717,8 @@
         "releaseHistoryCursor": null
       },
       "tombi-toml/tombi": {
-        "lastReleaseId": "RE_kwDOM9WtiM4d2Nq_",
-        "lastPublishedAt": "2026-12-28T11:18:36Z",
+        "lastReleaseId": "RE_kwDOM9WtiM4d6ssQ",
+        "lastPublishedAt": "2026-12-29T05:45:38Z",
         "releaseHistoryCursor": null
       },
       "ManimCommunity/manim": {
@@ -2704,8 +2866,8 @@
       "sheepla/renedit": {},
       "mazrean/deno-mcp-server": {},
       "ndc-stone/stone_engine": {
-        "lastReleaseId": "RE_kwDONOlzK84cnFsT",
-        "lastPublishedAt": "2026-12-13T01:59:36Z",
+        "lastReleaseId": "RE_kwDONOlzK84d62Xd",
+        "lastPublishedAt": "2026-12-29T06:32:01Z",
         "releaseHistoryCursor": null
       },
       "microsoft/typescript-go": {
@@ -2814,8 +2976,8 @@
         "lastPublishedAt": "2025-03-15T06:49:00Z"
       },
       "esm-dev/esm.sh": {
-        "lastReleaseId": "RE_kwDOEXrCM84b2oSM",
-        "lastPublishedAt": "2026-12-03T05:42:54Z",
+        "lastReleaseId": "RE_kwDOEXrCM84d6hdZ",
+        "lastPublishedAt": "2026-12-29T04:49:23Z",
         "releaseHistoryCursor": null
       },
       "stackblitz-labs/pkg.pr.new": {},
@@ -3120,8 +3282,8 @@
       },
       "H4kor/fedi-games": {},
       "microsoft/PowerToys": {
-        "lastReleaseId": "RE_kwDOCv6UO84ctVmY",
-        "lastPublishedAt": "2026-12-22T08:01:18Z",
+        "lastReleaseId": "RE_kwDOCv6UO84d65zJ",
+        "lastPublishedAt": "2026-12-29T08:26:51Z",
         "releaseHistoryCursor": null
       },
       "SSlime-s/authjs-traq-sample": {},
@@ -3139,8 +3301,8 @@
       },
       "kyosu-1/passkey-go-example": {},
       "slidevjs/slidev": {
-        "lastReleaseId": "RE_kwDOFYUYQs4dPZms",
-        "lastPublishedAt": "2026-12-21T01:21:14Z",
+        "lastReleaseId": "RE_kwDOFYUYQs4d7jBm",
+        "lastPublishedAt": "2026-12-29T09:29:20Z",
         "releaseHistoryCursor": null
       },
       "Striffly/mailspring-avatars": {
@@ -3841,13 +4003,13 @@
         "releaseHistoryCursor": null
       },
       "charmbracelet/lipgloss": {
-        "lastReleaseId": "RE_kwDOFHnna84ak02n",
-        "lastPublishedAt": "2026-11-15T06:35:57Z",
+        "lastReleaseId": "RE_kwDOFHnna84d6X9A",
+        "lastPublishedAt": "2026-12-29T04:01:12Z",
         "releaseHistoryCursor": null
       },
       "charmbracelet/bubbletea": {
-        "lastReleaseId": "RE_kwDODeVIac4c4HkS",
-        "lastPublishedAt": "2026-12-16T08:29:22Z",
+        "lastReleaseId": "RE_kwDODeVIac4d6X8s",
+        "lastPublishedAt": "2026-12-29T04:01:11Z",
         "releaseHistoryCursor": null
       },
       "viraptor/reverse-interview": {},
@@ -4039,8 +4201,8 @@
       },
       "golang/go": {},
       "cweill/gotests": {
-        "lastReleaseId": "RE_kwDOAvnWV84d5ebf",
-        "lastPublishedAt": "2026-12-28T23:19:54Z",
+        "lastReleaseId": "RE_kwDOAvnWV84d7nOa",
+        "lastPublishedAt": "2026-12-29T09:44:16Z",
         "releaseHistoryCursor": null
       },
       "air-verse/air": {
@@ -4206,8 +4368,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4d2KIY",
-        "lastPublishedAt": "2026-12-28T11:08:01Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4d7YML",
+        "lastPublishedAt": "2026-12-29T08:50:14Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
