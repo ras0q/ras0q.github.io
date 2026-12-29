@@ -1722,6 +1722,123 @@
       ],
       "2026-12-29": [
         {
+          "id": "RE_kwDOTPb-Hc4d-VrR",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.8",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.8",
+          "publishedAt": "2026-12-29T19:03:52Z",
+          "name": "pixel v0.6.8"
+        },
+        {
+          "id": "RE_kwDORsUayc4d97fJ",
+          "owner": "babarot",
+          "repo": "gh-infra",
+          "tag": "v0.27.1",
+          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.27.1",
+          "publishedAt": "2026-12-29T17:40:50Z",
+          "name": "v0.27.1"
+        },
+        {
+          "id": "RE_kwDOH1-qgs4d9qMw",
+          "owner": "jetify-com",
+          "repo": "devbox",
+          "tag": "0.23.3",
+          "url": "https://github.com/jetify-com/devbox/releases/tag/0.23.3",
+          "publishedAt": "2026-12-29T17:18:12Z",
+          "name": "0.23.3"
+        },
+        {
+          "id": "RE_kwDORsUayc4d9jhb",
+          "owner": "babarot",
+          "repo": "gh-infra",
+          "tag": "v0.27.0",
+          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.27.0",
+          "publishedAt": "2026-12-29T16:28:09Z",
+          "name": "v0.27.0"
+        },
+        {
+          "id": "RE_kwDOMtN2Z84d9YgD",
+          "owner": "eyemono-moe",
+          "repo": "streets",
+          "tag": "v1.30.0",
+          "url": "https://github.com/eyemono-moe/streets/releases/tag/v1.30.0",
+          "publishedAt": "2026-12-29T15:52:56Z",
+          "name": "v1.30.0"
+        },
+        {
+          "id": "RE_kwDOFOI1Cc4d9MGx",
+          "owner": "vslinko",
+          "repo": "obsidian-outliner",
+          "tag": "2026.12.0",
+          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/2026.12.0",
+          "publishedAt": "2026-12-29T15:16:01Z",
+          "name": "2026.12.0"
+        },
+        {
+          "id": "RE_kwDODVAw7c4d9J2L",
+          "owner": "traPtitech",
+          "repo": "traQ_S-UI",
+          "tag": "v3.36.1",
+          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.36.1",
+          "publishedAt": "2026-12-29T15:09:48Z",
+          "name": "v3.36.1"
+        },
+        {
+          "id": "RE_kwDOE4c3is4d86s5",
+          "owner": "mantinedev",
+          "repo": "mantine",
+          "tag": "9.9.3",
+          "url": "https://github.com/mantinedev/mantine/releases/tag/9.9.3",
+          "publishedAt": "2026-12-29T14:26:32Z",
+          "name": "9.9.3"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4d8wEd",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.7",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.7",
+          "publishedAt": "2026-12-29T13:54:26Z",
+          "name": "pixel v0.6.7"
+        },
+        {
+          "id": "RE_kwDONvYw484d8nYk",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/tanstack-addon@1.0.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/tanstack-addon%401.0.2",
+          "publishedAt": "2026-12-29T13:26:55Z",
+          "name": "@arkenv/tanstack-addon@1.0.2"
+        },
+        {
+          "id": "RE_kwDONvYw484d8nXh",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/nextjs@1.0.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/nextjs%401.0.2",
+          "publishedAt": "2026-12-29T13:26:52Z",
+          "name": "@arkenv/nextjs@1.0.2"
+        },
+        {
+          "id": "RE_kwDONvYw484d8nWZ",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.8",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.8",
+          "publishedAt": "2026-12-29T13:26:49Z",
+          "name": "arkenv@1.0.8"
+        },
+        {
+          "id": "RE_kwDONvYw484d8nVa",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "@arkenv/agent-plugin@1.0.2",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/%40arkenv/agent-plugin%401.0.2",
+          "publishedAt": "2026-12-29T13:26:46Z",
+          "name": "@arkenv/agent-plugin@1.0.2"
+        },
+        {
           "id": "RE_kwDODVAw7c4d8Dxl",
           "owner": "traPtitech",
           "repo": "traQ_S-UI",
@@ -2048,8 +2165,8 @@
         "releaseHistoryCursor": null
       },
       "babarot/gh-infra": {
-        "lastReleaseId": "RE_kwDORsUayc4d5q3C",
-        "lastPublishedAt": "2026-12-29T00:21:14Z",
+        "lastReleaseId": "RE_kwDORsUayc4d97fJ",
+        "lastPublishedAt": "2026-12-29T17:40:50Z",
         "releaseHistoryCursor": null
       },
       "ras0q/noy": {
@@ -2372,8 +2489,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484d6Thx",
-        "lastPublishedAt": "2026-12-29T03:38:34Z",
+        "lastReleaseId": "RE_kwDONvYw484d8nYk",
+        "lastPublishedAt": "2026-12-29T13:26:55Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -2428,8 +2545,8 @@
         "releaseHistoryCursor": null
       },
       "traPtitech/traQ_S-UI": {
-        "lastReleaseId": "RE_kwDODVAw7c4d8Dxl",
-        "lastPublishedAt": "2026-12-29T11:25:14Z",
+        "lastReleaseId": "RE_kwDODVAw7c4d9J2L",
+        "lastPublishedAt": "2026-12-29T15:09:48Z",
         "releaseHistoryCursor": null
       },
       "yadm-dev/yadm": {},
@@ -3035,8 +3152,8 @@
         "releaseHistoryCursor": null
       },
       "eyemono-moe/streets": {
-        "lastReleaseId": "RE_kwDOMtN2Z84dt8E-",
-        "lastPublishedAt": "2026-12-26T15:52:03Z",
+        "lastReleaseId": "RE_kwDOMtN2Z84d9YgD",
+        "lastPublishedAt": "2026-12-29T15:52:56Z",
         "releaseHistoryCursor": null
       },
       "zama-ai/concrete-ml": {
@@ -3449,8 +3566,8 @@
         "lastPublishedAt": "2023-10-16T02:12:45Z"
       },
       "vslinko/obsidian-outliner": {
-        "lastReleaseId": "RE_kwDOFOI1Cc4dpv2-",
-        "lastPublishedAt": "2026-12-25T16:02:17Z",
+        "lastReleaseId": "RE_kwDOFOI1Cc4d9MGx",
+        "lastPublishedAt": "2026-12-29T15:16:01Z",
         "releaseHistoryCursor": null
       },
       "omnivore-app/omnivore": {
@@ -3709,8 +3826,8 @@
       "toshusai/one": {},
       "twitter/the-algorithm": {},
       "mantinedev/mantine": {
-        "lastReleaseId": "RE_kwDOE4c3is4dkFgK",
-        "lastPublishedAt": "2026-12-24T11:07:16Z",
+        "lastReleaseId": "RE_kwDOE4c3is4d86s5",
+        "lastPublishedAt": "2026-12-29T14:26:32Z",
         "releaseHistoryCursor": null
       },
       "mgechev/revive": {
@@ -3831,8 +3948,8 @@
         "releaseHistoryCursor": null
       },
       "jetify-com/devbox": {
-        "lastReleaseId": "RE_kwDOH1-qgs4dZYvA",
-        "lastPublishedAt": "2026-12-22T17:20:29Z",
+        "lastReleaseId": "RE_kwDOH1-qgs4d9qMw",
+        "lastPublishedAt": "2026-12-29T17:18:12Z",
         "releaseHistoryCursor": null
       },
       "fedibird/mastodon": {},
@@ -4368,8 +4485,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4d7YML",
-        "lastPublishedAt": "2026-12-29T08:50:14Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4d-VrR",
+        "lastPublishedAt": "2026-12-29T19:03:52Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
