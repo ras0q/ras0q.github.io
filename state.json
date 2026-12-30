@@ -1785,6 +1785,35 @@
           "publishedAt": "2026-12-29T00:21:14Z",
           "name": "v0.26.1"
         }
+      ],
+      "2026-12-30": [
+        {
+          "id": "RE_kwDOPn2YWs4eB72d",
+          "owner": "docker",
+          "repo": "docker-agent",
+          "tag": "v1.175.0",
+          "url": "https://github.com/docker/docker-agent/releases/tag/v1.175.0",
+          "publishedAt": "2026-12-30T11:23:17Z",
+          "name": "v1.175.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4eBy9I",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.22",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.22",
+          "publishedAt": "2026-12-30T11:02:54Z",
+          "name": "v2026.12.22: Dependency updates for more ecosystems and Git hosts, static shims, and Nix source builds"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4d_8Wn",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.266",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.266",
+          "publishedAt": "2026-12-30T02:02:14Z",
+          "name": "v8.4.266 - Ultralytics 8.4.266: Track with ReID without a second model (#28007)"
+        }
       ]
     }
   },
@@ -2266,8 +2295,8 @@
         "releaseHistoryCursor": null
       },
       "docker/docker-agent": {
-        "lastReleaseId": "RE_kwDOPn2YWs4deq2H",
-        "lastPublishedAt": "2026-12-23T12:51:18Z",
+        "lastReleaseId": "RE_kwDOPn2YWs4eB72d",
+        "lastPublishedAt": "2026-12-30T11:23:17Z",
         "releaseHistoryCursor": null
       },
       "apple/swift-homomorphic-encryption": {
@@ -2899,8 +2928,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4d2QXw",
-        "lastPublishedAt": "2026-12-28T11:33:57Z",
+        "lastReleaseId": "RE_kwDOIvux3s4eBy9I",
+        "lastPublishedAt": "2026-12-30T11:02:54Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3343,8 +3372,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4d4pnY",
-        "lastPublishedAt": "2026-12-28T19:50:50Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4d_8Wn",
+        "lastPublishedAt": "2026-12-30T02:02:14Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
