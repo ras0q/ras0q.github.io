@@ -2,266 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "days": {
-      "2026-12-22": [
-        {
-          "id": "RE_kwDOGkmMps4dbexm",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "4.3.1",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.3.1",
-          "publishedAt": "2026-12-22T23:45:10Z",
-          "name": "4.3.1"
-        },
-        {
-          "id": "RE_kwDOF9Sih84dbXTt",
-          "owner": "aquaproj",
-          "repo": "aqua",
-          "tag": "v2.66.7",
-          "url": "https://github.com/aquaproj/aqua/releases/tag/v2.66.7",
-          "publishedAt": "2026-12-22T23:19:53Z"
-        },
-        {
-          "id": "RE_kwDOK-QCA84dbR5I",
-          "owner": "olimorris",
-          "repo": "codecompanion.nvim",
-          "tag": "v20.7.0",
-          "url": "https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.7.0",
-          "publishedAt": "2026-12-22T23:02:38Z",
-          "name": "v20.7.0"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4dbAig",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.10",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.10",
-          "publishedAt": "2026-12-22T22:18:33Z",
-          "name": "4.16.10"
-        },
-        {
-          "id": "RE_kwDOD6MHws4dZMeT",
-          "owner": "obsidianmd",
-          "repo": "obsidian-releases",
-          "tag": "v1.16.2",
-          "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
-          "publishedAt": "2026-12-22T21:52:36Z",
-          "name": "1.16.2"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4daYGm",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.9",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.9",
-          "publishedAt": "2026-12-22T20:02:00Z",
-          "name": "4.16.9"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4daKpW",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.254",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.254",
-          "publishedAt": "2026-12-22T19:21:39Z",
-          "name": "v8.4.254 - Ultralytics 8.4.254 Export YOLO models for Axelera Europa and fix RKNN INT8 accuracy (#27894)"
-        },
-        {
-          "id": "RE_kwDOUNMECc4c3c7n",
-          "owner": "jdx",
-          "repo": "packslip",
-          "tag": "v1.12.2",
-          "url": "https://github.com/jdx/packslip/releases/tag/v1.12.2",
-          "publishedAt": "2026-12-22T17:28:36Z",
-          "name": "v1.12.2: Warn when an install removes previously exported commands"
-        },
-        {
-          "id": "RE_kwDOMtN2Z84dZl1_",
-          "owner": "eyemono-moe",
-          "repo": "streets",
-          "tag": "v1.28.0",
-          "url": "https://github.com/eyemono-moe/streets/releases/tag/v1.28.0",
-          "publishedAt": "2026-12-22T17:26:51Z",
-          "name": "v1.28.0"
-        },
-        {
-          "id": "RE_kwDOH1-qgs4dZYvA",
-          "owner": "jetify-com",
-          "repo": "devbox",
-          "tag": "0.23.2",
-          "url": "https://github.com/jetify-com/devbox/releases/tag/0.23.2",
-          "publishedAt": "2026-12-22T17:20:29Z",
-          "name": "0.23.2"
-        },
-        {
-          "id": "RE_kwDORWiFDM4dZjgZ",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.24",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.24",
-          "publishedAt": "2026-12-22T17:20:02Z",
-          "name": "v2.2.24"
-        },
-        {
-          "id": "RE_kwDOM9WtiM4dYyno",
-          "owner": "tombi-toml",
-          "repo": "tombi",
-          "tag": "v1.12.2",
-          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.2",
-          "publishedAt": "2026-12-22T15:04:55Z",
-          "name": "v1.12.2"
-        },
-        {
-          "id": "RE_kwDOB_QrUM4dYCU5",
-          "owner": "denoland",
-          "repo": "deno",
-          "tag": "v2.9.10",
-          "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
-          "publishedAt": "2026-12-22T15:00:04Z",
-          "name": "v2.9.10"
-        },
-        {
-          "id": "RE_kwDOCnR4Zc4dYkJ3",
-          "owner": "JanDeDobbeleer",
-          "repo": "oh-my-posh",
-          "tag": "v33.4.4",
-          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.4.4",
-          "publishedAt": "2026-12-22T14:27:13Z",
-          "name": "v33.4.4"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4dYPCd",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.8",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.8",
-          "publishedAt": "2026-12-22T13:30:11Z",
-          "name": "4.16.8"
-        },
-        {
-          "id": "RE_kwDORSib_s4dYORn",
-          "owner": "openclaw",
-          "repo": "acpx",
-          "tag": "v0.27.2",
-          "url": "https://github.com/openclaw/acpx/releases/tag/v0.27.2",
-          "publishedAt": "2026-12-22T13:28:01Z",
-          "name": "v0.27.2"
-        },
-        {
-          "id": "RE_kwDOPAlvYM4dYNVG",
-          "owner": "agentclientprotocol",
-          "repo": "agent-client-protocol",
-          "tag": "schema-v1.39.1",
-          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/schema-v1.39.1",
-          "publishedAt": "2026-12-22T13:25:21Z",
-          "name": "Schema v1.39.1"
-        },
-        {
-          "id": "RE_kwDOPAlvYM4dYNUU",
-          "owner": "agentclientprotocol",
-          "repo": "agent-client-protocol",
-          "tag": "v1.26.1",
-          "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.26.1",
-          "publishedAt": "2026-12-22T13:25:19Z",
-          "name": "Rust Crate v1.26.1"
-        },
-        {
-          "id": "RE_kwDOVLaI-84dX0tp",
-          "owner": "petamoriken",
-          "repo": "yuzuko",
-          "tag": "v0.6.0",
-          "url": "https://github.com/petamoriken/yuzuko/releases/tag/v0.6.0",
-          "publishedAt": "2026-12-22T12:14:21Z",
-          "name": "v0.6.0"
-        },
-        {
-          "id": "RE_kwDONrCobc4dXjvE",
-          "owner": "made-in-common",
-          "repo": "node-modules-inspector",
-          "tag": "v2.8.0",
-          "url": "https://github.com/made-in-common/node-modules-inspector/releases/tag/v2.8.0",
-          "publishedAt": "2026-12-22T11:34:10Z",
-          "name": "v2.8.0"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4dWsjM",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.16.7",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.7",
-          "publishedAt": "2026-12-22T08:38:09Z",
-          "name": "4.16.7"
-        },
-        {
-          "id": "RE_kwDOCv6UO84ctVmY",
-          "owner": "microsoft",
-          "repo": "PowerToys",
-          "tag": "v0.103.3551",
-          "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551",
-          "publishedAt": "2026-12-22T08:01:18Z",
-          "name": "Release v0.103.3551"
-        },
-        {
-          "id": "RE_kwDOCnR4Zc4dWVwt",
-          "owner": "JanDeDobbeleer",
-          "repo": "oh-my-posh",
-          "tag": "v33.4.3",
-          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.4.3",
-          "publishedAt": "2026-12-22T07:11:51Z",
-          "name": "v33.4.3"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dWGPq",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.928.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.928.0",
-          "publishedAt": "2026-12-22T06:10:58Z"
-        },
-        {
-          "id": "RE_kwDOA4rpZM4dV-B1",
-          "owner": "outline",
-          "repo": "outline",
-          "tag": "v1.14.1",
-          "url": "https://github.com/outline/outline/releases/tag/v1.14.1",
-          "publishedAt": "2026-12-22T05:28:44Z",
-          "name": "v1.14.1"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dV4tL",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.927.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.927.0",
-          "publishedAt": "2026-12-22T05:03:58Z"
-        },
-        {
-          "id": "RE_kwDOBbx18s4dV0qk",
-          "owner": "revive-lint",
-          "repo": "revive",
-          "tag": "v1.18.0",
-          "url": "https://github.com/revive-lint/revive/releases/tag/v1.18.0",
-          "publishedAt": "2026-12-22T04:37:02Z",
-          "name": "v1.18.0"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dVXpj",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.253",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.253",
-          "publishedAt": "2026-12-22T02:10:10Z",
-          "name": "v8.4.253 - ultralytics 8.4.253 Native YOLO26-OCR and hybrid PDF support (#27863)"
-        }
-      ],
       "2026-12-23": [
         {
           "id": "RE_kwDORSib_s4dhmHt",
@@ -1722,6 +1471,24 @@
       ],
       "2026-12-29": [
         {
+          "id": "RE_kwDOII1H084d_hnx",
+          "owner": "raphamorim",
+          "repo": "rio",
+          "tag": "v0.6.1",
+          "url": "https://github.com/raphamorim/rio/releases/tag/v0.6.1",
+          "publishedAt": "2026-12-29T23:52:36Z",
+          "name": "v0.6.1"
+        },
+        {
+          "id": "RE_kwDOE7TOLM4d-jtr",
+          "owner": "evrone",
+          "repo": "go-clean-template",
+          "tag": "v1.19.6",
+          "url": "https://github.com/evrone/go-clean-template/releases/tag/v1.19.6",
+          "publishedAt": "2026-12-29T19:50:30Z",
+          "name": "v1.19.6"
+        },
+        {
           "id": "RE_kwDOTPb-Hc4d-VrR",
           "owner": "zenbu-labs",
           "repo": "terminal-browser",
@@ -2681,8 +2448,8 @@
         "lastPublishedAt": "2025-01-24T05:45:27Z"
       },
       "raphamorim/rio": {
-        "lastReleaseId": "RE_kwDOII1H084dtJjZ",
-        "lastPublishedAt": "2026-12-26T12:12:18Z",
+        "lastReleaseId": "RE_kwDOII1H084d_hnx",
+        "lastPublishedAt": "2026-12-29T23:52:36Z",
         "releaseHistoryCursor": null
       },
       "him0/gh-sync": {
@@ -4106,8 +3873,8 @@
         "releaseHistoryCursor": null
       },
       "evrone/go-clean-template": {
-        "lastReleaseId": "RE_kwDOE7TOLM4dqE1U",
-        "lastPublishedAt": "2026-12-25T17:45:40Z",
+        "lastReleaseId": "RE_kwDOE7TOLM4d-jtr",
+        "lastPublishedAt": "2026-12-29T19:50:30Z",
         "releaseHistoryCursor": null
       },
       "uber-go/guide": {
