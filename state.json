@@ -1788,6 +1788,60 @@
       ],
       "2026-12-30": [
         {
+          "id": "RE_kwDOPrEI7s4eDym5",
+          "owner": "Gaurav-Gosain",
+          "repo": "tuios",
+          "tag": "v0.14.0",
+          "url": "https://github.com/Gaurav-Gosain/tuios/releases/tag/v0.14.0",
+          "publishedAt": "2026-12-30T17:52:11Z",
+          "name": "v0.14.0"
+        },
+        {
+          "id": "RE_kwDOBlwsqc4eDVQa",
+          "owner": "air-verse",
+          "repo": "air",
+          "tag": "v1.69.0",
+          "url": "https://github.com/air-verse/air/releases/tag/v1.69.0",
+          "publishedAt": "2026-12-30T16:18:06Z",
+          "name": "v1.69.0"
+        },
+        {
+          "id": "RE_kwDONvYw484eDGH9",
+          "owner": "yamcodes",
+          "repo": "arkenv",
+          "tag": "arkenv@1.0.9",
+          "url": "https://github.com/yamcodes/arkenv/releases/tag/arkenv%401.0.9",
+          "publishedAt": "2026-12-30T15:28:20Z",
+          "name": "arkenv@1.0.9"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4eCa95",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.267",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.267",
+          "publishedAt": "2026-12-30T13:12:39Z",
+          "name": "v8.4.267 - Ultralytics 8.4.267: Improve accuracy of short and medium trainings with length-aware weight averaging (#28097)"
+        },
+        {
+          "id": "RE_kwDOEDZuds4eCanM",
+          "owner": "honkit",
+          "repo": "honkit",
+          "tag": "v8.2.0",
+          "url": "https://github.com/honkit/honkit/releases/tag/v8.2.0",
+          "publishedAt": "2026-12-30T13:11:27Z",
+          "name": "Release v8.2.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4eCRzN",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "electron-v45.8.3",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/electron-v45.8.3",
+          "publishedAt": "2026-12-30T12:41:51Z",
+          "name": "electron v45.8.3 (patched)"
+        },
+        {
           "id": "RE_kwDOPn2YWs4eB72d",
           "owner": "docker",
           "repo": "docker-agent",
@@ -2257,8 +2311,8 @@
       },
       "kamecha/bimove": {},
       "Gaurav-Gosain/tuios": {
-        "lastReleaseId": "RE_kwDOPrEI7s4aq241",
-        "lastPublishedAt": "2026-11-16T18:43:47Z",
+        "lastReleaseId": "RE_kwDOPrEI7s4eDym5",
+        "lastPublishedAt": "2026-12-30T17:52:11Z",
         "releaseHistoryCursor": null
       },
       "Monster0506/obsidian-neovim": {},
@@ -2285,8 +2339,8 @@
       },
       "ghostty-org/ghostty": {},
       "yamcodes/arkenv": {
-        "lastReleaseId": "RE_kwDONvYw484d8nYk",
-        "lastPublishedAt": "2026-12-29T13:26:55Z",
+        "lastReleaseId": "RE_kwDONvYw484eDGH9",
+        "lastPublishedAt": "2026-12-30T15:28:20Z",
         "releaseHistoryCursor": null
       },
       "suzuki-shunsuke/github-comment": {
@@ -3372,8 +3426,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4d_8Wn",
-        "lastPublishedAt": "2026-12-30T02:02:14Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4eCa95",
+        "lastPublishedAt": "2026-12-30T13:12:39Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4000,8 +4054,8 @@
       },
       "alyssaxuu/omni": {},
       "honkit/honkit": {
-        "lastReleaseId": "RE_kwDOEDZuds4blNOe",
-        "lastPublishedAt": "2026-11-29T23:10:21Z",
+        "lastReleaseId": "RE_kwDOEDZuds4eCanM",
+        "lastPublishedAt": "2026-12-30T13:11:27Z",
         "releaseHistoryCursor": null
       },
       "olahol/melody": {},
@@ -4119,8 +4173,8 @@
         "releaseHistoryCursor": null
       },
       "air-verse/air": {
-        "lastReleaseId": "RE_kwDOBlwsqc4dD_ur",
-        "lastPublishedAt": "2026-12-18T08:24:53Z",
+        "lastReleaseId": "RE_kwDOBlwsqc4eDVQa",
+        "lastPublishedAt": "2026-12-30T16:18:06Z",
         "releaseHistoryCursor": null
       },
       "AlecAivazis/survey": {
@@ -4281,8 +4335,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4d-VrR",
-        "lastPublishedAt": "2026-12-29T19:03:52Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4eCRzN",
+        "lastPublishedAt": "2026-12-30T12:41:51Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
@@ -4303,6 +4357,11 @@
       "made-in-common/node-modules-inspector": {
         "lastReleaseId": "RE_kwDONrCobc4dXjvE",
         "lastPublishedAt": "2026-12-22T11:34:10Z",
+        "releaseHistoryCursor": null
+      },
+      "fchimpan/offby": {
+        "lastPublishedAt": "2026-12-29T13:17:08Z",
+        "lastReleaseId": "RE_kwDORhibMc4d8kVo",
         "releaseHistoryCursor": null
       }
     }
