@@ -1702,6 +1702,132 @@
       ],
       "2026-12-31": [
         {
+          "id": "RE_kwDOH-jzvc4eJGPZ",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.270",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.270",
+          "publishedAt": "2026-12-31T18:23:06Z",
+          "name": "v8.4.270 - ultralytics 8.4.270: cached hybrid PDF OCR, form flattening, and opt-out headers/footers (#28129)"
+        },
+        {
+          "id": "RE_kwDOQ63fjM4eI_NG",
+          "owner": "eugenioenko",
+          "repo": "ttt",
+          "tag": "v2.1.0",
+          "url": "https://github.com/eugenioenko/ttt/releases/tag/v2.1.0",
+          "publishedAt": "2026-12-31T17:52:42Z",
+          "name": "v2.1.0"
+        },
+        {
+          "id": "RE_kwDOCnR4Zc4eI3G8",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.7.0",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.7.0",
+          "publishedAt": "2026-12-31T17:17:44Z",
+          "name": "v33.7.0"
+        },
+        {
+          "id": "RE_kwDOI2v4zc4eI3He",
+          "owner": "pionxzh",
+          "repo": "wakaru",
+          "tag": "v1.21.0",
+          "url": "https://github.com/pionxzh/wakaru/releases/tag/v1.21.0",
+          "publishedAt": "2026-12-31T17:17:42Z",
+          "name": "v1.21.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4eIsjK",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "v0.20.1",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/v0.20.1",
+          "publishedAt": "2026-12-31T16:33:57Z",
+          "name": "v0.20.1"
+        },
+        {
+          "id": "RE_kwDORWiFDM4eIjwh",
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "tag": "v2.2.26",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.26",
+          "publishedAt": "2026-12-31T16:00:01Z",
+          "name": "v2.2.26"
+        },
+        {
+          "id": "RE_kwDOOJyWhM4eIfK6",
+          "owner": "amatya-aditya",
+          "repo": "obsidian-rss-dashboard",
+          "tag": "2.9.0",
+          "url": "https://github.com/amatya-aditya/obsidian-rss-dashboard/releases/tag/2.9.0",
+          "publishedAt": "2026-12-31T15:44:24Z",
+          "name": "2.9.0"
+        },
+        {
+          "id": "RE_kwDOOr4uZ84eIYrV",
+          "owner": "callumalpass",
+          "repo": "tasknotes",
+          "tag": "5.3.1",
+          "url": "https://github.com/callumalpass/tasknotes/releases/tag/5.3.1",
+          "publishedAt": "2026-12-31T15:19:32Z",
+          "name": "5.3.1"
+        },
+        {
+          "id": "RE_kwDODVAw7c4eIUxp",
+          "owner": "traPtitech",
+          "repo": "traQ_S-UI",
+          "tag": "v3.36.2",
+          "url": "https://github.com/traPtitech/traQ_S-UI/releases/tag/v3.36.2",
+          "publishedAt": "2026-12-31T15:03:22Z",
+          "name": "v3.36.2"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4eIPzr",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.269",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.269",
+          "publishedAt": "2026-12-31T14:45:03Z",
+          "name": "v8.4.269 - Add shared-backbone document parsing to YOLO26-OCR (`8.4.269`) (#28122)"
+        },
+        {
+          "id": "RE_kwDODbdMSs4eID-S",
+          "owner": "Aloxaf",
+          "repo": "fzf-tab",
+          "tag": "v1.4.0",
+          "url": "https://github.com/Aloxaf/fzf-tab/releases/tag/v1.4.0",
+          "publishedAt": "2026-12-31T14:01:14Z",
+          "name": "v1.4.0"
+        },
+        {
+          "id": "RE_kwDOIvux3s4eHvqA",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2026.12.23",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.23",
+          "publishedAt": "2026-12-31T12:50:54Z",
+          "name": "v2026.12.23: Scheduled update pull requests, one-command dependency upgrades, and broader Nix flake support"
+        },
+        {
+          "id": "RE_kwDOAZfQX84eHyCP",
+          "owner": "go-swagger",
+          "repo": "go-swagger",
+          "tag": "v0.39.0",
+          "url": "https://github.com/go-swagger/go-swagger/releases/tag/v0.39.0",
+          "publishedAt": "2026-12-31T12:50:03Z",
+          "name": "v0.39.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4eHqJJ",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.12",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.12",
+          "publishedAt": "2026-12-31T12:16:49Z",
+          "name": "pixel v0.6.12"
+        },
+        {
           "id": "RE_kwDOTPb-Hc4eHa1S",
           "owner": "zenbu-labs",
           "repo": "terminal-browser",
@@ -1837,8 +1963,8 @@
         "releaseHistoryCursor": null
       },
       "mksglu/context-mode": {
-        "lastReleaseId": "RE_kwDORWiFDM4dpq-R",
-        "lastPublishedAt": "2026-12-25T15:39:14Z",
+        "lastReleaseId": "RE_kwDORWiFDM4eIjwh",
+        "lastPublishedAt": "2026-12-31T16:00:01Z",
         "releaseHistoryCursor": null
       },
       "Wansmer/symbol-usage.nvim": {},
@@ -1857,8 +1983,8 @@
         "releaseHistoryCursor": null
       },
       "pionxzh/wakaru": {
-        "lastReleaseId": "RE_kwDOI2v4zc4dpbc-",
-        "lastPublishedAt": "2026-12-25T14:24:37Z",
+        "lastReleaseId": "RE_kwDOI2v4zc4eI3He",
+        "lastPublishedAt": "2026-12-31T17:17:42Z",
         "releaseHistoryCursor": null
       },
       "Akifyss/obsidian-border": {
@@ -1874,8 +2000,8 @@
       "addtobasic/ignite-website": {},
       "tadashi-aikawa/slidev-preview.nvim": {},
       "amatya-aditya/obsidian-rss-dashboard": {
-        "lastReleaseId": "RE_kwDOOJyWhM4b8LhE",
-        "lastPublishedAt": "2026-12-04T06:26:11Z",
+        "lastReleaseId": "RE_kwDOOJyWhM4eIfK6",
+        "lastPublishedAt": "2026-12-31T15:44:24Z",
         "releaseHistoryCursor": null
       },
       "FxEmbed/FxEmbed": {},
@@ -2291,8 +2417,8 @@
         "releaseHistoryCursor": null
       },
       "traPtitech/traQ_S-UI": {
-        "lastReleaseId": "RE_kwDODVAw7c4d9J2L",
-        "lastPublishedAt": "2026-12-29T15:09:48Z",
+        "lastReleaseId": "RE_kwDODVAw7c4eIUxp",
+        "lastPublishedAt": "2026-12-31T15:03:22Z",
         "releaseHistoryCursor": null
       },
       "yadm-dev/yadm": {},
@@ -2303,8 +2429,8 @@
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
-        "lastReleaseId": "RE_kwDOOr4uZ84eGaaS",
-        "lastPublishedAt": "2026-12-31T06:28:41Z",
+        "lastReleaseId": "RE_kwDOOr4uZ84eIYrV",
+        "lastPublishedAt": "2026-12-31T15:19:32Z",
         "releaseHistoryCursor": null
       },
       "taskgenius/taskgenius-plugin": {
@@ -2402,8 +2528,9 @@
         "lastPublishedAt": "2022-01-02T22:17:40Z"
       },
       "Aloxaf/fzf-tab": {
-        "lastReleaseId": "RE_kwDODbdMSs4RuCMr",
-        "lastPublishedAt": "2026-03-16T02:38:59Z"
+        "lastReleaseId": "RE_kwDODbdMSs4eID-S",
+        "lastPublishedAt": "2026-12-31T14:01:14Z",
+        "releaseHistoryCursor": null
       },
       "zsh-users/zsh-autosuggestions": {},
       "olets/zsh-abbr": {
@@ -2878,8 +3005,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4eBy9I",
-        "lastPublishedAt": "2026-12-30T11:02:54Z",
+        "lastReleaseId": "RE_kwDOIvux3s4eHvqA",
+        "lastPublishedAt": "2026-12-31T12:50:54Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3322,8 +3449,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4eEUBO",
-        "lastPublishedAt": "2026-12-30T19:57:50Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4eJGPZ",
+        "lastPublishedAt": "2026-12-31T18:23:06Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -3944,8 +4071,8 @@
         "lastPublishedAt": "2026-04-01T15:16:33Z"
       },
       "JanDeDobbeleer/oh-my-posh": {
-        "lastReleaseId": "RE_kwDOCnR4Zc4dtxYG",
-        "lastPublishedAt": "2026-12-26T15:07:02Z",
+        "lastReleaseId": "RE_kwDOCnR4Zc4eI3G8",
+        "lastPublishedAt": "2026-12-31T17:17:44Z",
         "releaseHistoryCursor": null
       },
       "alyssaxuu/omni": {},
@@ -4019,8 +4146,8 @@
       },
       "dave/jennifer": {},
       "go-swagger/go-swagger": {
-        "lastReleaseId": "RE_kwDOAZfQX84dNoN1",
-        "lastPublishedAt": "2026-12-20T14:47:51Z",
+        "lastReleaseId": "RE_kwDOAZfQX84eHyCP",
+        "lastPublishedAt": "2026-12-31T12:50:03Z",
         "releaseHistoryCursor": null
       },
       "oapi-codegen/oapi-codegen": {
@@ -4100,8 +4227,8 @@
         "releaseHistoryCursor": null
       },
       "eugenioenko/ttt": {
-        "lastReleaseId": "RE_kwDOQ63fjM4cc8_z",
-        "lastPublishedAt": "2026-12-10T21:31:56Z",
+        "lastReleaseId": "RE_kwDOQ63fjM4eI_NG",
+        "lastPublishedAt": "2026-12-31T17:52:42Z",
         "releaseHistoryCursor": null
       },
       "google/heir": {
@@ -4231,8 +4358,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4eHa1S",
-        "lastPublishedAt": "2026-12-31T11:12:42Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4eIsjK",
+        "lastPublishedAt": "2026-12-31T16:33:57Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
