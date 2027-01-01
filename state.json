@@ -2,256 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "days": {
-      "2026-12-24": [
-        {
-          "id": "RE_kwDOIvux3s4dmqCv",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.17",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.17",
-          "publishedAt": "2026-12-24T22:37:48Z",
-          "name": "v2026.12.17: GitHub Actions artifact installs, per-task mise_env, and tighter project trust"
-        },
-        {
-          "id": "RE_kwDOOt6mSM4dmhY5",
-          "owner": "charmbracelet",
-          "repo": "crush",
-          "tag": "v1.2.1",
-          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.1",
-          "publishedAt": "2026-12-24T21:42:20Z",
-          "name": "v1.2.1"
-        },
-        {
-          "id": "RE_kwDOJl1IZM4dmbcq",
-          "owner": "nikitabobko",
-          "repo": "AeroSpace",
-          "tag": "v0.23.0-Beta",
-          "url": "https://github.com/nikitabobko/AeroSpace/releases/tag/v0.23.0-Beta",
-          "publishedAt": "2026-12-24T21:12:40Z"
-        },
-        {
-          "id": "RE_kwDOVLaI-84dl2Zn",
-          "owner": "petamoriken",
-          "repo": "yuzuko",
-          "tag": "v0.7.0",
-          "url": "https://github.com/petamoriken/yuzuko/releases/tag/v0.7.0",
-          "publishedAt": "2026-12-24T18:14:56Z",
-          "name": "v0.7.0"
-        },
-        {
-          "id": "RE_kwDOJE7Z-84dlfff",
-          "owner": "Zxilly",
-          "repo": "go-size-analyzer",
-          "tag": "v1.16.0",
-          "url": "https://github.com/Zxilly/go-size-analyzer/releases/tag/v1.16.0",
-          "publishedAt": "2026-12-24T16:41:46Z",
-          "name": "v1.16.0"
-        },
-        {
-          "id": "RE_kwDOJCIvuc4dldUS",
-          "owner": "skiptools",
-          "repo": "skip",
-          "tag": "1.9.29",
-          "url": "https://github.com/skiptools/skip/releases/tag/1.9.29",
-          "publishedAt": "2026-12-24T16:33:48Z",
-          "name": "1.9.29"
-        },
-        {
-          "id": "RE_kwDOGN5wJc4dlSDo",
-          "owner": "dlvhdr",
-          "repo": "gh-dash",
-          "tag": "v4.28.1",
-          "url": "https://github.com/dlvhdr/gh-dash/releases/tag/v4.28.1",
-          "publishedAt": "2026-12-24T16:28:13Z",
-          "name": "v4.28.1"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dlNKV",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.255",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.255",
-          "publishedAt": "2026-12-24T15:32:09Z",
-          "name": "v8.4.255 - ultralytics 8.4.255 Export OpenVINO models with torch.export (#27942)"
-        },
-        {
-          "id": "RE_kwDOM9WtiM4dlL4f",
-          "owner": "tombi-toml",
-          "repo": "tombi",
-          "tag": "v1.12.5",
-          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.5",
-          "publishedAt": "2026-12-24T15:27:52Z",
-          "name": "v1.12.5"
-        },
-        {
-          "id": "RE_kwDOAaBvc84dlE_5",
-          "owner": "asdf-vm",
-          "repo": "asdf",
-          "tag": "v0.20.3",
-          "url": "https://github.com/asdf-vm/asdf/releases/tag/v0.20.3",
-          "publishedAt": "2026-12-24T15:02:39Z",
-          "name": "v0.20.3"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dkuhA",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.935.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.935.0",
-          "publishedAt": "2026-12-24T14:00:22Z"
-        },
-        {
-          "id": "RE_kwDOOt6mSM4dkmSf",
-          "owner": "charmbracelet",
-          "repo": "crush",
-          "tag": "v1.2.0",
-          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.0",
-          "publishedAt": "2026-12-24T13:12:28Z",
-          "name": "v1.2.0"
-        },
-        {
-          "id": "RE_kwDOJCIvuc4dkkUP",
-          "owner": "skiptools",
-          "repo": "skip",
-          "tag": "1.9.28",
-          "url": "https://github.com/skiptools/skip/releases/tag/1.9.28",
-          "publishedAt": "2026-12-24T13:04:37Z",
-          "name": "1.9.28"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dkMYj",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.934.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.934.0",
-          "publishedAt": "2026-12-24T11:50:34Z"
-        },
-        {
-          "id": "RE_kwDOE4ox_c4dkJgY",
-          "owner": "hummingbird-project",
-          "repo": "hummingbird",
-          "tag": "2.30.0",
-          "url": "https://github.com/hummingbird-project/hummingbird/releases/tag/2.30.0",
-          "publishedAt": "2026-12-24T11:22:01Z",
-          "name": "v2.30.0"
-        },
-        {
-          "id": "RE_kwDOE4c3is4dkFgK",
-          "owner": "mantinedev",
-          "repo": "mantine",
-          "tag": "9.9.2",
-          "url": "https://github.com/mantinedev/mantine/releases/tag/9.9.2",
-          "publishedAt": "2026-12-24T11:07:16Z",
-          "name": "9.9.2"
-        },
-        {
-          "id": "RE_kwDOGkmMps4djlC7",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "4.3.2",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.3.2",
-          "publishedAt": "2026-12-24T09:06:16Z",
-          "name": "4.3.2"
-        },
-        {
-          "id": "RE_kwDOFJ5a6s4djbcL",
-          "owner": "Milkdown",
-          "repo": "milkdown",
-          "tag": "v7.27.0",
-          "url": "https://github.com/Milkdown/milkdown/releases/tag/v7.27.0",
-          "publishedAt": "2026-12-24T08:27:39Z",
-          "name": "v7.27.0"
-        },
-        {
-          "id": "RE_kwDOHG9FN84djM_K",
-          "owner": "motoki317",
-          "repo": "sc",
-          "tag": "v1.8.3",
-          "url": "https://github.com/motoki317/sc/releases/tag/v1.8.3",
-          "publishedAt": "2026-12-24T07:26:22Z",
-          "name": "v1.8.3"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4djE8k",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v0.933.0",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v0.933.0",
-          "publishedAt": "2026-12-24T06:57:04Z"
-        },
-        {
-          "id": "RE_kwDOI2v4zc4djBsB",
-          "owner": "pionxzh",
-          "repo": "wakaru",
-          "tag": "v1.19.0",
-          "url": "https://github.com/pionxzh/wakaru/releases/tag/v1.19.0",
-          "publishedAt": "2026-12-24T06:33:35Z",
-          "name": "v1.19.0"
-        },
-        {
-          "id": "RE_kwDOIeNf4s4di8gZ",
-          "owner": "folke",
-          "repo": "lazy.nvim",
-          "tag": "v11.17.6",
-          "url": "https://github.com/folke/lazy.nvim/releases/tag/v11.17.6",
-          "publishedAt": "2026-12-24T06:08:32Z",
-          "name": "v11.17.6"
-        },
-        {
-          "id": "RE_kwDORSib_s4dimMR",
-          "owner": "openclaw",
-          "repo": "acpx",
-          "tag": "v0.27.4",
-          "url": "https://github.com/openclaw/acpx/releases/tag/v0.27.4",
-          "publishedAt": "2026-12-24T04:14:16Z",
-          "name": "v0.27.4"
-        },
-        {
-          "id": "RE_kwDOM9WtiM4diPbD",
-          "owner": "tombi-toml",
-          "repo": "tombi",
-          "tag": "v1.12.4",
-          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.4",
-          "publishedAt": "2026-12-24T02:19:10Z",
-          "name": "v1.12.4"
-        },
-        {
-          "id": "RE_kwDOOELNJM4diPXZ",
-          "owner": "voidzero-dev",
-          "repo": "vite-plus",
-          "tag": "v1.12.0",
-          "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.12.0",
-          "publishedAt": "2026-12-24T02:18:50Z",
-          "name": "vite-plus v1.12.0"
-        },
-        {
-          "id": "RE_kwDOBqNIoM4dh-Hc",
-          "owner": "miniflux",
-          "repo": "v2",
-          "tag": "2.3.7",
-          "url": "https://github.com/miniflux/v2/releases/tag/2.3.7",
-          "publishedAt": "2026-12-24T01:20:06Z",
-          "name": "Miniflux 2.3.7"
-        },
-        {
-          "id": "RE_kwDOBDf5XM4dh3z_",
-          "owner": "Foundry376",
-          "repo": "Mailspring",
-          "tag": "2.0.3",
-          "url": "https://github.com/Foundry376/Mailspring/releases/tag/2.0.3",
-          "publishedAt": "2026-12-24T00:21:41Z",
-          "name": "2.0.3"
-        }
-      ],
       "2026-12-25": [
         {
           "id": "RE_kwDOCnR4Zc4dqzib",
@@ -1702,6 +1461,24 @@
       ],
       "2026-12-31": [
         {
+          "id": "RE_kwDOAcjBfM4eJ-kh",
+          "owner": "fluent",
+          "repo": "fluent-bit",
+          "tag": "v5.2.3",
+          "url": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.3",
+          "publishedAt": "2026-12-31T23:26:18Z",
+          "name": "Fluent Bit 5.2.3"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4eJkyR",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.271",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.271",
+          "publishedAt": "2026-12-31T20:55:11Z",
+          "name": "v8.4.271 - ultralytics 8.4.271: recover cross-byte PDF ToUnicode bfranges in OCRPredictor (#28133)"
+        },
+        {
           "id": "RE_kwDOH-jzvc4eJGPZ",
           "owner": "ultralytics",
           "repo": "ultralytics",
@@ -1889,6 +1666,26 @@
           "url": "https://github.com/docmost/docmost/releases/tag/v0.99.0",
           "publishedAt": "2026-12-31T01:25:52Z",
           "name": "v0.99.0"
+        }
+      ],
+      "2027-01-01": [
+        {
+          "id": "RE_kwDOR0FRxs4eKIPq",
+          "owner": "sngazm",
+          "repo": "sate",
+          "tag": "v0.3.0",
+          "url": "https://github.com/sngazm/sate/releases/tag/v0.3.0",
+          "publishedAt": "2027-01-01T00:38:34Z",
+          "name": "Sate v0.3.0"
+        },
+        {
+          "id": "RE_kwDOOr4uZ84eKDhg",
+          "owner": "callumalpass",
+          "repo": "tasknotes",
+          "tag": "5.3.2",
+          "url": "https://github.com/callumalpass/tasknotes/releases/tag/5.3.2",
+          "publishedAt": "2027-01-01T00:08:02Z",
+          "name": "5.3.2"
         }
       ]
     }
@@ -2429,8 +2226,8 @@
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
-        "lastReleaseId": "RE_kwDOOr4uZ84eIYrV",
-        "lastPublishedAt": "2026-12-31T15:19:32Z",
+        "lastReleaseId": "RE_kwDOOr4uZ84eKDhg",
+        "lastPublishedAt": "2027-01-01T00:08:02Z",
         "releaseHistoryCursor": null
       },
       "taskgenius/taskgenius-plugin": {
@@ -3449,8 +3246,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4eJGPZ",
-        "lastPublishedAt": "2026-12-31T18:23:06Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4eJkyR",
+        "lastPublishedAt": "2026-12-31T20:55:11Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -4004,8 +3801,8 @@
       },
       "viraptor/reverse-interview": {},
       "fluent/fluent-bit": {
-        "lastReleaseId": "RE_kwDOAcjBfM4cw8if",
-        "lastPublishedAt": "2026-12-15T02:38:27Z",
+        "lastReleaseId": "RE_kwDOAcjBfM4eJ-kh",
+        "lastPublishedAt": "2026-12-31T23:26:18Z",
         "releaseHistoryCursor": null
       },
       "spf13/cobra-cli": {
@@ -4309,8 +4106,8 @@
         "releaseHistoryCursor": null
       },
       "sngazm/sate": {
-        "lastReleaseId": "RE_kwDOR0FRxs4Zp5VI",
-        "lastPublishedAt": "2026-11-01T07:21:53Z",
+        "lastReleaseId": "RE_kwDOR0FRxs4eKIPq",
+        "lastPublishedAt": "2027-01-01T00:38:34Z",
         "releaseHistoryCursor": null
       },
       "akimon658/qonstellation": {
