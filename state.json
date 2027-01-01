@@ -1670,6 +1670,114 @@
       ],
       "2027-01-01": [
         {
+          "id": "RE_kwDOOr4uZ84eNrvE",
+          "owner": "callumalpass",
+          "repo": "tasknotes",
+          "tag": "5.3.3",
+          "url": "https://github.com/callumalpass/tasknotes/releases/tag/5.3.3",
+          "publishedAt": "2027-01-01T21:04:53Z",
+          "name": "5.3.3"
+        },
+        {
+          "id": "RE_kwDOUNMECc4drRYI",
+          "owner": "jdx",
+          "repo": "packslip",
+          "tag": "v1.13.1",
+          "url": "https://github.com/jdx/packslip/releases/tag/v1.13.1",
+          "publishedAt": "2027-01-01T20:16:10Z",
+          "name": "v1.13.1: Working GitHub Action on Windows runners"
+        },
+        {
+          "id": "RE_kwDOH-jzvc4eNP0U",
+          "owner": "ultralytics",
+          "repo": "ultralytics",
+          "tag": "v8.4.272",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.272",
+          "publishedAt": "2027-01-01T18:50:03Z",
+          "name": "v8.4.272 - Keep one in four training images unzoomed (#28139)"
+        },
+        {
+          "id": "RE_kwDODeVIac4eNAzK",
+          "owner": "charmbracelet",
+          "repo": "bubbletea",
+          "tag": "v2.5.0",
+          "url": "https://github.com/charmbracelet/bubbletea/releases/tag/v2.5.0",
+          "publishedAt": "2027-01-01T17:39:54Z",
+          "name": "v2.5.0"
+        },
+        {
+          "id": "RE_kwDOFJ5a6s4eM2gN",
+          "owner": "Milkdown",
+          "repo": "milkdown",
+          "tag": "v8.0.0",
+          "url": "https://github.com/Milkdown/milkdown/releases/tag/v8.0.0",
+          "publishedAt": "2027-01-01T16:52:36Z",
+          "name": "v8.0.0"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4eMgAF",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.14",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.14",
+          "publishedAt": "2027-01-01T15:10:52Z",
+          "name": "pixel v0.6.14"
+        },
+        {
+          "id": "RE_kwDOCnR4Zc4eMJUl",
+          "owner": "JanDeDobbeleer",
+          "repo": "oh-my-posh",
+          "tag": "v33.7.1",
+          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.7.1",
+          "publishedAt": "2027-01-01T13:26:09Z",
+          "name": "v33.7.1"
+        },
+        {
+          "id": "RE_kwDOLFvGAc4eMHvZ",
+          "owner": "sweetpad-dev",
+          "repo": "sweetpad",
+          "tag": "v0.2.22",
+          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/v0.2.22",
+          "publishedAt": "2027-01-01T13:18:37Z",
+          "name": "v0.2.22"
+        },
+        {
+          "id": "RE_kwDOTPb-Hc4eMGxO",
+          "owner": "zenbu-labs",
+          "repo": "terminal-browser",
+          "tag": "pixel-v0.6.13",
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/tag/pixel-v0.6.13",
+          "publishedAt": "2027-01-01T13:13:44Z",
+          "name": "pixel v0.6.13"
+        },
+        {
+          "id": "RE_kwDOAB79bM4eL3Bk",
+          "owner": "foliojs",
+          "repo": "pdfkit",
+          "tag": "v0.22.0",
+          "url": "https://github.com/foliojs/pdfkit/releases/tag/v0.22.0",
+          "publishedAt": "2027-01-01T12:57:07Z",
+          "name": "v0.22.0"
+        },
+        {
+          "id": "RE_kwDOLFvGAc4eMBZY",
+          "owner": "sweetpad-dev",
+          "repo": "sweetpad",
+          "tag": "cli-v0.1.41",
+          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.41",
+          "publishedAt": "2027-01-01T12:47:54Z",
+          "name": "cli-v0.1.41"
+        },
+        {
+          "id": "RE_kwDOPG9juM4eL5FN",
+          "owner": "him0",
+          "repo": "gh-sync",
+          "tag": "v0.10.1",
+          "url": "https://github.com/him0/gh-sync/releases/tag/v0.10.1",
+          "publishedAt": "2027-01-01T12:05:19Z",
+          "name": "gh-sync 0.10.1"
+        },
+        {
           "id": "RE_kwDOEd6VoM4eLyNl",
           "owner": "traPtitech",
           "repo": "NeoShowcase",
@@ -2262,8 +2370,8 @@
         "releaseHistoryCursor": null
       },
       "callumalpass/tasknotes": {
-        "lastReleaseId": "RE_kwDOOr4uZ84eKDhg",
-        "lastPublishedAt": "2027-01-01T00:08:02Z",
+        "lastReleaseId": "RE_kwDOOr4uZ84eNrvE",
+        "lastPublishedAt": "2027-01-01T21:04:53Z",
         "releaseHistoryCursor": null
       },
       "taskgenius/taskgenius-plugin": {
@@ -2392,8 +2500,8 @@
         "releaseHistoryCursor": null
       },
       "him0/gh-sync": {
-        "lastReleaseId": "RE_kwDOPG9juM4dMuyv",
-        "lastPublishedAt": "2026-12-20T09:31:44Z",
+        "lastReleaseId": "RE_kwDOPG9juM4eL5FN",
+        "lastPublishedAt": "2027-01-01T12:05:19Z",
         "releaseHistoryCursor": null
       },
       "charmbracelet/mods": {
@@ -2500,8 +2608,8 @@
         "releaseHistoryCursor": null
       },
       "foliojs/pdfkit": {
-        "lastReleaseId": "RE_kwDOAB79bM4a9TpJ",
-        "lastPublishedAt": "2026-11-20T04:48:30Z",
+        "lastReleaseId": "RE_kwDOAB79bM4eL3Bk",
+        "lastPublishedAt": "2027-01-01T12:57:07Z",
         "releaseHistoryCursor": null
       },
       "Mekann2904/obsidian-pdf-mistral-plugin": {
@@ -2896,8 +3004,8 @@
         "lastPublishedAt": "2026-02-17T15:41:47Z"
       },
       "sweetpad-dev/sweetpad": {
-        "lastReleaseId": "RE_kwDOLFvGAc4dxX7C",
-        "lastPublishedAt": "2026-12-27T11:35:35Z",
+        "lastReleaseId": "RE_kwDOLFvGAc4eMHvZ",
+        "lastPublishedAt": "2027-01-01T13:18:37Z",
         "releaseHistoryCursor": null
       },
       "glzr-io/glazewm": {
@@ -3282,8 +3390,8 @@
         "releaseHistoryCursor": null
       },
       "ultralytics/ultralytics": {
-        "lastReleaseId": "RE_kwDOH-jzvc4eJkyR",
-        "lastPublishedAt": "2026-12-31T20:55:11Z",
+        "lastReleaseId": "RE_kwDOH-jzvc4eNP0U",
+        "lastPublishedAt": "2027-01-01T18:50:03Z",
         "releaseHistoryCursor": null
       },
       "hatena/Hatena-Blog-Workflows-Boilerplate": {},
@@ -3831,8 +3939,8 @@
         "releaseHistoryCursor": null
       },
       "charmbracelet/bubbletea": {
-        "lastReleaseId": "RE_kwDODeVIac4d6X8s",
-        "lastPublishedAt": "2026-12-29T04:01:11Z",
+        "lastReleaseId": "RE_kwDODeVIac4eNAzK",
+        "lastPublishedAt": "2027-01-01T17:39:54Z",
         "releaseHistoryCursor": null
       },
       "viraptor/reverse-interview": {},
@@ -3904,8 +4012,8 @@
         "lastPublishedAt": "2026-04-01T15:16:33Z"
       },
       "JanDeDobbeleer/oh-my-posh": {
-        "lastReleaseId": "RE_kwDOCnR4Zc4eI3G8",
-        "lastPublishedAt": "2026-12-31T17:17:44Z",
+        "lastReleaseId": "RE_kwDOCnR4Zc4eMJUl",
+        "lastPublishedAt": "2027-01-01T13:26:09Z",
         "releaseHistoryCursor": null
       },
       "alyssaxuu/omni": {},
@@ -3951,8 +4059,8 @@
         "lastPublishedAt": "2022-01-06T05:22:02Z"
       },
       "Milkdown/milkdown": {
-        "lastReleaseId": "RE_kwDOFJ5a6s4d1G6y",
-        "lastPublishedAt": "2026-12-28T06:45:21Z",
+        "lastReleaseId": "RE_kwDOFJ5a6s4eM2gN",
+        "lastPublishedAt": "2027-01-01T16:52:36Z",
         "releaseHistoryCursor": null
       },
       "remarkjs/remark": {
@@ -4095,8 +4203,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/packslip": {
-        "lastReleaseId": "RE_kwDOUNMECc4dq_pv",
-        "lastPublishedAt": "2026-12-26T00:22:03Z",
+        "lastReleaseId": "RE_kwDOUNMECc4drRYI",
+        "lastPublishedAt": "2027-01-01T20:16:10Z",
         "releaseHistoryCursor": null
       },
       "getsentry/MobileBuildMCP": {
@@ -4191,8 +4299,8 @@
       "aidnetic/deadcode": {},
       "vladikk/modularity": {},
       "zenbu-labs/terminal-browser": {
-        "lastReleaseId": "RE_kwDOTPb-Hc4eIsjK",
-        "lastPublishedAt": "2026-12-31T16:33:57Z",
+        "lastReleaseId": "RE_kwDOTPb-Hc4eMgAF",
+        "lastPublishedAt": "2027-01-01T15:10:52Z",
         "releaseHistoryCursor": null
       },
       "patriciogonzalezvivo/glslViewer": {
@@ -4219,7 +4327,8 @@
         "lastReleaseId": "RE_kwDORhibMc4eF0ZQ",
         "lastPublishedAt": "2026-12-31T03:07:26Z",
         "releaseHistoryCursor": null
-      }
+      },
+      "typicode/kachi": {}
     }
   }
 }
