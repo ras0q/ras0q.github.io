@@ -1670,6 +1670,42 @@
       ],
       "2027-01-01": [
         {
+          "id": "RE_kwDOEd6VoM4eLyNl",
+          "owner": "traPtitech",
+          "repo": "NeoShowcase",
+          "tag": "v1.11.4",
+          "url": "https://github.com/traPtitech/NeoShowcase/releases/tag/v1.11.4",
+          "publishedAt": "2027-01-01T11:29:22Z",
+          "name": "v1.11.4"
+        },
+        {
+          "id": "RE_kwDOHJPY_c4eLQjV",
+          "owner": "subframe7536",
+          "repo": "maple-font",
+          "tag": "v8.1",
+          "url": "https://github.com/subframe7536/maple-font/releases/tag/v8.1",
+          "publishedAt": "2027-01-01T08:36:59Z",
+          "name": "V8.1"
+        },
+        {
+          "id": "RE_kwDOEd6VoM4eLEXw",
+          "owner": "traPtitech",
+          "repo": "NeoShowcase",
+          "tag": "v1.11.3",
+          "url": "https://github.com/traPtitech/NeoShowcase/releases/tag/v1.11.3",
+          "publishedAt": "2027-01-01T07:01:58Z",
+          "name": "v1.11.3"
+        },
+        {
+          "id": "RE_kwDOJYD24s4eKjH0",
+          "owner": "google",
+          "repo": "heir",
+          "tag": "v2027.01.01",
+          "url": "https://github.com/google/heir/releases/tag/v2027.01.01",
+          "publishedAt": "2027-01-01T03:18:48Z",
+          "name": "v2027.01.01"
+        },
+        {
           "id": "RE_kwDOR0FRxs4eKIPq",
           "owner": "sngazm",
           "repo": "sate",
@@ -2646,8 +2682,8 @@
         "releaseHistoryCursor": null
       },
       "subframe7536/maple-font": {
-        "lastReleaseId": "RE_kwDOHJPY_c4eEIpq",
-        "lastPublishedAt": "2026-12-30T23:42:04Z",
+        "lastReleaseId": "RE_kwDOHJPY_c4eLQjV",
+        "lastPublishedAt": "2027-01-01T08:36:59Z",
         "releaseHistoryCursor": null
       },
       "sheepla/renedit": {},
@@ -3489,8 +3525,8 @@
       },
       "SSlime-s/qtheme-v2": {},
       "traPtitech/NeoShowcase": {
-        "lastReleaseId": "RE_kwDOEd6VoM4dQcva",
-        "lastPublishedAt": "2026-12-21T07:37:49Z",
+        "lastReleaseId": "RE_kwDOEd6VoM4eLyNl",
+        "lastPublishedAt": "2027-01-01T11:29:22Z",
         "releaseHistoryCursor": null
       },
       "toshusai/one": {},
@@ -4029,8 +4065,8 @@
         "releaseHistoryCursor": null
       },
       "google/heir": {
-        "lastReleaseId": "RE_kwDOJYD24s4bqxPL",
-        "lastPublishedAt": "2026-12-01T02:25:28Z",
+        "lastReleaseId": "RE_kwDOJYD24s4eKjH0",
+        "lastPublishedAt": "2027-01-01T03:18:48Z",
         "releaseHistoryCursor": null
       },
       "avante-corp/avante.nvim": {
