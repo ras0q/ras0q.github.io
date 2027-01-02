@@ -2,222 +2,15 @@
   "schemaVersion": 1,
   "feed": {
     "sealedDates": [
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "days": {
-      "2026-12-25": [
-        {
-          "id": "RE_kwDOCnR4Zc4dqzib",
-          "owner": "JanDeDobbeleer",
-          "repo": "oh-my-posh",
-          "tag": "v33.5.1",
-          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.5.1",
-          "publishedAt": "2026-12-25T21:54:19Z",
-          "name": "v33.5.1"
-        },
-        {
-          "id": "RE_kwDOCnR4Zc4dqwQN",
-          "owner": "JanDeDobbeleer",
-          "repo": "oh-my-posh",
-          "tag": "v33.5.0",
-          "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.5.0",
-          "publishedAt": "2026-12-25T21:36:00Z",
-          "name": "v33.5.0"
-        },
-        {
-          "id": "RE_kwDOLFvGAc4dqnKK",
-          "owner": "sweetpad-dev",
-          "repo": "sweetpad",
-          "tag": "cli-v0.1.37",
-          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/cli-v0.1.37",
-          "publishedAt": "2026-12-25T20:45:28Z",
-          "name": "cli-v0.1.37"
-        },
-        {
-          "id": "RE_kwDOPbFNk84dqN8E",
-          "owner": "earendil-works",
-          "repo": "pi",
-          "tag": "v1.12.0",
-          "url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
-          "publishedAt": "2026-12-25T18:51:28Z",
-          "name": "v1.12.0"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dqQRW",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.258",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.258",
-          "publishedAt": "2026-12-25T18:42:02Z",
-          "name": "v8.4.258 - Ultralytics 8.4.258: Read HEIC images with pillow-heif (#27968)"
-        },
-        {
-          "id": "RE_kwDOE7TOLM4dqE1U",
-          "owner": "evrone",
-          "repo": "go-clean-template",
-          "tag": "v1.19.5",
-          "url": "https://github.com/evrone/go-clean-template/releases/tag/v1.19.5",
-          "publishedAt": "2026-12-25T17:45:40Z",
-          "name": "v1.19.5"
-        },
-        {
-          "id": "RE_kwDOMtN2Z84dqCAz",
-          "owner": "eyemono-moe",
-          "repo": "streets",
-          "tag": "v1.28.1",
-          "url": "https://github.com/eyemono-moe/streets/releases/tag/v1.28.1",
-          "publishedAt": "2026-12-25T17:30:55Z",
-          "name": "v1.28.1"
-        },
-        {
-          "id": "RE_kwDOFOI1Cc4dpv2-",
-          "owner": "vslinko",
-          "repo": "obsidian-outliner",
-          "tag": "4.17.1",
-          "url": "https://github.com/vslinko/obsidian-outliner/releases/tag/4.17.1",
-          "publishedAt": "2026-12-25T16:02:17Z",
-          "name": "4.17.1"
-        },
-        {
-          "id": "RE_kwDORWiFDM4dpq-R",
-          "owner": "mksglu",
-          "repo": "context-mode",
-          "tag": "v2.2.25",
-          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.25",
-          "publishedAt": "2026-12-25T15:39:14Z",
-          "name": "v2.2.25"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dpofo",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.257",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.257",
-          "publishedAt": "2026-12-25T15:27:21Z",
-          "name": "v8.4.257 - Ultralytics 8.4.257: Faster TensorRT engines with optimize=True and OBB boundary clipping fix (#27965)"
-        },
-        {
-          "id": "RE_kwDOL0IZ084dpmZO",
-          "owner": "glanceapp",
-          "repo": "glance",
-          "tag": "v0.8.9",
-          "url": "https://github.com/glanceapp/glance/releases/tag/v0.8.9",
-          "publishedAt": "2026-12-25T15:17:34Z",
-          "name": "v0.8.9"
-        },
-        {
-          "id": "RE_kwDOI2v4zc4dpbc-",
-          "owner": "pionxzh",
-          "repo": "wakaru",
-          "tag": "v1.20.0",
-          "url": "https://github.com/pionxzh/wakaru/releases/tag/v1.20.0",
-          "publishedAt": "2026-12-25T14:24:37Z",
-          "name": "v1.20.0"
-        },
-        {
-          "id": "RE_kwDOH-jzvc4dpWAi",
-          "owner": "ultralytics",
-          "repo": "ultralytics",
-          "tag": "v8.4.256",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.256",
-          "publishedAt": "2026-12-25T13:58:15Z",
-          "name": "v8.4.256 - Ultralytics 8.4.256: Deduplicate core modules, speed up SAM3 & ConfusionMatrix, bump deps (#27961)"
-        },
-        {
-          "id": "RE_kwDODH8YWs4dpOs1",
-          "owner": "directvt",
-          "repo": "vtm",
-          "tag": "v2026.12.25",
-          "url": "https://github.com/directvt/vtm/releases/tag/v2026.12.25",
-          "publishedAt": "2026-12-25T13:58:04Z",
-          "name": "v2026.12.25"
-        },
-        {
-          "id": "RE_kwDOBoRDs84dpJtw",
-          "owner": "traPtitech",
-          "repo": "traQ",
-          "tag": "v3.34.0",
-          "url": "https://github.com/traPtitech/traQ/releases/tag/v3.34.0",
-          "publishedAt": "2026-12-25T12:58:28Z",
-          "name": "v3.34.0"
-        },
-        {
-          "id": "RE_kwDOGkmMps4dpFbW",
-          "owner": "Quorafind",
-          "repo": "Obsidian-Thino",
-          "tag": "4.3.3",
-          "url": "https://github.com/Quorafind/Obsidian-Thino/releases/tag/4.3.3",
-          "publishedAt": "2026-12-25T12:37:00Z",
-          "name": "4.3.3"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dpA4r",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v1.0.0-alpha.2",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v1.0.0-alpha.2",
-          "publishedAt": "2026-12-25T12:32:04Z"
-        },
-        {
-          "id": "RE_kwDOBMN_y84dpBIA",
-          "owner": "chromedp",
-          "repo": "chromedp",
-          "tag": "v0.25.0",
-          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.25.0",
-          "publishedAt": "2026-12-25T12:15:38Z",
-          "name": "v0.25.0"
-        },
-        {
-          "id": "RE_kwDOQvjuaM4dovQc",
-          "owner": "ubugeeei-prod",
-          "repo": "vize",
-          "tag": "v1.0.0-alpha.1",
-          "url": "https://github.com/ubugeeei-prod/vize/releases/tag/v1.0.0-alpha.1",
-          "publishedAt": "2026-12-25T11:01:26Z"
-        },
-        {
-          "id": "RE_kwDOIvux3s4dot0o",
-          "owner": "jdx",
-          "repo": "mise",
-          "tag": "v2026.12.18",
-          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.18",
-          "publishedAt": "2026-12-25T10:46:39Z",
-          "name": "v2026.12.18: Self-configuring update pull requests, mise nix lock, and a Claude Code plugin"
-        },
-        {
-          "id": "RE_kwDORsUayc4dnVxJ",
-          "owner": "babarot",
-          "repo": "gh-infra",
-          "tag": "v0.26.0",
-          "url": "https://github.com/babarot/gh-infra/releases/tag/v0.26.0",
-          "publishedAt": "2026-12-25T02:40:52Z",
-          "name": "v0.26.0"
-        },
-        {
-          "id": "RE_kwDOM9WtiM4dnCzp",
-          "owner": "tombi-toml",
-          "repo": "tombi",
-          "tag": "v1.12.6",
-          "url": "https://github.com/tombi-toml/tombi/releases/tag/v1.12.6",
-          "publishedAt": "2026-12-25T00:49:50Z",
-          "name": "v1.12.6"
-        },
-        {
-          "id": "RE_kwDOBMN_y84dnBQl",
-          "owner": "chromedp",
-          "repo": "chromedp",
-          "tag": "v0.24.9",
-          "url": "https://github.com/chromedp/chromedp/releases/tag/v0.24.9",
-          "publishedAt": "2026-12-25T00:39:54Z",
-          "name": "v0.24.9"
-        }
-      ],
       "2026-12-26": [
         {
           "id": "RE_kwDONvYw484dvF3k",
@@ -1670,6 +1463,15 @@
       ],
       "2027-01-01": [
         {
+          "id": "RE_kwDOLFvGAc4eOOeS",
+          "owner": "sweetpad-dev",
+          "repo": "sweetpad",
+          "tag": "v0.2.23",
+          "url": "https://github.com/sweetpad-dev/sweetpad/releases/tag/v0.2.23",
+          "publishedAt": "2027-01-01T23:59:57Z",
+          "name": "v0.2.23"
+        },
+        {
           "id": "RE_kwDOOr4uZ84eNrvE",
           "owner": "callumalpass",
           "repo": "tasknotes",
@@ -1830,6 +1632,17 @@
           "url": "https://github.com/callumalpass/tasknotes/releases/tag/5.3.2",
           "publishedAt": "2027-01-01T00:08:02Z",
           "name": "5.3.2"
+        }
+      ],
+      "2027-01-02": [
+        {
+          "id": "RE_kwDOIvux3s4eMwXE",
+          "owner": "jdx",
+          "repo": "mise",
+          "tag": "v2027.1.0",
+          "url": "https://github.com/jdx/mise/releases/tag/v2027.1.0",
+          "publishedAt": "2027-01-02T01:17:25Z",
+          "name": "v2027.1.0: Bootstrap for Windows and faster Nix flake shells"
         }
       ]
     }
@@ -2946,8 +2759,8 @@
         "releaseHistoryCursor": null
       },
       "jdx/mise": {
-        "lastReleaseId": "RE_kwDOIvux3s4eHvqA",
-        "lastPublishedAt": "2026-12-31T12:50:54Z",
+        "lastReleaseId": "RE_kwDOIvux3s4eMwXE",
+        "lastPublishedAt": "2027-01-02T01:17:25Z",
         "releaseHistoryCursor": null
       },
       "NomarCub/obsidian-hide-sidebars-on-window-resize": {
@@ -3004,8 +2817,8 @@
         "lastPublishedAt": "2026-02-17T15:41:47Z"
       },
       "sweetpad-dev/sweetpad": {
-        "lastReleaseId": "RE_kwDOLFvGAc4eMHvZ",
-        "lastPublishedAt": "2027-01-01T13:18:37Z",
+        "lastReleaseId": "RE_kwDOLFvGAc4eOOeS",
+        "lastPublishedAt": "2027-01-01T23:59:57Z",
         "releaseHistoryCursor": null
       },
       "glzr-io/glazewm": {
